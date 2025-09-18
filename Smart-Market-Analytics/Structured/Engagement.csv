@@ -1,0 +1,2692 @@
+Engagement_ID,Lead_ID,Lead_Source,Channel_Type,Campaign_ID,Engagement_Type,Engagement_Date
+EG00003,LD1383,Social Media,Social Media,CP070,Ad View,2025-05-29
+EG00004,LD0552,Trade Show,Trade Show,CP046,Booth Visit,2025-01-13
+EG00009,LD1160,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-04-23
+EG00011,LD0409,Webinar,Webinar,CP049,On-Demand Webinar View,2025-05-26
+EG00012,LD0666,Social Media,Social Media,CP045,Story View,2025-07-05
+EG00013,LD1363,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-01-06
+EG00014,LD0752,Website Form,Website,CP083,Resource Download,2024-05-02
+EG00016,LD1182,Partner Referral,Email,CP020,Co-branded Offer Email,2025-05-09
+EG00017,LD1089,Webinar,Webinar,CP043,Webinar Registration,2025-01-22
+EG00018,LD0187,Email Campaign,Email,CP036,Email Open,2024-04-16
+EG00021,LD1358,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-05
+EG00023,LD0810,Email Campaign,Email,CP036,Email Open,2024-02-18
+EG00026,LD0969,Website Form,Website,CP083,Chatbot Interaction,2024-03-31
+EG00027,LD0661,Trade Show,Trade Show,CP046,Booth Visit,2024-11-17
+EG00028,LD0546,Email Campaign,Email,CP036,Unsubscribe Event,2024-05-02
+EG00033,LD1325,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-17
+EG00035,LD0428,Email Campaign,Email,CP036,Unsubscribe Event,2024-09-11
+EG00036,LD1471,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-03
+EG00037,LD1329,Webinar,Webinar,CP064,On-Demand Webinar View,2024-08-11
+EG00039,LD0360,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-18
+EG00041,LD0859,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-02
+EG00043,LD0458,Partner Referral,Email,CP020,Partner Introduction Email,2025-04-23
+EG00044,LD0744,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-10
+EG00045,LD1370,Webinar,Webinar,CP069,On-Demand Webinar View,2025-01-12
+EG00050,LD1415,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-12
+EG00051,LD1175,Email Campaign,Email,CP080,Newsletter Signup,2024-06-02
+EG00055,LD0338,Trade Show,Trade Show,CP079,Event Registration,2025-01-07
+EG00056,LD0591,Email Campaign,Email,CP060,Email Open,2024-03-29
+EG00057,LD0675,Trade Show,Trade Show,CP006,Booth Visit,2024-09-23
+EG00058,LD0737,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-05-20
+EG00061,LD0725,Trade Show,Trade Show,CP030,Event Registration,2025-02-27
+EG00062,LD0993,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-05-02
+EG00064,LD0473,Webinar,Webinar,CP009,On-Demand Webinar View,2024-12-26
+EG00065,LD1003,Email Campaign,Email,CP047,Email Open,2024-07-03
+EG00066,LD1311,Email Campaign,Email,CP060,Newsletter Signup,2024-04-23
+EG00068,LD0519,Webinar,Webinar,CP069,Webinar Registration,2025-05-04
+EG00069,LD1416,Website Form,Website,CP075,Form Submission,2025-06-13
+EG00071,LD0289,Website Form,Website,CP083,Contact Us Form,2024-04-08
+EG00072,LD1262,Social Media,Social Media,CP045,Comment Engagement,2025-07-02
+EG00074,LD0289,Website Form,Website,CP019,Resource Download,2024-11-22
+EG00075,LD1396,Webinar,Webinar,CP071,Webinar Registration,2024-04-12
+EG00077,LD1413,Website Form,Website,CP003,Contact Us Form,2025-05-23
+EG00082,LD0046,Webinar,Webinar,CP064,Webinar Registration,2024-11-04
+EG00083,LD1140,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG00085,LD1438,Social Media,Social Media,CP070,Shared Post,2025-06-11
+EG00086,LD0573,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG00087,LD0377,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-25
+EG00089,LD0912,Website Form,Website,CP058,Contact Us Form,2025-06-12
+EG00090,LD0316,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-01-26
+EG00091,LD0870,Webinar,Webinar,CP009,On-Demand Webinar View,2025-06-22
+EG00095,LD0017,Webinar,Webinar,CP071,Webinar Registration,2024-06-05
+EG00096,LD0161,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-28
+EG00098,LD1159,Webinar,Webinar,CP071,Webinar Registration,2024-04-13
+EG00099,LD0402,Website Form,Website,CP078,Resource Download,2025-07-06
+EG00101,LD0529,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-14
+EG00102,LD0934,Webinar,Webinar,CP069,Webinar Registration,2025-04-16
+EG00105,LD1075,Email Campaign,Email,CP036,Unsubscribe Event,2025-06-28
+EG00108,LD0590,Website Form,Website,CP016,Form Submission,2025-06-07
+EG00112,LD1246,Webinar,Webinar,CP065,Webinar Registration,2024-05-10
+EG00113,LD0934,Webinar,Webinar,CP071,On-Demand Webinar View,2024-06-04
+EG00114,LD0301,Email Campaign,Email,CP066,Newsletter Signup,2025-01-17
+EG00115,LD1247,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-27
+EG00117,LD0382,Partner Referral,Email,CP020,Co-branded Offer Email,2025-07-01
+EG00118,LD0879,Social Media,Social Media,CP070,Comment Engagement,2025-05-19
+EG00120,LD1238,Trade Show,Trade Show,CP030,Lead Badge Scan,2024-11-20
+EG00124,LD1339,Social Media,Social Media,CP045,Ad View,2025-06-28
+EG00125,LD1216,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-16
+EG00126,LD0815,Email Campaign,Email,CP047,Email Open,2024-07-03
+EG00127,LD0019,Website Form,Website,CP044,Form Submission,2024-10-20
+EG00130,LD1084,Trade Show,Trade Show,CP011,Event Registration,2025-01-16
+EG00134,LD0659,Social Media,Social Media,CP070,Social Post Click,2025-06-26
+EG00137,LD1107,Website Form,Website,CP013,Form Submission,2024-12-30
+EG00138,LD0506,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-12
+EG00139,LD1490,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG00142,LD0294,Webinar,Webinar,CP082,Webinar Registration,2024-04-12
+EG00143,LD0100,Trade Show,Trade Show,CP046,Booth Visit,2024-12-15
+EG00145,LD0914,Partner Referral,Email,CP036,Partner Introduction Email,2024-01-31
+EG00147,LD0124,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG00148,LD1068,Website Form,Website,CP044,Form Submission,2025-03-14
+EG00151,LD1232,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-22
+EG00153,LD0153,Email Campaign,Email,CP066,Newsletter Signup,2025-01-17
+EG00155,LD1461,Email Campaign,Email,CP047,Newsletter Signup,2024-07-01
+EG00158,LD0814,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-11
+EG00159,LD0061,Website Form,Website,CP023,Form Submission,2025-06-25
+EG00160,LD0192,Webinar,Webinar,CP038,Webinar Registration,2025-06-21
+EG00162,LD1102,Email Campaign,Email,CP060,Email Open,2024-04-13
+EG00163,LD0155,Partner Referral,Email,CP036,Partner Introduction Email,2025-05-13
+EG00166,LD0954,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-03
+EG00171,LD0803,Website Form,Website,CP003,Resource Download,2025-03-12
+EG00172,LD0693,Website Form,Website,CP008,Resource Download,2024-11-25
+EG00173,LD0521,Trade Show,Trade Show,CP001,Event Registration,2024-04-23
+EG00175,LD0200,Email Campaign,Email,CP036,Unsubscribe Event,2025-01-16
+EG00176,LD0239,Partner Referral,Email,CP036,Partner Introduction Email,2024-02-27
+EG00177,LD0475,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-07-02
+EG00178,LD1482,Trade Show,Trade Show,CP006,Booth Visit,2024-12-02
+EG00179,LD0614,Website Form,Website,CP004,Contact Us Form,2025-03-15
+EG00181,LD1350,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-11
+EG00187,LD0511,Trade Show,Trade Show,CP011,Event Registration,2024-12-08
+EG00188,LD0716,Partner Referral,Email,CP036,Co-branded Offer Email,2024-03-30
+EG00189,LD1428,Email Campaign,Email,CP066,Newsletter Signup,2025-01-22
+EG00190,LD0257,Partner Referral,Email,CP020,Co-branded Offer Email,2025-05-02
+EG00191,LD0544,Website Form,Website,CP077,Contact Us Form,2024-11-29
+EG00192,LD0228,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-01-27
+EG00193,LD1376,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-07-26
+EG00194,LD0845,Social Media,Social Media,CP070,Ad View,2025-05-19
+EG00195,LD1223,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-05-12
+EG00196,LD0891,Trade Show,Trade Show,CP079,Event Registration,2024-10-07
+EG00197,LD1498,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-13
+EG00199,LD0375,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-12-02
+EG00202,LD1162,Social Media,Social Media,CP070,Ad View,2025-05-25
+EG00206,LD0236,Social Media,Social Media,CP070,Shared Post,2025-05-06
+EG00209,LD0878,Webinar,Webinar,CP043,On-Demand Webinar View,2025-06-06
+EG00210,LD0375,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-12
+EG00211,LD0606,Trade Show,Trade Show,CP011,Booth Visit,2024-12-17
+EG00212,LD1387,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-26
+EG00218,LD1370,Webinar,Webinar,CP009,On-Demand Webinar View,2024-11-16
+EG00220,LD0490,Website Form,Website,CP019,Form Submission,2024-12-24
+EG00222,LD0853,Social Media,Social Media,CP045,Shared Post,2025-06-22
+EG00224,LD1283,Trade Show,Trade Show,CP046,Event Registration,2025-01-02
+EG00225,LD1151,Email Campaign,Email,CP060,Newsletter Signup,2024-04-14
+EG00229,LD0090,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-07
+EG00231,LD0901,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-05
+EG00233,LD1481,Webinar,Webinar,CP069,Webinar Registration,2025-04-02
+EG00234,LD0134,Partner Referral,Email,CP036,Partner Introduction Email,2024-06-13
+EG00235,LD1175,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-04
+EG00237,LD0750,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG00238,LD0251,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-22
+EG00239,LD0263,Webinar,Webinar,CP043,On-Demand Webinar View,2025-02-02
+EG00242,LD0235,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-21
+EG00243,LD1112,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-05-01
+EG00244,LD0759,Social Media,Social Media,CP070,Social Post Click,2025-04-18
+EG00246,LD0866,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-08
+EG00248,LD1293,Webinar,Webinar,CP009,Webinar Registration,2025-05-28
+EG00249,LD0019,Website Form,Website,CP008,Contact Us Form,2024-10-25
+EG00250,LD0760,Webinar,Webinar,CP028,Webinar Registration,2024-11-13
+EG00254,LD0783,Website Form,Website,CP055,Form Submission,2025-02-13
+EG00256,LD0627,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-20
+EG00259,LD1182,Partner Referral,Email,CP020,Co-branded Offer Email,2025-05-14
+EG00260,LD0512,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-07
+EG00261,LD0810,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-04
+EG00263,LD0510,Webinar,Webinar,CP071,Webinar Registration,2024-04-23
+EG00264,LD1456,Webinar,Webinar,CP069,On-Demand Webinar View,2025-02-26
+EG00266,LD0505,Website Form,Website,CP077,Form Submission,2024-07-03
+EG00271,LD0019,Website Form,Website,CP077,Resource Download,2024-05-16
+EG00273,LD1495,Website Form,Website,CP019,Contact Us Form,2024-11-24
+EG00274,LD0355,Email Campaign,Email,CP036,Newsletter Signup,2024-01-09
+EG00275,LD0602,Trade Show,Trade Show,CP011,Event Registration,2024-12-17
+EG00276,LD0106,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-09
+EG00279,LD0432,Email Campaign,Email,CP080,Newsletter Signup,2024-07-13
+EG00280,LD1345,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-06
+EG00281,LD0008,Website Form,Website,CP075,Chatbot Interaction,2025-06-19
+EG00282,LD0736,Website Form,Website,CP008,Contact Us Form,2025-05-21
+EG00283,LD0825,Website Form,Website,CP088,Form Submission,2025-04-16
+EG00284,LD1385,Webinar,Webinar,CP028,Webinar Registration,2025-03-14
+EG00285,LD0916,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-30
+EG00286,LD0585,Website Form,Website,CP058,Chatbot Interaction,2025-04-10
+EG00291,LD0068,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-02
+EG00293,LD1136,Partner Referral,Email,CP036,Partner Introduction Email,2024-09-22
+EG00299,LD0438,Email Campaign,Email,CP080,Newsletter Signup,2024-05-28
+EG00301,LD0790,Webinar,Webinar,CP028,On-Demand Webinar View,2024-09-07
+EG00302,LD0873,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-01-25
+EG00303,LD0363,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-05-19
+EG00304,LD0366,Email Campaign,Email,CP060,Newsletter Signup,2024-04-20
+EG00305,LD0872,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-04
+EG00306,LD1085,Website Form,Website,CP083,Resource Download,2024-04-04
+EG00308,LD0767,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-15
+EG00310,LD0213,Trade Show,Trade Show,CP006,Product Demo at Booth,2025-05-01
+EG00313,LD0596,Social Media,Social Media,CP045,Story View,2025-06-19
+EG00314,LD0653,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-03-22
+EG00315,LD0459,Website Form,Website,CP037,Resource Download,2025-06-11
+EG00316,LD0458,Partner Referral,Email,CP020,Co-branded Offer Email,2025-04-03
+EG00317,LD1317,Email Campaign,Email,CP066,Email Open,2024-12-21
+EG00319,LD0189,Trade Show,Trade Show,CP051,Event Registration,2025-04-28
+EG00320,LD1368,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-29
+EG00321,LD0094,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-09-09
+EG00323,LD1032,Website Form,Website,CP008,Form Submission,2025-06-15
+EG00324,LD1004,Website Form,Website,CP013,Form Submission,2025-03-21
+EG00328,LD0573,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-16
+EG00329,LD0554,Email Campaign,Email,CP080,Newsletter Signup,2024-07-01
+EG00330,LD1332,Webinar,Webinar,CP069,On-Demand Webinar View,2025-05-06
+EG00333,LD0249,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG00336,LD0639,Email Campaign,Email,CP047,Email Open,2024-07-07
+EG00337,LD0585,Website Form,Website,CP055,Contact Us Form,2025-06-30
+EG00339,LD0796,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-26
+EG00340,LD0058,Partner Referral,Email,CP036,Partner Introduction Email,2025-01-23
+EG00341,LD1154,Website Form,Website,CP019,Resource Download,2025-01-11
+EG00342,LD0475,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-14
+EG00346,LD0814,Email Campaign,Email,CP047,Unsubscribe Event,2024-06-30
+EG00347,LD1325,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-04
+EG00351,LD1202,Partner Referral,Email,CP036,Co-branded Offer Email,2024-11-06
+EG00352,LD1375,Website Form,Website,CP044,Resource Download,2025-03-29
+EG00353,LD1146,Website Form,Website,CP037,Form Submission,2024-11-01
+EG00354,LD1464,Website Form,Website,CP055,Contact Us Form,2025-06-05
+EG00360,LD0222,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-07
+EG00362,LD1377,Webinar,Webinar,CP005,Webinar Registration,2025-01-29
+EG00363,LD1034,Email Campaign,Email,CP020,Unsubscribe Event,2025-06-22
+EG00364,LD0466,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-05-03
+EG00365,LD0396,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-02
+EG00366,LD0644,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-27
+EG00367,LD1050,Trade Show,Trade Show,CP011,Product Demo at Booth,2024-10-15
+EG00369,LD0648,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-24
+EG00372,LD0008,Website Form,Website,CP013,Contact Us Form,2024-06-05
+EG00374,LD0676,Webinar,Webinar,CP082,On-Demand Webinar View,2024-05-04
+EG00378,LD1052,Webinar,Webinar,CP005,Webinar Registration,2024-10-22
+EG00379,LD1065,Partner Referral,Email,CP020,Partner Introduction Email,2025-03-07
+EG00383,LD0877,Website Form,Website,CP019,Contact Us Form,2024-11-19
+EG00384,LD0950,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG00386,LD0273,Trade Show,Trade Show,CP081,Event Registration,2025-04-14
+EG00388,LD0268,Website Form,Website,CP075,Contact Us Form,2025-06-07
+EG00389,LD0151,Website Form,Website,CP083,Contact Us Form,2024-03-29
+EG00390,LD0657,Email Campaign,Email,CP060,Newsletter Signup,2024-04-25
+EG00392,LD0766,Email Campaign,Email,CP060,Email Open,2024-04-18
+EG00393,LD0663,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-28
+EG00394,LD0918,Email Campaign,Email,CP060,Newsletter Signup,2024-04-26
+EG00398,LD0850,Social Media,Social Media,CP070,Social Post Click,2025-06-24
+EG00399,LD0105,Partner Referral,Email,CP020,Co-branded Offer Email,2025-06-29
+EG00400,LD0994,Website Form,Website,CP055,Resource Download,2025-01-03
+EG00407,LD0758,Email Campaign,Email,CP020,Unsubscribe Event,2025-01-10
+EG00411,LD0334,Trade Show,Trade Show,CP006,Event Registration,2024-06-19
+EG00412,LD0886,Email Campaign,Email,CP020,Newsletter Signup,2025-03-11
+EG00413,LD0355,Email Campaign,Email,CP020,Newsletter Signup,2025-07-04
+EG00414,LD0782,Webinar,Webinar,CP038,Webinar Registration,2025-07-07
+EG00415,LD1074,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-07-06
+EG00417,LD1285,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-20
+EG00419,LD1246,Webinar,Webinar,CP064,On-Demand Webinar View,2024-07-30
+EG00422,LD1113,Email Campaign,Email,CP036,Unsubscribe Event,2024-10-17
+EG00424,LD0707,Social Media,Social Media,CP045,Ad View,2025-07-02
+EG00426,LD1356,Social Media,Social Media,CP070,Story View,2025-04-24
+EG00428,LD0011,Email Campaign,Email,CP020,Newsletter Signup,2024-12-29
+EG00429,LD0168,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-18
+EG00430,LD0457,Webinar,Webinar,CP009,On-Demand Webinar View,2025-02-15
+EG00431,LD0724,Trade Show,Trade Show,CP006,Event Registration,2025-06-14
+EG00432,LD1425,Webinar,Webinar,CP005,Webinar Registration,2025-06-19
+EG00433,LD0001,Webinar,Webinar,CP064,On-Demand Webinar View,2024-07-29
+EG00435,LD0315,Email Campaign,Email,CP020,Newsletter Signup,2025-03-10
+EG00436,LD1238,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-28
+EG00438,LD1144,Social Media,Social Media,CP045,Shared Post,2025-07-01
+EG00439,LD1028,Email Campaign,Email,CP080,Newsletter Signup,2024-05-12
+EG00440,LD0765,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-05
+EG00441,LD0632,Social Media,Social Media,CP070,Comment Engagement,2025-05-24
+EG00444,LD1233,Email Campaign,Email,CP080,Email Open,2024-07-12
+EG00445,LD0797,Webinar,Webinar,CP071,On-Demand Webinar View,2024-06-01
+EG00446,LD1359,Trade Show,Trade Show,CP081,Booth Visit,2025-04-05
+EG00448,LD1041,Webinar,Webinar,CP009,On-Demand Webinar View,2025-07-05
+EG00452,LD0419,Email Campaign,Email,CP036,Newsletter Signup,2024-05-04
+EG00455,LD0138,Email Campaign,Email,CP080,Email Open,2024-06-24
+EG00459,LD0943,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG00461,LD0530,Website Form,Website,CP008,Chatbot Interaction,2025-06-08
+EG00470,LD1122,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-06
+EG00472,LD0609,Website Form,Website,CP075,Resource Download,2025-07-03
+EG00473,LD0653,Trade Show,Trade Show,CP051,Event Registration,2025-04-16
+EG00474,LD0737,Trade Show,Trade Show,CP079,Booth Visit,2024-06-21
+EG00479,LD0971,Website Form,Website,CP077,Contact Us Form,2024-09-27
+EG00481,LD0455,Trade Show,Trade Show,CP046,Event Registration,2025-04-14
+EG00482,LD1484,Website Form,Website,CP083,Chatbot Interaction,2024-04-28
+EG00484,LD0241,Social Media,Social Media,CP045,Social Post Click,2025-06-21
+EG00488,LD0936,Website Form,Website,CP055,Chatbot Interaction,2025-01-31
+EG00489,LD0796,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-30
+EG00490,LD1380,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-08
+EG00491,LD1141,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-11
+EG00492,LD0908,Social Media,Social Media,CP045,Social Post Click,2025-07-02
+EG00493,LD0798,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-16
+EG00495,LD0181,Email Campaign,Email,CP060,Email Open,2024-04-06
+EG00496,LD1141,Email Campaign,Email,CP047,Email Open,2024-07-01
+EG00497,LD0560,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-05-03
+EG00498,LD0721,Webinar,Webinar,CP028,On-Demand Webinar View,2025-02-21
+EG00499,LD1483,Email Campaign,Email,CP036,Unsubscribe Event,2025-03-06
+EG00500,LD0229,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-05-26
+EG00501,LD0528,Trade Show,Trade Show,CP030,Booth Visit,2025-05-14
+EG00504,LD1248,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-19
+EG00507,LD0116,Webinar,Webinar,CP005,Webinar Registration,2024-11-23
+EG00508,LD0237,Email Campaign,Email,CP060,Newsletter Signup,2024-04-27
+EG00509,LD1263,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG00510,LD0495,Website Form,Website,CP013,Chatbot Interaction,2025-03-29
+EG00511,LD0264,Partner Referral,Email,CP020,Co-branded Offer Email,2025-06-01
+EG00512,LD1120,Partner Referral,Email,CP060,Partner Introduction Email,2024-03-31
+EG00513,LD0237,Email Campaign,Email,CP036,Unsubscribe Event,2025-03-30
+EG00514,LD0278,Trade Show,Trade Show,CP011,Event Registration,2025-01-16
+EG00517,LD0327,Trade Show,Trade Show,CP030,Booth Visit,2025-05-12
+EG00521,LD0479,Website Form,Website,CP019,Chatbot Interaction,2024-12-09
+EG00522,LD0062,Website Form,Website,CP083,Chatbot Interaction,2024-04-04
+EG00523,LD1403,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-03
+EG00524,LD0812,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG00526,LD0268,Website Form,Website,CP075,Resource Download,2025-06-15
+EG00527,LD0260,Website Form,Website,CP083,Chatbot Interaction,2024-04-22
+EG00529,LD0932,Trade Show,Trade Show,CP046,Event Registration,2025-03-01
+EG00531,LD0867,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-09
+EG00532,LD1307,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG00537,LD0841,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-24
+EG00540,LD0297,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-11
+EG00541,LD0888,Website Form,Website,CP083,Form Submission,2024-05-04
+EG00543,LD1292,Website Form,Website,CP078,Resource Download,2025-05-08
+EG00544,LD0837,Partner Referral,Email,CP036,Co-branded Offer Email,2024-04-21
+EG00545,LD0792,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-06
+EG00546,LD0033,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-22
+EG00548,LD1107,Website Form,Website,CP023,Contact Us Form,2025-06-05
+EG00551,LD0173,Webinar,Webinar,CP065,On-Demand Webinar View,2024-06-06
+EG00554,LD0241,Social Media,Social Media,CP045,Comment Engagement,2025-06-27
+EG00555,LD0278,Trade Show,Trade Show,CP030,Booth Visit,2024-11-07
+EG00556,LD1257,Email Campaign,Email,CP020,Newsletter Signup,2024-12-24
+EG00558,LD0683,Webinar,Webinar,CP043,Webinar Registration,2025-02-04
+EG00561,LD0913,Email Campaign,Email,CP066,Newsletter Signup,2025-01-07
+EG00563,LD1055,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-11
+EG00564,LD0782,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-26
+EG00565,LD0106,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG00566,LD0725,Trade Show,Trade Show,CP081,Booth Visit,2025-04-03
+EG00568,LD1066,Webinar,Webinar,CP005,On-Demand Webinar View,2025-02-06
+EG00569,LD0252,Email Campaign,Email,CP060,Newsletter Signup,2024-04-18
+EG00571,LD0063,Webinar,Webinar,CP064,Webinar Registration,2024-05-10
+EG00573,LD0142,Webinar,Webinar,CP069,Webinar Registration,2025-02-12
+EG00574,LD0593,Webinar,Webinar,CP009,On-Demand Webinar View,2024-11-28
+EG00578,LD1463,Webinar,Webinar,CP065,Webinar Registration,2024-03-15
+EG00582,LD0523,Trade Show,Trade Show,CP001,Event Registration,2024-04-27
+EG00585,LD1289,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-15
+EG00589,LD0615,Trade Show,Trade Show,CP051,Booth Visit,2025-04-05
+EG00590,LD0762,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-30
+EG00592,LD0894,Website Form,Website,CP078,Resource Download,2025-05-15
+EG00595,LD0585,Website Form,Website,CP083,Contact Us Form,2024-04-13
+EG00601,LD0202,Social Media,Social Media,CP045,Comment Engagement,2025-07-02
+EG00602,LD0372,Trade Show,Trade Show,CP046,Event Registration,2025-04-06
+EG00604,LD1338,Email Campaign,Email,CP080,Newsletter Signup,2024-07-01
+EG00605,LD1149,Webinar,Webinar,CP009,On-Demand Webinar View,2025-04-30
+EG00606,LD0892,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-01
+EG00610,LD0330,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-26
+EG00612,LD1428,Email Campaign,Email,CP036,Newsletter Signup,2024-11-17
+EG00616,LD0134,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-03
+EG00619,LD1488,Email Campaign,Email,CP036,Email Open,2024-11-20
+EG00620,LD0868,Website Form,Website,CP044,Form Submission,2025-02-08
+EG00621,LD0707,Social Media,Social Media,CP070,Shared Post,2025-06-05
+EG00623,LD0429,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-06-13
+EG00624,LD0505,Website Form,Website,CP055,Resource Download,2025-02-22
+EG00625,LD0290,Social Media,Social Media,CP045,Comment Engagement,2025-06-27
+EG00626,LD1129,Social Media,Social Media,CP070,Story View,2025-04-22
+EG00628,LD0548,Social Media,Social Media,CP070,Social Post Click,2025-04-28
+EG00631,LD1402,Website Form,Website,CP075,Contact Us Form,2025-05-22
+EG00632,LD0425,Social Media,Social Media,CP070,Ad View,2025-05-20
+EG00633,LD1225,Website Form,Website,CP086,Contact Us Form,2024-12-25
+EG00636,LD0725,Trade Show,Trade Show,CP051,Event Registration,2025-04-10
+EG00638,LD0119,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-01
+EG00643,LD0501,Trade Show,Trade Show,CP011,Product Demo at Booth,2024-12-05
+EG00644,LD1060,Email Campaign,Email,CP060,Email Open,2024-04-27
+EG00647,LD0683,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-03
+EG00649,LD1030,Trade Show,Trade Show,CP051,Booth Visit,2025-04-20
+EG00652,LD0694,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-05-01
+EG00656,LD0992,Social Media,Social Media,CP045,Story View,2025-06-28
+EG00657,LD0679,Trade Show,Trade Show,CP011,Event Registration,2025-01-13
+EG00660,LD0884,Partner Referral,Email,CP036,Co-branded Offer Email,2024-03-16
+EG00661,LD1278,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-04
+EG00662,LD0054,Webinar,Webinar,CP043,On-Demand Webinar View,2024-12-29
+EG00663,LD1435,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-13
+EG00664,LD0407,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-25
+EG00665,LD0097,Website Form,Website,CP077,Contact Us Form,2024-07-16
+EG00668,LD1474,Trade Show,Trade Show,CP079,Product Demo at Booth,2025-01-29
+EG00672,LD1285,Webinar,Webinar,CP043,On-Demand Webinar View,2025-01-24
+EG00674,LD1294,Website Form,Website,CP088,Contact Us Form,2025-04-17
+EG00675,LD0253,Webinar,Webinar,CP043,Webinar Registration,2025-06-20
+EG00676,LD1363,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-06-16
+EG00677,LD1388,Webinar,Webinar,CP043,Webinar Registration,2025-06-07
+EG00684,LD1094,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-06
+EG00688,LD0393,Trade Show,Trade Show,CP001,Booth Visit,2024-05-12
+EG00690,LD0212,Webinar,Webinar,CP028,Webinar Registration,2024-09-10
+EG00691,LD0406,Partner Referral,Email,CP036,Partner Introduction Email,2024-05-31
+EG00696,LD0015,Trade Show,Trade Show,CP079,Booth Visit,2024-06-09
+EG00699,LD0703,Trade Show,Trade Show,CP046,Booth Visit,2024-12-01
+EG00700,LD0188,Social Media,Social Media,CP045,Shared Post,2025-06-18
+EG00702,LD0231,Website Form,Website,CP003,Resource Download,2025-06-13
+EG00704,LD0020,Website Form,Website,CP008,Resource Download,2025-06-27
+EG00709,LD1029,Partner Referral,Email,CP036,Co-branded Offer Email,2025-05-17
+EG00710,LD0940,Email Campaign,Email,CP060,Newsletter Signup,2024-04-29
+EG00711,LD0547,Email Campaign,Email,CP060,Email Open,2024-04-09
+EG00712,LD0219,Social Media,Social Media,CP045,Ad View,2025-07-01
+EG00713,LD0763,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-09
+EG00716,LD1343,Webinar,Webinar,CP069,Webinar Registration,2025-05-21
+EG00721,LD1025,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-06
+EG00722,LD0014,Email Campaign,Email,CP066,Email Open,2024-12-22
+EG00728,LD0436,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-30
+EG00729,LD1471,Partner Referral,Email,CP020,Partner Introduction Email,2025-01-14
+EG00731,LD0056,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-23
+EG00733,LD0522,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-23
+EG00734,LD0262,Email Campaign,Email,CP060,Unsubscribe Event,2024-05-04
+EG00736,LD0062,Website Form,Website,CP004,Contact Us Form,2025-03-01
+EG00738,LD1088,Website Form,Website,CP077,Form Submission,2025-06-10
+EG00742,LD1059,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-03
+EG00743,LD0574,Website Form,Website,CP077,Chatbot Interaction,2024-09-20
+EG00744,LD0535,Website Form,Website,CP078,Form Submission,2025-05-26
+EG00746,LD1003,Email Campaign,Email,CP066,Newsletter Signup,2025-01-05
+EG00747,LD1466,Social Media,Social Media,CP070,Social Post Click,2025-06-28
+EG00749,LD1046,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-07-06
+EG00751,LD0284,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-26
+EG00753,LD1079,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-12-28
+EG00757,LD0573,Partner Referral,Email,CP036,Co-branded Offer Email,2025-07-05
+EG00758,LD1030,Trade Show,Trade Show,CP081,Event Registration,2025-04-15
+EG00759,LD0680,Social Media,Social Media,CP070,Comment Engagement,2025-04-23
+EG00760,LD1163,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-09
+EG00763,LD0793,Website Form,Website,CP055,Chatbot Interaction,2025-04-09
+EG00765,LD0716,Partner Referral,Email,CP020,Co-branded Offer Email,2024-12-24
+EG00767,LD0059,Website Form,Website,CP055,Resource Download,2025-01-01
+EG00768,LD1167,Partner Referral,Email,CP020,Co-branded Offer Email,2025-01-30
+EG00774,LD1031,Webinar,Webinar,CP005,Webinar Registration,2025-06-07
+EG00775,LD0513,Webinar,Webinar,CP065,Webinar Registration,2024-05-17
+EG00776,LD1267,Webinar,Webinar,CP038,Webinar Registration,2025-04-18
+EG00777,LD1140,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-15
+EG00778,LD1163,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-16
+EG00780,LD0965,Partner Referral,Email,CP036,Partner Introduction Email,2025-05-31
+EG00782,LD1029,Partner Referral,Email,CP036,Co-branded Offer Email,2025-07-08
+EG00786,LD0870,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-13
+EG00791,LD1253,Webinar,Webinar,CP064,Webinar Registration,2024-07-20
+EG00794,LD1117,Social Media,Social Media,CP045,Ad View,2025-06-30
+EG00796,LD1459,Email Campaign,Email,CP080,Email Open,2024-07-05
+EG00799,LD0297,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-06-01
+EG00800,LD0356,Social Media,Social Media,CP070,Shared Post,2025-06-14
+EG00802,LD0035,Trade Show,Trade Show,CP030,Booth Visit,2024-10-22
+EG00804,LD1004,Website Form,Website,CP075,Resource Download,2025-05-23
+EG00805,LD0867,Webinar,Webinar,CP082,On-Demand Webinar View,2024-05-04
+EG00806,LD0930,Website Form,Website,CP013,Chatbot Interaction,2025-03-16
+EG00808,LD0445,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-02
+EG00809,LD1488,Email Campaign,Email,CP060,Newsletter Signup,2024-04-15
+EG00812,LD1074,Trade Show,Trade Show,CP030,Event Registration,2025-01-02
+EG00813,LD0975,Email Campaign,Email,CP066,Email Open,2025-01-16
+EG00814,LD1098,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-24
+EG00816,LD0756,Social Media,Social Media,CP045,Shared Post,2025-06-28
+EG00818,LD0714,Trade Show,Trade Show,CP011,Event Registration,2024-10-29
+EG00819,LD0089,Trade Show,Trade Show,CP079,Product Demo at Booth,2025-03-24
+EG00821,LD1224,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-08
+EG00824,LD0971,Website Form,Website,CP083,Form Submission,2024-04-01
+EG00825,LD0811,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-21
+EG00826,LD1306,Webinar,Webinar,CP049,On-Demand Webinar View,2025-06-17
+EG00828,LD1045,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-12
+EG00830,LD0701,Email Campaign,Email,CP047,Email Open,2024-07-03
+EG00831,LD1361,Website Form,Website,CP019,Contact Us Form,2024-11-20
+EG00833,LD0226,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-04
+EG00835,LD0174,Trade Show,Trade Show,CP030,Lead Badge Scan,2024-12-09
+EG00837,LD1154,Website Form,Website,CP019,Form Submission,2024-12-07
+EG00844,LD0067,Website Form,Website,CP086,Chatbot Interaction,2025-03-31
+EG00848,LD0105,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-25
+EG00849,LD0231,Website Form,Website,CP013,Chatbot Interaction,2024-08-27
+EG00850,LD0670,Email Campaign,Email,CP020,Email Open,2025-02-08
+EG00851,LD0898,Email Campaign,Email,CP020,Newsletter Signup,2025-06-21
+EG00852,LD1104,Email Campaign,Email,CP060,Email Open,2024-04-08
+EG00853,LD0318,Webinar,Webinar,CP064,Webinar Registration,2024-11-05
+EG00856,LD1028,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG00857,LD1192,Webinar,Webinar,CP064,On-Demand Webinar View,2024-04-30
+EG00861,LD1066,Webinar,Webinar,CP028,Webinar Registration,2024-11-11
+EG00864,LD1323,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-11
+EG00865,LD1418,Email Campaign,Email,CP036,Unsubscribe Event,2025-06-26
+EG00867,LD0895,Email Campaign,Email,CP060,Newsletter Signup,2024-04-27
+EG00871,LD1225,Website Form,Website,CP055,Form Submission,2025-05-31
+EG00873,LD0311,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-06
+EG00874,LD1116,Webinar,Webinar,CP043,Webinar Registration,2025-01-16
+EG00875,LD1026,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-21
+EG00877,LD0513,Webinar,Webinar,CP065,On-Demand Webinar View,2024-05-14
+EG00878,LD0304,Social Media,Social Media,CP045,Social Post Click,2025-07-01
+EG00879,LD0226,Partner Referral,Email,CP036,Partner Introduction Email,2024-06-28
+EG00880,LD1372,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-03
+EG00881,LD0329,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-12
+EG00882,LD0682,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-20
+EG00883,LD0978,Trade Show,Trade Show,CP046,Event Registration,2025-03-08
+EG00884,LD1318,Webinar,Webinar,CP071,Webinar Registration,2024-06-04
+EG00885,LD1272,Website Form,Website,CP058,Contact Us Form,2025-05-29
+EG00892,LD0318,Webinar,Webinar,CP049,Webinar Registration,2025-06-28
+EG00897,LD1207,Email Campaign,Email,CP047,Email Open,2024-06-30
+EG00898,LD0634,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-27
+EG00899,LD1000,Trade Show,Trade Show,CP030,Event Registration,2025-04-11
+EG00903,LD0374,Email Campaign,Email,CP020,Unsubscribe Event,2025-06-14
+EG00904,LD1196,Website Form,Website,CP003,Form Submission,2025-01-12
+EG00907,LD1121,Email Campaign,Email,CP066,Email Open,2024-12-20
+EG00908,LD1162,Social Media,Social Media,CP070,Shared Post,2025-07-02
+EG00910,LD0202,Social Media,Social Media,CP070,Comment Engagement,2025-05-04
+EG00911,LD0240,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-28
+EG00912,LD1284,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-24
+EG00913,LD1300,Webinar,Webinar,CP065,Webinar Registration,2024-06-13
+EG00915,LD0987,Website Form,Website,CP016,Chatbot Interaction,2025-07-06
+EG00916,LD1453,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-05-01
+EG00919,LD0460,Trade Show,Trade Show,CP048,Event Registration,2025-05-22
+EG00921,LD0137,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-17
+EG00922,LD0780,Website Form,Website,CP004,Resource Download,2025-06-02
+EG00923,LD1093,Trade Show,Trade Show,CP081,Event Registration,2025-04-20
+EG00925,LD0848,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-06-17
+EG00926,LD0884,Partner Referral,Email,CP020,Co-branded Offer Email,2025-05-22
+EG00927,LD0738,Trade Show,Trade Show,CP046,Lead Badge Scan,2024-12-01
+EG00930,LD0702,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-19
+EG00932,LD1391,Email Campaign,Email,CP047,Email Open,2024-07-02
+EG00933,LD1215,Partner Referral,Email,CP036,Partner Introduction Email,2024-09-29
+EG00934,LD0675,Trade Show,Trade Show,CP048,Booth Visit,2025-07-06
+EG00936,LD0442,Social Media,Social Media,CP045,Ad View,2025-06-27
+EG00937,LD0150,Webinar,Webinar,CP028,Webinar Registration,2025-01-10
+EG00939,LD0928,Website Form,Website,CP055,Form Submission,2025-07-06
+EG00943,LD0717,Website Form,Website,CP037,Chatbot Interaction,2024-11-12
+EG00945,LD1160,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-06-03
+EG00948,LD0124,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-21
+EG00949,LD1392,Webinar,Webinar,CP009,Webinar Registration,2024-11-21
+EG00950,LD0954,Partner Referral,Email,CP020,Partner Introduction Email,2025-05-17
+EG00951,LD0152,Social Media,Social Media,CP045,Comment Engagement,2025-07-08
+EG00953,LD0654,Social Media,Social Media,CP045,Story View,2025-06-23
+EG00954,LD1387,Trade Show,Trade Show,CP011,Booth Visit,2025-05-15
+EG00956,LD1410,Website Form,Website,CP088,Chatbot Interaction,2025-04-29
+EG00959,LD1490,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-27
+EG00961,LD0962,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-08
+EG00964,LD1267,Webinar,Webinar,CP065,Webinar Registration,2024-02-25
+EG00965,LD1022,Webinar,Webinar,CP065,Webinar Registration,2024-04-08
+EG00966,LD1003,Email Campaign,Email,CP080,Email Open,2024-06-23
+EG00971,LD1201,Social Media,Social Media,CP045,Story View,2025-07-01
+EG00972,LD0197,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-03-03
+EG00974,LD0446,Social Media,Social Media,CP070,Story View,2025-06-11
+EG00975,LD0955,Webinar,Webinar,CP038,On-Demand Webinar View,2025-04-26
+EG00976,LD0526,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-16
+EG00977,LD0106,Partner Referral,Email,CP036,Partner Introduction Email,2024-11-22
+EG00979,LD0032,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-22
+EG00984,LD0528,Trade Show,Trade Show,CP006,Booth Visit,2025-02-10
+EG00985,LD0523,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-20
+EG00987,LD0348,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-26
+EG00988,LD1395,Website Form,Website,CP078,Contact Us Form,2025-05-03
+EG00991,LD0618,Social Media,Social Media,CP070,Shared Post,2025-05-06
+EG00993,LD0412,Webinar,Webinar,CP038,On-Demand Webinar View,2025-07-08
+EG00994,LD0020,Website Form,Website,CP055,Form Submission,2025-04-24
+EG00996,LD1397,Social Media,Social Media,CP045,Story View,2025-06-26
+EG00997,LD1082,Email Campaign,Email,CP060,Newsletter Signup,2024-04-01
+EG00998,LD0751,Email Campaign,Email,CP080,Email Open,2024-05-24
+EG00999,LD0841,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG01000,LD1186,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-01
+EG01004,LD0986,Website Form,Website,CP058,Form Submission,2025-07-07
+EG01007,LD0398,Webinar,Webinar,CP069,On-Demand Webinar View,2025-02-24
+EG01008,LD0911,Email Campaign,Email,CP060,Email Open,2024-04-13
+EG01009,LD0578,Website Form,Website,CP008,Form Submission,2024-11-06
+EG01012,LD0874,Website Form,Website,CP023,Resource Download,2025-05-18
+EG01014,LD0837,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-02
+EG01015,LD0710,Webinar,Webinar,CP009,Webinar Registration,2025-02-10
+EG01018,LD0716,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-29
+EG01019,LD0830,Email Campaign,Email,CP020,Unsubscribe Event,2024-12-31
+EG01020,LD0105,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-27
+EG01021,LD0654,Social Media,Social Media,CP070,Story View,2025-06-07
+EG01023,LD1354,Website Form,Website,CP055,Chatbot Interaction,2025-03-04
+EG01024,LD0195,Trade Show,Trade Show,CP079,Product Demo at Booth,2025-03-10
+EG01026,LD0737,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-16
+EG01027,LD0386,Trade Show,Trade Show,CP011,Event Registration,2025-01-17
+EG01029,LD1393,Website Form,Website,CP077,Resource Download,2025-03-26
+EG01030,LD0198,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-15
+EG01031,LD0457,Webinar,Webinar,CP082,Webinar Registration,2024-05-03
+EG01034,LD0033,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-09
+EG01035,LD1394,Email Campaign,Email,CP036,Newsletter Signup,2025-05-27
+EG01037,LD1049,Social Media,Social Media,CP070,Ad View,2025-06-12
+EG01038,LD0796,Email Campaign,Email,CP036,Email Open,2024-03-09
+EG01040,LD0369,Trade Show,Trade Show,CP051,Event Registration,2025-04-14
+EG01045,LD0297,Trade Show,Trade Show,CP006,Booth Visit,2025-03-30
+EG01046,LD1215,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-05
+EG01047,LD0996,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-14
+EG01048,LD0562,Email Campaign,Email,CP066,Newsletter Signup,2025-01-26
+EG01052,LD1379,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-02-26
+EG01053,LD0136,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-03
+EG01054,LD0431,Trade Show,Trade Show,CP048,Event Registration,2025-06-23
+EG01056,LD0521,Trade Show,Trade Show,CP079,Lead Badge Scan,2025-02-22
+EG01057,LD0735,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-05-15
+EG01058,LD1282,Social Media,Social Media,CP070,Shared Post,2025-06-17
+EG01061,LD0403,Webinar,Webinar,CP064,Webinar Registration,2024-06-18
+EG01065,LD0140,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-05
+EG01066,LD1409,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-28
+EG01070,LD1395,Website Form,Website,CP086,Chatbot Interaction,2025-04-25
+EG01071,LD0898,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-27
+EG01074,LD0279,Partner Referral,Email,CP036,Co-branded Offer Email,2024-05-23
+EG01076,LD0422,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-10
+EG01078,LD1377,Webinar,Webinar,CP065,Webinar Registration,2024-02-12
+EG01080,LD0522,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-21
+EG01083,LD1401,Website Form,Website,CP077,Contact Us Form,2024-06-19
+EG01086,LD1048,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-04
+EG01087,LD0571,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-27
+EG01089,LD0797,Webinar,Webinar,CP064,On-Demand Webinar View,2024-04-22
+EG01091,LD1456,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-27
+EG01093,LD0873,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-01
+EG01094,LD0700,Email Campaign,Email,CP080,Newsletter Signup,2024-07-03
+EG01095,LD0270,Trade Show,Trade Show,CP048,Event Registration,2025-05-21
+EG01102,LD1042,Trade Show,Trade Show,CP011,Booth Visit,2025-05-15
+EG01103,LD0949,Trade Show,Trade Show,CP030,Event Registration,2025-04-18
+EG01104,LD0819,Website Form,Website,CP088,Form Submission,2025-03-21
+EG01105,LD0360,Trade Show,Trade Show,CP006,Booth Visit,2025-06-06
+EG01112,LD1215,Partner Referral,Email,CP036,Co-branded Offer Email,2024-06-06
+EG01115,LD0668,Trade Show,Trade Show,CP081,Booth Visit,2025-04-23
+EG01116,LD1357,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-01
+EG01118,LD0653,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-05-02
+EG01120,LD0749,Social Media,Social Media,CP070,Shared Post,2025-06-22
+EG01123,LD1175,Email Campaign,Email,CP020,Email Open,2025-05-01
+EG01125,LD0394,Website Form,Website,CP003,Form Submission,2025-01-21
+EG01127,LD0269,Webinar,Webinar,CP028,Webinar Registration,2024-11-09
+EG01128,LD0995,Social Media,Social Media,CP070,Shared Post,2025-04-28
+EG01129,LD0635,Social Media,Social Media,CP045,Social Post Click,2025-06-21
+EG01132,LD0572,Social Media,Social Media,CP045,Comment Engagement,2025-07-06
+EG01133,LD0954,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-07
+EG01134,LD0043,Website Form,Website,CP086,Form Submission,2025-03-13
+EG01136,LD0036,Social Media,Social Media,CP045,Comment Engagement,2025-07-06
+EG01137,LD1154,Website Form,Website,CP077,Chatbot Interaction,2024-06-23
+EG01139,LD0309,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-14
+EG01140,LD1290,Trade Show,Trade Show,CP011,Lead Badge Scan,2024-11-19
+EG01141,LD0277,Email Campaign,Email,CP066,Email Open,2025-01-16
+EG01143,LD1457,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG01144,LD1238,Trade Show,Trade Show,CP079,Event Registration,2025-03-23
+EG01145,LD1319,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-30
+EG01148,LD1169,Trade Show,Trade Show,CP051,Booth Visit,2025-04-23
+EG01150,LD0517,Trade Show,Trade Show,CP006,Booth Visit,2024-11-27
+EG01151,LD0637,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-25
+EG01152,LD1350,Trade Show,Trade Show,CP079,Product Demo at Booth,2024-06-08
+EG01153,LD0817,Social Media,Social Media,CP045,Ad View,2025-07-05
+EG01154,LD1205,Trade Show,Trade Show,CP079,Booth Visit,2024-10-28
+EG01156,LD0614,Website Form,Website,CP058,Resource Download,2025-02-19
+EG01159,LD0166,Webinar,Webinar,CP028,Webinar Registration,2024-12-10
+EG01161,LD0154,Social Media,Social Media,CP070,Comment Engagement,2025-05-17
+EG01162,LD1286,Webinar,Webinar,CP038,Webinar Registration,2025-04-18
+EG01163,LD1195,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG01166,LD0837,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-21
+EG01168,LD0252,Email Campaign,Email,CP066,Newsletter Signup,2025-01-24
+EG01169,LD1011,Email Campaign,Email,CP036,Newsletter Signup,2025-06-13
+EG01171,LD0642,Social Media,Social Media,CP070,Story View,2025-05-20
+EG01172,LD1248,Partner Referral,Email,CP036,Partner Introduction Email,2024-04-30
+EG01173,LD1336,Website Form,Website,CP023,Form Submission,2025-07-05
+EG01176,LD0758,Email Campaign,Email,CP047,Email Open,2024-07-08
+EG01177,LD0410,Website Form,Website,CP055,Contact Us Form,2025-04-17
+EG01178,LD0823,Email Campaign,Email,CP066,Newsletter Signup,2024-12-26
+EG01183,LD0277,Email Campaign,Email,CP060,Newsletter Signup,2024-04-16
+EG01186,LD0081,Email Campaign,Email,CP020,Email Open,2025-01-24
+EG01187,LD1272,Website Form,Website,CP008,Chatbot Interaction,2025-06-03
+EG01188,LD1455,Email Campaign,Email,CP020,Newsletter Signup,2025-02-15
+EG01189,LD0320,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-04
+EG01193,LD0240,Partner Referral,Email,CP036,Partner Introduction Email,2024-09-15
+EG01196,LD0625,Webinar,Webinar,CP049,On-Demand Webinar View,2025-06-24
+EG01199,LD1458,Trade Show,Trade Show,CP081,Booth Visit,2025-04-01
+EG01201,LD1383,Social Media,Social Media,CP070,Comment Engagement,2025-04-18
+EG01208,LD0846,Webinar,Webinar,CP038,Webinar Registration,2025-04-14
+EG01209,LD0887,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-12
+EG01210,LD0419,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-09
+EG01212,LD0857,Website Form,Website,CP019,Contact Us Form,2024-11-22
+EG01213,LD0970,Partner Referral,Email,CP036,Co-branded Offer Email,2024-11-17
+EG01215,LD0452,Social Media,Social Media,CP045,Social Post Click,2025-07-04
+EG01216,LD1432,Trade Show,Trade Show,CP011,Booth Visit,2025-04-01
+EG01219,LD0968,Social Media,Social Media,CP070,Shared Post,2025-06-03
+EG01221,LD1158,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-31
+EG01224,LD0008,Website Form,Website,CP088,Chatbot Interaction,2025-03-07
+EG01225,LD0147,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-06
+EG01226,LD1265,Website Form,Website,CP044,Resource Download,2025-07-07
+EG01232,LD0722,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-24
+EG01235,LD0553,Email Campaign,Email,CP036,Email Open,2024-09-11
+EG01239,LD0453,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-03
+EG01241,LD0305,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-14
+EG01242,LD1395,Website Form,Website,CP058,Form Submission,2025-06-06
+EG01246,LD0960,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-02
+EG01247,LD0348,Trade Show,Trade Show,CP048,Booth Visit,2025-05-29
+EG01249,LD0821,Website Form,Website,CP077,Chatbot Interaction,2025-06-29
+EG01253,LD0395,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-06-10
+EG01255,LD0988,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-05
+EG01256,LD1481,Webinar,Webinar,CP009,Webinar Registration,2024-12-30
+EG01257,LD0459,Website Form,Website,CP058,Form Submission,2025-06-04
+EG01261,LD0012,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-03
+EG01262,LD0775,Email Campaign,Email,CP066,Email Open,2025-01-02
+EG01263,LD0239,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-02
+EG01264,LD1248,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-12
+EG01266,LD0320,Partner Referral,Email,CP020,Partner Introduction Email,2025-01-10
+EG01267,LD1281,Webinar,Webinar,CP071,Webinar Registration,2024-04-28
+EG01269,LD0140,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-03
+EG01272,LD0232,Trade Show,Trade Show,CP001,Event Registration,2024-06-01
+EG01275,LD1341,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-25
+EG01276,LD0675,Trade Show,Trade Show,CP079,Event Registration,2024-04-14
+EG01277,LD0223,Email Campaign,Email,CP036,Email Open,2024-12-22
+EG01278,LD0054,Webinar,Webinar,CP065,Webinar Registration,2024-04-01
+EG01280,LD0830,Email Campaign,Email,CP080,Email Open,2024-05-23
+EG01281,LD0736,Website Form,Website,CP078,Chatbot Interaction,2025-05-30
+EG01287,LD1403,Trade Show,Trade Show,CP030,Product Demo at Booth,2025-06-12
+EG01288,LD0902,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-06
+EG01290,LD0923,Trade Show,Trade Show,CP081,Event Registration,2025-04-11
+EG01291,LD0948,Email Campaign,Email,CP080,Email Open,2024-05-12
+EG01293,LD0331,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-13
+EG01294,LD1364,Webinar,Webinar,CP069,Webinar Registration,2025-04-21
+EG01296,LD1148,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-23
+EG01297,LD0674,Trade Show,Trade Show,CP051,Event Registration,2025-04-22
+EG01302,LD1423,Social Media,Social Media,CP070,Story View,2025-06-10
+EG01303,LD0816,Webinar,Webinar,CP069,On-Demand Webinar View,2025-05-23
+EG01310,LD0572,Social Media,Social Media,CP045,Comment Engagement,2025-06-28
+EG01311,LD1323,Trade Show,Trade Show,CP001,Event Registration,2024-04-22
+EG01312,LD0037,Email Campaign,Email,CP066,Email Open,2024-12-26
+EG01314,LD0279,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-25
+EG01315,LD0738,Trade Show,Trade Show,CP006,Event Registration,2024-05-03
+EG01318,LD0188,Social Media,Social Media,CP070,Comment Engagement,2025-06-01
+EG01320,LD0165,Email Campaign,Email,CP047,Email Open,2024-07-02
+EG01321,LD1027,Social Media,Social Media,CP045,Comment Engagement,2025-07-02
+EG01322,LD0030,Website Form,Website,CP088,Form Submission,2025-04-17
+EG01324,LD1381,Website Form,Website,CP078,Chatbot Interaction,2025-05-20
+EG01325,LD1147,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-01-20
+EG01326,LD0897,Social Media,Social Media,CP045,Comment Engagement,2025-07-01
+EG01329,LD0801,Trade Show,Trade Show,CP030,Booth Visit,2025-03-12
+EG01331,LD0767,Partner Referral,Email,CP020,Co-branded Offer Email,2025-01-23
+EG01338,LD0749,Social Media,Social Media,CP070,Social Post Click,2025-05-13
+EG01339,LD0456,Email Campaign,Email,CP060,Email Open,2024-04-10
+EG01344,LD0917,Partner Referral,Email,CP036,Partner Introduction Email,2025-03-26
+EG01345,LD0440,Website Form,Website,CP086,Chatbot Interaction,2025-01-06
+EG01353,LD0408,Website Form,Website,CP004,Contact Us Form,2025-01-31
+EG01355,LD1205,Trade Show,Trade Show,CP051,Booth Visit,2025-04-24
+EG01356,LD1402,Website Form,Website,CP023,Contact Us Form,2025-05-06
+EG01357,LD1371,Trade Show,Trade Show,CP001,Event Registration,2024-05-25
+EG01358,LD0126,Trade Show,Trade Show,CP006,Booth Visit,2024-10-08
+EG01360,LD0770,Social Media,Social Media,CP070,Ad View,2025-05-10
+EG01363,LD0498,Social Media,Social Media,CP070,Comment Engagement,2025-06-06
+EG01364,LD0537,Social Media,Social Media,CP045,Social Post Click,2025-06-22
+EG01368,LD1495,Website Form,Website,CP086,Chatbot Interaction,2025-03-19
+EG01370,LD0503,Trade Show,Trade Show,CP046,Event Registration,2025-02-05
+EG01371,LD1010,Social Media,Social Media,CP045,Story View,2025-07-05
+EG01372,LD0679,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-06-05
+EG01373,LD1275,Website Form,Website,CP078,Resource Download,2025-07-03
+EG01376,LD0624,Email Campaign,Email,CP080,Email Open,2024-06-23
+EG01377,LD0587,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-08
+EG01378,LD0406,Partner Referral,Email,CP020,Partner Introduction Email,2025-03-13
+EG01380,LD1151,Email Campaign,Email,CP066,Newsletter Signup,2025-01-23
+EG01383,LD0751,Email Campaign,Email,CP080,Email Open,2024-07-08
+EG01387,LD0091,Webinar,Webinar,CP069,Webinar Registration,2025-05-23
+EG01388,LD0349,Website Form,Website,CP008,Resource Download,2025-01-25
+EG01391,LD0404,Website Form,Website,CP044,Chatbot Interaction,2024-10-16
+EG01396,LD1492,Website Form,Website,CP075,Contact Us Form,2025-06-02
+EG01400,LD0560,Trade Show,Trade Show,CP051,Event Registration,2025-04-30
+EG01401,LD0743,Website Form,Website,CP055,Resource Download,2025-01-23
+EG01404,LD0185,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-05
+EG01405,LD0590,Website Form,Website,CP088,Chatbot Interaction,2025-04-27
+EG01406,LD1410,Website Form,Website,CP004,Resource Download,2025-02-24
+EG01407,LD0057,Social Media,Social Media,CP070,Story View,2025-06-10
+EG01410,LD1066,Webinar,Webinar,CP065,Webinar Registration,2024-02-29
+EG01414,LD1333,Email Campaign,Email,CP047,Email Open,2024-07-02
+EG01416,LD0611,Partner Referral,Email,CP036,Co-branded Offer Email,2025-06-22
+EG01418,LD1004,Website Form,Website,CP086,Resource Download,2025-04-14
+EG01420,LD1488,Email Campaign,Email,CP060,Email Open,2024-04-05
+EG01421,LD0504,Website Form,Website,CP058,Form Submission,2025-02-11
+EG01423,LD0534,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-23
+EG01424,LD1103,Email Campaign,Email,CP036,Email Open,2025-06-12
+EG01428,LD0200,Email Campaign,Email,CP060,Newsletter Signup,2024-04-01
+EG01431,LD0434,Email Campaign,Email,CP047,Newsletter Signup,2024-07-08
+EG01432,LD1027,Social Media,Social Media,CP070,Social Post Click,2025-05-04
+EG01436,LD1302,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-07
+EG01437,LD1121,Email Campaign,Email,CP036,Unsubscribe Event,2024-09-30
+EG01438,LD0429,Trade Show,Trade Show,CP006,Booth Visit,2025-01-04
+EG01439,LD0269,Webinar,Webinar,CP028,Webinar Registration,2025-02-06
+EG01440,LD0750,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-02
+EG01441,LD1228,Partner Referral,Email,CP036,Partner Introduction Email,2024-05-27
+EG01442,LD0181,Email Campaign,Email,CP080,Newsletter Signup,2024-06-03
+EG01443,LD0167,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-03
+EG01445,LD0919,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-13
+EG01446,LD1021,Social Media,Social Media,CP045,Social Post Click,2025-07-01
+EG01447,LD1089,Webinar,Webinar,CP009,On-Demand Webinar View,2025-01-18
+EG01450,LD0654,Social Media,Social Media,CP045,Comment Engagement,2025-06-23
+EG01451,LD0428,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-08
+EG01452,LD0874,Website Form,Website,CP003,Chatbot Interaction,2024-08-28
+EG01454,LD0222,Webinar,Webinar,CP028,Webinar Registration,2025-04-03
+EG01455,LD1190,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-04-03
+EG01456,LD0380,Webinar,Webinar,CP065,On-Demand Webinar View,2024-05-19
+EG01457,LD0892,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-29
+EG01460,LD0415,Webinar,Webinar,CP043,Webinar Registration,2025-06-27
+EG01462,LD0440,Website Form,Website,CP044,Form Submission,2025-06-25
+EG01463,LD0925,Social Media,Social Media,CP045,Ad View,2025-06-28
+EG01464,LD0004,Website Form,Website,CP019,Contact Us Form,2024-12-29
+EG01466,LD1305,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-10
+EG01467,LD0988,Trade Show,Trade Show,CP046,Lead Badge Scan,2024-11-27
+EG01468,LD1172,Social Media,Social Media,CP045,Shared Post,2025-06-20
+EG01469,LD1471,Partner Referral,Email,CP060,Partner Introduction Email,2024-03-28
+EG01470,LD1219,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-21
+EG01472,LD0515,Website Form,Website,CP077,Contact Us Form,2025-06-27
+EG01474,LD0140,Partner Referral,Email,CP036,Co-branded Offer Email,2024-04-03
+EG01475,LD0414,Email Campaign,Email,CP047,Email Open,2024-07-05
+EG01476,LD1273,Partner Referral,Email,CP020,Partner Introduction Email,2025-03-17
+EG01478,LD0028,Partner Referral,Email,CP060,Co-branded Offer Email,2024-05-04
+EG01479,LD0502,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-25
+EG01481,LD0387,Website Form,Website,CP088,Contact Us Form,2025-04-14
+EG01488,LD1200,Partner Referral,Email,CP036,Partner Introduction Email,2025-01-23
+EG01489,LD0719,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-06-09
+EG01491,LD1194,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-15
+EG01493,LD0932,Trade Show,Trade Show,CP030,Lead Badge Scan,2024-12-27
+EG01495,LD1335,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-09
+EG01496,LD0317,Webinar,Webinar,CP028,On-Demand Webinar View,2025-03-02
+EG01502,LD0908,Social Media,Social Media,CP070,Shared Post,2025-06-26
+EG01503,LD1329,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-19
+EG01505,LD1041,Webinar,Webinar,CP028,Webinar Registration,2024-10-02
+EG01510,LD1255,Webinar,Webinar,CP065,On-Demand Webinar View,2024-06-02
+EG01513,LD1307,Email Campaign,Email,CP036,Newsletter Signup,2025-06-26
+EG01514,LD0657,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-01
+EG01516,LD0010,Social Media,Social Media,CP070,Social Post Click,2025-05-27
+EG01517,LD0494,Email Campaign,Email,CP066,Email Open,2025-01-07
+EG01518,LD1142,Webinar,Webinar,CP005,Webinar Registration,2025-05-15
+EG01520,LD0420,Trade Show,Trade Show,CP051,Booth Visit,2025-04-21
+EG01522,LD0883,Website Form,Website,CP077,Resource Download,2024-12-08
+EG01525,LD0117,Website Form,Website,CP058,Form Submission,2025-04-02
+EG01528,LD1301,Trade Show,Trade Show,CP046,Booth Visit,2024-12-04
+EG01531,LD0755,Webinar,Webinar,CP028,On-Demand Webinar View,2024-08-21
+EG01532,LD1352,Webinar,Webinar,CP064,On-Demand Webinar View,2025-03-25
+EG01533,LD0595,Social Media,Social Media,CP070,Story View,2025-06-18
+EG01535,LD0501,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-25
+EG01539,LD0058,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-23
+EG01542,LD1176,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-31
+EG01546,LD0199,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-27
+EG01549,LD1091,Website Form,Website,CP078,Contact Us Form,2025-05-17
+EG01550,LD0539,Email Campaign,Email,CP066,Newsletter Signup,2025-01-06
+EG01551,LD0396,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-08
+EG01552,LD1059,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-10
+EG01553,LD0599,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-05
+EG01556,LD0649,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-27
+EG01557,LD0175,Email Campaign,Email,CP020,Unsubscribe Event,2025-05-30
+EG01558,LD1184,Social Media,Social Media,CP045,Comment Engagement,2025-06-28
+EG01559,LD1426,Website Form,Website,CP055,Contact Us Form,2025-06-18
+EG01564,LD1447,Partner Referral,Email,CP060,Co-branded Offer Email,2024-03-31
+EG01566,LD1365,Social Media,Social Media,CP045,Social Post Click,2025-07-01
+EG01567,LD1081,Email Campaign,Email,CP060,Email Open,2024-04-12
+EG01573,LD0144,Webinar,Webinar,CP064,On-Demand Webinar View,2024-10-19
+EG01578,LD0077,Website Form,Website,CP088,Resource Download,2025-03-09
+EG01580,LD1128,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-23
+EG01585,LD0185,Email Campaign,Email,CP060,Newsletter Signup,2024-04-13
+EG01588,LD1303,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-02
+EG01591,LD0672,Partner Referral,Email,CP036,Co-branded Offer Email,2024-10-02
+EG01594,LD0115,Partner Referral,Email,CP020,Co-branded Offer Email,2025-03-23
+EG01597,LD0316,Trade Show,Trade Show,CP011,Event Registration,2025-02-09
+EG01599,LD1042,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-05-04
+EG01600,LD1340,Social Media,Social Media,CP045,Social Post Click,2025-06-30
+EG01601,LD0218,Trade Show,Trade Show,CP046,Booth Visit,2025-05-24
+EG01604,LD0693,Website Form,Website,CP088,Resource Download,2025-04-11
+EG01605,LD0499,Webinar,Webinar,CP028,Webinar Registration,2024-09-21
+EG01606,LD0222,Webinar,Webinar,CP071,Webinar Registration,2024-05-07
+EG01607,LD0245,Social Media,Social Media,CP070,Comment Engagement,2025-06-20
+EG01608,LD0610,Trade Show,Trade Show,CP006,Booth Visit,2024-12-16
+EG01609,LD1397,Social Media,Social Media,CP045,Story View,2025-06-27
+EG01611,LD0413,Social Media,Social Media,CP045,Shared Post,2025-06-22
+EG01616,LD0670,Email Campaign,Email,CP060,Newsletter Signup,2024-04-07
+EG01617,LD0511,Trade Show,Trade Show,CP011,Booth Visit,2025-02-15
+EG01618,LD1149,Webinar,Webinar,CP043,Webinar Registration,2025-05-16
+EG01619,LD0174,Trade Show,Trade Show,CP046,Booth Visit,2025-04-18
+EG01620,LD1363,Trade Show,Trade Show,CP030,Event Registration,2025-05-08
+EG01621,LD0071,Website Form,Website,CP008,Form Submission,2025-01-16
+EG01623,LD0193,Social Media,Social Media,CP045,Social Post Click,2025-06-19
+EG01624,LD1016,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-12
+EG01625,LD0710,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-08
+EG01626,LD1287,Social Media,Social Media,CP045,Ad View,2025-06-26
+EG01627,LD0287,Email Campaign,Email,CP066,Newsletter Signup,2025-01-12
+EG01629,LD0299,Website Form,Website,CP037,Contact Us Form,2025-05-13
+EG01630,LD0587,Partner Referral,Email,CP020,Partner Introduction Email,2025-04-11
+EG01632,LD1177,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG01638,LD1146,Website Form,Website,CP016,Chatbot Interaction,2025-06-12
+EG01640,LD0675,Trade Show,Trade Show,CP046,Booth Visit,2025-04-10
+EG01641,LD0186,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-29
+EG01644,LD1128,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-11
+EG01646,LD0718,Partner Referral,Email,CP036,Partner Introduction Email,2024-11-01
+EG01648,LD1198,Webinar,Webinar,CP082,Webinar Registration,2024-05-02
+EG01649,LD0400,Partner Referral,Email,CP060,Partner Introduction Email,2024-03-30
+EG01650,LD1162,Social Media,Social Media,CP070,Ad View,2025-05-30
+EG01651,LD0880,Webinar,Webinar,CP005,Webinar Registration,2025-03-26
+EG01654,LD0781,Website Form,Website,CP077,Form Submission,2025-03-23
+EG01659,LD1161,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-01-15
+EG01661,LD1102,Email Campaign,Email,CP066,Email Open,2025-01-01
+EG01663,LD0198,Webinar,Webinar,CP038,Webinar Registration,2025-04-19
+EG01665,LD0746,Website Form,Website,CP077,Contact Us Form,2024-12-08
+EG01666,LD0720,Website Form,Website,CP058,Resource Download,2025-03-18
+EG01667,LD1384,Social Media,Social Media,CP045,Ad View,2025-07-07
+EG01668,LD0929,Website Form,Website,CP058,Chatbot Interaction,2025-03-27
+EG01676,LD0790,Webinar,Webinar,CP082,Webinar Registration,2024-05-04
+EG01677,LD1500,Website Form,Website,CP055,Form Submission,2024-12-19
+EG01680,LD0535,Website Form,Website,CP058,Form Submission,2025-03-16
+EG01683,LD1047,Website Form,Website,CP077,Chatbot Interaction,2025-04-04
+EG01685,LD0662,Webinar,Webinar,CP028,Webinar Registration,2025-05-12
+EG01687,LD0094,Trade Show,Trade Show,CP046,Event Registration,2025-04-02
+EG01688,LD1104,Email Campaign,Email,CP047,Email Open,2024-07-05
+EG01690,LD0107,Social Media,Social Media,CP045,Shared Post,2025-06-26
+EG01693,LD1073,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-23
+EG01694,LD1044,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-18
+EG01697,LD0014,Email Campaign,Email,CP047,Unsubscribe Event,2024-06-30
+EG01698,LD0372,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-02-04
+EG01699,LD0020,Website Form,Website,CP019,Resource Download,2024-12-01
+EG01700,LD0667,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-24
+EG01701,LD0322,Webinar,Webinar,CP064,On-Demand Webinar View,2024-08-09
+EG01702,LD0720,Website Form,Website,CP083,Resource Download,2024-04-10
+EG01704,LD1166,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-05-27
+EG01706,LD1162,Social Media,Social Media,CP070,Social Post Click,2025-06-17
+EG01707,LD0799,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-21
+EG01708,LD0716,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-27
+EG01711,LD0700,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-06
+EG01712,LD1064,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG01713,LD1209,Social Media,Social Media,CP070,Social Post Click,2025-05-06
+EG01720,LD0068,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-27
+EG01721,LD0213,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-04
+EG01729,LD0698,Partner Referral,Email,CP036,Partner Introduction Email,2024-05-25
+EG01732,LD0757,Email Campaign,Email,CP060,Newsletter Signup,2024-04-11
+EG01733,LD1419,Webinar,Webinar,CP064,On-Demand Webinar View,2024-05-11
+EG01738,LD1340,Social Media,Social Media,CP045,Shared Post,2025-06-22
+EG01739,LD0012,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-25
+EG01740,LD0380,Webinar,Webinar,CP071,Webinar Registration,2024-05-30
+EG01741,LD0387,Website Form,Website,CP086,Form Submission,2025-05-03
+EG01745,LD0329,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-09
+EG01746,LD0005,Trade Show,Trade Show,CP011,Event Registration,2025-01-12
+EG01747,LD0845,Social Media,Social Media,CP070,Social Post Click,2025-05-07
+EG01748,LD1474,Trade Show,Trade Show,CP030,Event Registration,2025-06-05
+EG01751,LD0133,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-15
+EG01755,LD0381,Partner Referral,Email,CP060,Co-branded Offer Email,2024-03-28
+EG01757,LD0018,Webinar,Webinar,CP064,Webinar Registration,2024-07-24
+EG01758,LD0565,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-02
+EG01760,LD0030,Website Form,Website,CP083,Resource Download,2024-03-29
+EG01762,LD0599,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-15
+EG01763,LD1032,Website Form,Website,CP078,Contact Us Form,2025-05-11
+EG01764,LD0653,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-08-16
+EG01766,LD1242,Email Campaign,Email,CP047,Newsletter Signup,2024-07-06
+EG01769,LD0472,Webinar,Webinar,CP043,On-Demand Webinar View,2025-01-22
+EG01771,LD1452,Webinar,Webinar,CP005,On-Demand Webinar View,2024-09-07
+EG01772,LD1279,Social Media,Social Media,CP070,Comment Engagement,2025-06-14
+EG01773,LD0690,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-06
+EG01778,LD0540,Webinar,Webinar,CP043,On-Demand Webinar View,2025-06-25
+EG01780,LD0320,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-04
+EG01783,LD0755,Webinar,Webinar,CP065,Webinar Registration,2024-05-17
+EG01784,LD1167,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-20
+EG01786,LD0570,Webinar,Webinar,CP005,Webinar Registration,2025-03-20
+EG01787,LD0653,Trade Show,Trade Show,CP001,Event Registration,2024-05-14
+EG01791,LD0389,Website Form,Website,CP016,Resource Download,2025-06-21
+EG01792,LD0789,Trade Show,Trade Show,CP081,Event Registration,2025-04-20
+EG01794,LD0746,Website Form,Website,CP088,Resource Download,2025-03-05
+EG01799,LD1213,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-04
+EG01800,LD0398,Webinar,Webinar,CP009,Webinar Registration,2025-01-02
+EG01802,LD1123,Webinar,Webinar,CP069,On-Demand Webinar View,2025-05-30
+EG01803,LD1234,Email Campaign,Email,CP080,Email Open,2024-06-09
+EG01804,LD0431,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-05
+EG01808,LD0386,Trade Show,Trade Show,CP011,Booth Visit,2024-12-31
+EG01810,LD0879,Social Media,Social Media,CP045,Story View,2025-06-19
+EG01811,LD0309,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-26
+EG01812,LD1386,Webinar,Webinar,CP005,On-Demand Webinar View,2024-11-11
+EG01815,LD0679,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-02-07
+EG01817,LD0521,Trade Show,Trade Show,CP046,Booth Visit,2025-01-31
+EG01821,LD1151,Email Campaign,Email,CP080,Email Open,2024-05-21
+EG01822,LD0691,Email Campaign,Email,CP066,Email Open,2025-01-04
+EG01824,LD0807,Trade Show,Trade Show,CP051,Event Registration,2025-04-18
+EG01829,LD1093,Trade Show,Trade Show,CP030,Booth Visit,2024-11-28
+EG01831,LD0792,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-05-19
+EG01832,LD1233,Email Campaign,Email,CP036,Unsubscribe Event,2024-11-05
+EG01833,LD0850,Social Media,Social Media,CP070,Shared Post,2025-05-16
+EG01836,LD0526,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-15
+EG01837,LD0059,Website Form,Website,CP003,Form Submission,2025-07-01
+EG01838,LD0597,Trade Show,Trade Show,CP048,Booth Visit,2025-05-17
+EG01840,LD0637,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-20
+EG01842,LD0727,Trade Show,Trade Show,CP051,Event Registration,2025-04-02
+EG01843,LD0334,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-04-22
+EG01845,LD0904,Social Media,Social Media,CP045,Story View,2025-07-03
+EG01848,LD0020,Website Form,Website,CP088,Resource Download,2025-03-28
+EG01849,LD0846,Webinar,Webinar,CP009,Webinar Registration,2025-06-18
+EG01851,LD0511,Trade Show,Trade Show,CP046,Event Registration,2024-12-05
+EG01852,LD0316,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-02-14
+EG01853,LD0183,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-26
+EG01855,LD1231,Website Form,Website,CP003,Resource Download,2025-07-01
+EG01856,LD1450,Partner Referral,Email,CP020,Co-branded Offer Email,2025-02-26
+EG01859,LD1345,Partner Referral,Email,CP020,Partner Introduction Email,2025-01-13
+EG01860,LD0302,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-24
+EG01866,LD1403,Trade Show,Trade Show,CP001,Booth Visit,2024-05-16
+EG01869,LD0458,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG01871,LD1051,Website Form,Website,CP078,Form Submission,2025-05-17
+EG01872,LD0405,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-18
+EG01873,LD0957,Website Form,Website,CP058,Contact Us Form,2024-12-30
+EG01874,LD0456,Email Campaign,Email,CP060,Newsletter Signup,2024-04-17
+EG01876,LD0459,Website Form,Website,CP058,Chatbot Interaction,2025-01-06
+EG01877,LD0326,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-10-08
+EG01878,LD0562,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG01879,LD1051,Website Form,Website,CP013,Contact Us Form,2024-07-06
+EG01885,LD1429,Website Form,Website,CP078,Chatbot Interaction,2025-07-02
+EG01886,LD0203,Webinar,Webinar,CP005,On-Demand Webinar View,2025-06-09
+EG01891,LD1355,Trade Show,Trade Show,CP079,Event Registration,2024-11-01
+EG01892,LD1276,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-07
+EG01894,LD0608,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-30
+EG01895,LD1123,Webinar,Webinar,CP043,Webinar Registration,2025-05-29
+EG01896,LD0050,Website Form,Website,CP003,Chatbot Interaction,2024-09-29
+EG01899,LD1137,Website Form,Website,CP058,Resource Download,2025-02-24
+EG01901,LD0250,Webinar,Webinar,CP009,Webinar Registration,2025-01-06
+EG01902,LD0042,Partner Referral,Email,CP020,Partner Introduction Email,2025-04-25
+EG01903,LD0495,Website Form,Website,CP083,Resource Download,2024-04-16
+EG01905,LD0584,Webinar,Webinar,CP028,Webinar Registration,2024-08-22
+EG01908,LD0876,Webinar,Webinar,CP064,On-Demand Webinar View,2024-07-29
+EG01911,LD0662,Webinar,Webinar,CP005,On-Demand Webinar View,2024-12-31
+EG01913,LD1400,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-05-13
+EG01914,LD0014,Email Campaign,Email,CP060,Newsletter Signup,2024-05-02
+EG01915,LD0891,Trade Show,Trade Show,CP079,Product Demo at Booth,2025-03-10
+EG01916,LD1178,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-24
+EG01919,LD0819,Website Form,Website,CP075,Chatbot Interaction,2025-05-17
+EG01921,LD0386,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-03-11
+EG01924,LD0324,Website Form,Website,CP078,Form Submission,2025-05-13
+EG01925,LD0572,Social Media,Social Media,CP045,Social Post Click,2025-06-21
+EG01930,LD0221,Social Media,Social Media,CP045,Comment Engagement,2025-06-19
+EG01933,LD1428,Email Campaign,Email,CP020,Unsubscribe Event,2025-01-16
+EG01934,LD0066,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-21
+EG01939,LD0436,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-04-25
+EG01941,LD0957,Website Form,Website,CP077,Resource Download,2024-09-05
+EG01945,LD1406,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-28
+EG01947,LD1212,Website Form,Website,CP055,Chatbot Interaction,2025-03-02
+EG01951,LD0482,Email Campaign,Email,CP066,Newsletter Signup,2025-01-25
+EG01952,LD1102,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-23
+EG01953,LD1120,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-28
+EG01958,LD0966,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-07
+EG01959,LD1357,Email Campaign,Email,CP060,Newsletter Signup,2024-05-02
+EG01960,LD0934,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-25
+EG01963,LD0901,Partner Referral,Email,CP036,Co-branded Offer Email,2025-04-20
+EG01965,LD0449,Website Form,Website,CP037,Chatbot Interaction,2025-06-29
+EG01966,LD1068,Website Form,Website,CP008,Chatbot Interaction,2025-01-15
+EG01967,LD0301,Email Campaign,Email,CP066,Email Open,2024-12-29
+EG01968,LD1385,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-22
+EG01974,LD0420,Trade Show,Trade Show,CP030,Lead Badge Scan,2024-12-26
+EG01975,LD0947,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-10
+EG01978,LD1125,Website Form,Website,CP083,Chatbot Interaction,2024-04-15
+EG01979,LD1268,Trade Show,Trade Show,CP011,Lead Badge Scan,2024-10-10
+EG01982,LD0263,Webinar,Webinar,CP009,Webinar Registration,2025-04-15
+EG01984,LD0998,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-09
+EG01985,LD0988,Trade Show,Trade Show,CP079,Event Registration,2024-05-26
+EG01987,LD1281,Webinar,Webinar,CP069,Webinar Registration,2025-02-25
+EG01990,LD0016,Email Campaign,Email,CP020,Unsubscribe Event,2025-04-16
+EG01991,LD1162,Social Media,Social Media,CP045,Ad View,2025-07-06
+EG01995,LD0715,Email Campaign,Email,CP060,Newsletter Signup,2024-05-03
+EG01996,LD0664,Email Campaign,Email,CP080,Email Open,2024-05-19
+EG01998,LD0658,Website Form,Website,CP086,Form Submission,2024-12-03
+EG01999,LD1039,Website Form,Website,CP019,Resource Download,2024-12-21
+EG02000,LD1453,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-14
+EG02005,LD0899,Email Campaign,Email,CP036,Newsletter Signup,2025-03-11
+EG02009,LD0705,Partner Referral,Email,CP036,Co-branded Offer Email,2024-07-05
+EG02013,LD0951,Social Media,Social Media,CP045,Social Post Click,2025-07-02
+EG02018,LD0840,Website Form,Website,CP088,Form Submission,2025-04-12
+EG02020,LD0653,Trade Show,Trade Show,CP079,Product Demo at Booth,2025-01-24
+EG02021,LD0985,Social Media,Social Media,CP070,Social Post Click,2025-06-14
+EG02023,LD0176,Website Form,Website,CP078,Resource Download,2025-07-03
+EG02024,LD1202,Partner Referral,Email,CP020,Partner Introduction Email,2025-03-03
+EG02027,LD0783,Website Form,Website,CP055,Form Submission,2024-12-16
+EG02028,LD1118,Partner Referral,Email,CP020,Co-branded Offer Email,2025-05-17
+EG02029,LD0243,Website Form,Website,CP016,Chatbot Interaction,2025-06-02
+EG02030,LD1035,Webinar,Webinar,CP009,Webinar Registration,2025-05-03
+EG02031,LD0088,Email Campaign,Email,CP080,Newsletter Signup,2024-07-03
+EG02033,LD0946,Social Media,Social Media,CP070,Ad View,2025-05-13
+EG02035,LD0198,Webinar,Webinar,CP065,On-Demand Webinar View,2024-06-24
+EG02037,LD0969,Website Form,Website,CP003,Chatbot Interaction,2024-12-05
+EG02038,LD1414,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-21
+EG02039,LD1050,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-19
+EG02044,LD1334,Website Form,Website,CP088,Contact Us Form,2025-04-13
+EG02047,LD0509,Trade Show,Trade Show,CP006,Event Registration,2025-01-09
+EG02048,LD0160,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-23
+EG02053,LD1372,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-21
+EG02054,LD0807,Trade Show,Trade Show,CP030,Booth Visit,2025-04-06
+EG02056,LD0240,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG02058,LD0743,Website Form,Website,CP086,Contact Us Form,2024-12-01
+EG02062,LD0448,Email Campaign,Email,CP080,Email Open,2024-05-24
+EG02065,LD0687,Trade Show,Trade Show,CP011,Booth Visit,2025-03-29
+EG02066,LD0205,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-05-18
+EG02067,LD0198,Webinar,Webinar,CP009,Webinar Registration,2025-01-21
+EG02068,LD1342,Email Campaign,Email,CP036,Email Open,2024-07-21
+EG02070,LD0949,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-02-27
+EG02072,LD0905,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-22
+EG02074,LD1018,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-08
+EG02076,LD1355,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-05-08
+EG02079,LD0383,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-22
+EG02082,LD1464,Website Form,Website,CP013,Chatbot Interaction,2024-06-29
+EG02085,LD0534,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-21
+EG02086,LD0047,Social Media,Social Media,CP045,Story View,2025-07-05
+EG02087,LD0031,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-03-14
+EG02088,LD0043,Website Form,Website,CP086,Resource Download,2024-12-08
+EG02091,LD0606,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-02-04
+EG02093,LD1387,Trade Show,Trade Show,CP079,Booth Visit,2025-03-18
+EG02094,LD0680,Social Media,Social Media,CP070,Story View,2025-06-09
+EG02096,LD1283,Trade Show,Trade Show,CP011,Product Demo at Booth,2024-10-06
+EG02099,LD0518,Trade Show,Trade Show,CP051,Event Registration,2025-04-26
+EG02100,LD0286,Email Campaign,Email,CP066,Email Open,2025-01-13
+EG02101,LD0395,Trade Show,Trade Show,CP011,Product Demo at Booth,2024-10-21
+EG02102,LD1351,Partner Referral,Email,CP020,Co-branded Offer Email,2025-01-20
+EG02108,LD0066,Webinar,Webinar,CP028,Webinar Registration,2024-09-27
+EG02109,LD1084,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-06
+EG02111,LD1458,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-05-27
+EG02113,LD0900,Trade Show,Trade Show,CP006,Event Registration,2025-03-20
+EG02115,LD0594,Social Media,Social Media,CP045,Comment Engagement,2025-06-21
+EG02117,LD1026,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-13
+EG02119,LD0818,Email Campaign,Email,CP020,Email Open,2025-01-20
+EG02122,LD0898,Email Campaign,Email,CP047,Newsletter Signup,2024-07-01
+EG02123,LD0995,Social Media,Social Media,CP045,Ad View,2025-07-06
+EG02125,LD0372,Trade Show,Trade Show,CP079,Lead Badge Scan,2025-03-10
+EG02127,LD0458,Partner Referral,Email,CP060,Partner Introduction Email,2024-03-31
+EG02132,LD1026,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-30
+EG02136,LD0721,Webinar,Webinar,CP082,On-Demand Webinar View,2024-05-05
+EG02140,LD1232,Trade Show,Trade Show,CP001,Booth Visit,2024-05-31
+EG02141,LD0238,Webinar,Webinar,CP043,Webinar Registration,2025-01-26
+EG02142,LD0198,Webinar,Webinar,CP064,Webinar Registration,2024-05-16
+EG02143,LD0819,Website Form,Website,CP078,Form Submission,2025-06-14
+EG02145,LD0324,Website Form,Website,CP055,Contact Us Form,2025-04-30
+EG02146,LD1389,Trade Show,Trade Show,CP081,Booth Visit,2025-04-18
+EG02148,LD0416,Partner Referral,Email,CP036,Partner Introduction Email,2025-05-30
+EG02151,LD1419,Webinar,Webinar,CP043,On-Demand Webinar View,2025-05-23
+EG02153,LD1053,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-06
+EG02155,LD1059,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-19
+EG02158,LD0207,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-26
+EG02159,LD0565,Partner Referral,Email,CP036,Co-branded Offer Email,2025-03-05
+EG02160,LD0412,Webinar,Webinar,CP043,Webinar Registration,2025-06-10
+EG02161,LD0466,Trade Show,Trade Show,CP079,Event Registration,2024-05-03
+EG02164,LD0520,Website Form,Website,CP083,Resource Download,2024-04-19
+EG02165,LD1089,Webinar,Webinar,CP043,On-Demand Webinar View,2024-12-25
+EG02174,LD0685,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-01
+EG02179,LD1473,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-02-16
+EG02182,LD0470,Email Campaign,Email,CP066,Email Open,2024-12-24
+EG02184,LD0183,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG02185,LD0553,Email Campaign,Email,CP020,Unsubscribe Event,2025-04-05
+EG02186,LD0966,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-26
+EG02187,LD0037,Email Campaign,Email,CP066,Newsletter Signup,2025-01-03
+EG02188,LD1115,Social Media,Social Media,CP070,Social Post Click,2025-05-05
+EG02189,LD0628,Social Media,Social Media,CP045,Story View,2025-06-26
+EG02190,LD1250,Trade Show,Trade Show,CP001,Booth Visit,2024-05-11
+EG02194,LD0525,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-19
+EG02195,LD0282,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-05-27
+EG02199,LD0388,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-02
+EG02203,LD0804,Social Media,Social Media,CP045,Social Post Click,2025-06-28
+EG02210,LD0174,Trade Show,Trade Show,CP001,Event Registration,2024-05-15
+EG02211,LD1257,Email Campaign,Email,CP066,Email Open,2024-12-27
+EG02214,LD0983,Website Form,Website,CP086,Chatbot Interaction,2025-01-27
+EG02216,LD0201,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-08
+EG02219,LD0792,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-06-08
+EG02221,LD0737,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-18
+EG02224,LD0615,Trade Show,Trade Show,CP006,Event Registration,2025-05-02
+EG02225,LD0600,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-27
+EG02226,LD0702,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-05
+EG02227,LD1210,Webinar,Webinar,CP064,On-Demand Webinar View,2024-08-10
+EG02228,LD0852,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG02229,LD0187,Email Campaign,Email,CP060,Newsletter Signup,2024-04-01
+EG02230,LD0411,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-18
+EG02231,LD1345,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-16
+EG02232,LD1262,Social Media,Social Media,CP045,Social Post Click,2025-07-04
+EG02233,LD1498,Webinar,Webinar,CP028,On-Demand Webinar View,2025-06-19
+EG02235,LD0735,Trade Show,Trade Show,CP079,Lead Badge Scan,2025-03-04
+EG02236,LD1422,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-15
+EG02239,LD0185,Email Campaign,Email,CP066,Email Open,2024-12-23
+EG02240,LD0466,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-09-03
+EG02242,LD1029,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-14
+EG02243,LD1072,Trade Show,Trade Show,CP051,Booth Visit,2025-04-19
+EG02245,LD0639,Email Campaign,Email,CP066,Email Open,2024-12-22
+EG02247,LD0012,Partner Referral,Email,CP036,Co-branded Offer Email,2025-03-25
+EG02248,LD0204,Website Form,Website,CP083,Contact Us Form,2024-04-14
+EG02250,LD0991,Webinar,Webinar,CP049,Webinar Registration,2025-05-22
+EG02251,LD1368,Email Campaign,Email,CP020,Unsubscribe Event,2025-04-23
+EG02256,LD0581,Webinar,Webinar,CP038,Webinar Registration,2025-05-10
+EG02259,LD0406,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-23
+EG02260,LD1219,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-03
+EG02262,LD0402,Website Form,Website,CP008,Chatbot Interaction,2025-04-11
+EG02264,LD0231,Website Form,Website,CP078,Resource Download,2025-07-02
+EG02265,LD0968,Social Media,Social Media,CP070,Social Post Click,2025-05-26
+EG02266,LD0054,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-23
+EG02267,LD0378,Website Form,Website,CP083,Resource Download,2024-04-01
+EG02268,LD1285,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-12
+EG02269,LD1296,Website Form,Website,CP019,Chatbot Interaction,2025-01-08
+EG02275,LD0731,Webinar,Webinar,CP082,Webinar Registration,2024-05-01
+EG02276,LD1478,Social Media,Social Media,CP070,Story View,2025-05-29
+EG02277,LD1254,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-04-27
+EG02278,LD1461,Email Campaign,Email,CP066,Email Open,2025-01-29
+EG02279,LD1034,Email Campaign,Email,CP047,Email Open,2024-07-03
+EG02281,LD1357,Email Campaign,Email,CP066,Email Open,2025-01-22
+EG02282,LD1447,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-04
+EG02283,LD0107,Social Media,Social Media,CP045,Social Post Click,2025-06-28
+EG02291,LD0174,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-03-11
+EG02293,LD1414,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-03
+EG02295,LD0697,Webinar,Webinar,CP005,On-Demand Webinar View,2025-01-03
+EG02296,LD1050,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-04-25
+EG02300,LD0517,Trade Show,Trade Show,CP048,Event Registration,2025-06-10
+EG02301,LD0467,Website Form,Website,CP055,Chatbot Interaction,2024-12-22
+EG02303,LD0024,Trade Show,Trade Show,CP011,Lead Badge Scan,2024-12-02
+EG02306,LD0079,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG02307,LD0638,Website Form,Website,CP083,Contact Us Form,2024-04-28
+EG02309,LD1072,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-28
+EG02310,LD0894,Website Form,Website,CP078,Resource Download,2025-06-18
+EG02312,LD1266,Webinar,Webinar,CP009,Webinar Registration,2025-06-28
+EG02313,LD0848,Trade Show,Trade Show,CP048,Booth Visit,2025-06-14
+EG02314,LD0535,Website Form,Website,CP016,Form Submission,2025-06-17
+EG02316,LD0447,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-20
+EG02317,LD1050,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-12-09
+EG02319,LD0232,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-05-04
+EG02322,LD0754,Email Campaign,Email,CP036,Unsubscribe Event,2024-06-07
+EG02323,LD1243,Webinar,Webinar,CP071,Webinar Registration,2024-06-06
+EG02325,LD0254,Webinar,Webinar,CP064,On-Demand Webinar View,2024-04-28
+EG02327,LD0637,Partner Referral,Email,CP036,Partner Introduction Email,2024-01-11
+EG02329,LD0743,Website Form,Website,CP008,Contact Us Form,2025-05-20
+EG02333,LD1299,Social Media,Social Media,CP045,Story View,2025-06-29
+EG02334,LD1455,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-03
+EG02336,LD0760,Webinar,Webinar,CP009,On-Demand Webinar View,2025-04-24
+EG02337,LD1292,Website Form,Website,CP083,Contact Us Form,2024-04-07
+EG02338,LD1043,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-01
+EG02339,LD0199,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-14
+EG02341,LD0971,Website Form,Website,CP083,Contact Us Form,2024-03-28
+EG02343,LD0593,Webinar,Webinar,CP028,On-Demand Webinar View,2025-02-07
+EG02347,LD0597,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-03-27
+EG02350,LD0081,Email Campaign,Email,CP020,Email Open,2025-03-09
+EG02352,LD0701,Email Campaign,Email,CP047,Newsletter Signup,2024-07-08
+EG02354,LD0528,Trade Show,Trade Show,CP046,Event Registration,2024-12-19
+EG02357,LD0805,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-26
+EG02358,LD0027,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-18
+EG02364,LD0872,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-06
+EG02365,LD1438,Social Media,Social Media,CP070,Shared Post,2025-06-12
+EG02371,LD1426,Website Form,Website,CP004,Contact Us Form,2025-04-19
+EG02372,LD0348,Trade Show,Trade Show,CP030,Lead Badge Scan,2024-12-15
+EG02373,LD0128,Social Media,Social Media,CP070,Comment Engagement,2025-04-22
+EG02377,LD1249,Webinar,Webinar,CP064,On-Demand Webinar View,2025-04-10
+EG02379,LD0040,Social Media,Social Media,CP070,Comment Engagement,2025-06-10
+EG02383,LD0425,Social Media,Social Media,CP045,Social Post Click,2025-07-06
+EG02385,LD0643,Webinar,Webinar,CP065,Webinar Registration,2024-04-17
+EG02390,LD1490,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-16
+EG02392,LD0809,Email Campaign,Email,CP080,Newsletter Signup,2024-05-20
+EG02393,LD1423,Social Media,Social Media,CP045,Shared Post,2025-06-23
+EG02394,LD0294,Webinar,Webinar,CP009,Webinar Registration,2025-04-02
+EG02396,LD1414,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG02400,LD1252,Partner Referral,Email,CP036,Co-branded Offer Email,2024-02-14
+EG02406,LD0170,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-03
+EG02407,LD1421,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-13
+EG02410,LD0513,Webinar,Webinar,CP065,Webinar Registration,2024-05-25
+EG02411,LD0970,Partner Referral,Email,CP036,Partner Introduction Email,2025-02-11
+EG02413,LD0500,Webinar,Webinar,CP049,Webinar Registration,2025-06-28
+EG02415,LD0884,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-08
+EG02416,LD0792,Trade Show,Trade Show,CP030,Booth Visit,2024-10-25
+EG02418,LD1168,Partner Referral,Email,CP036,Partner Introduction Email,2025-04-15
+EG02423,LD1435,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-01
+EG02424,LD1293,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-28
+EG02426,LD1475,Email Campaign,Email,CP036,Newsletter Signup,2025-05-29
+EG02430,LD0676,Webinar,Webinar,CP009,On-Demand Webinar View,2025-05-23
+EG02432,LD1251,Website Form,Website,CP077,Form Submission,2024-06-27
+EG02436,LD1432,Trade Show,Trade Show,CP001,Event Registration,2024-05-23
+EG02439,LD0282,Trade Show,Trade Show,CP079,Product Demo at Booth,2024-05-15
+EG02440,LD1407,Email Campaign,Email,CP036,Newsletter Signup,2024-05-20
+EG02441,LD0903,Website Form,Website,CP086,Form Submission,2025-02-17
+EG02445,LD0239,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-22
+EG02447,LD0389,Website Form,Website,CP083,Resource Download,2024-05-01
+EG02448,LD1075,Email Campaign,Email,CP020,Email Open,2025-06-03
+EG02451,LD0025,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-06
+EG02454,LD0804,Social Media,Social Media,CP045,Ad View,2025-07-03
+EG02458,LD0031,Trade Show,Trade Show,CP048,Booth Visit,2025-06-01
+EG02459,LD0168,Webinar,Webinar,CP005,Webinar Registration,2024-09-16
+EG02462,LD0725,Trade Show,Trade Show,CP006,Product Demo at Booth,2025-05-16
+EG02465,LD0993,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-30
+EG02467,LD1385,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-25
+EG02471,LD0378,Website Form,Website,CP055,Chatbot Interaction,2024-12-23
+EG02474,LD0342,Social Media,Social Media,CP045,Ad View,2025-07-05
+EG02476,LD0446,Social Media,Social Media,CP045,Story View,2025-06-29
+EG02479,LD1351,Partner Referral,Email,CP020,Partner Introduction Email,2025-05-09
+EG02480,LD1267,Webinar,Webinar,CP064,Webinar Registration,2024-08-27
+EG02481,LD0324,Website Form,Website,CP055,Contact Us Form,2025-03-11
+EG02484,LD1029,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-09
+EG02486,LD0458,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-06
+EG02487,LD0241,Social Media,Social Media,CP045,Social Post Click,2025-06-30
+EG02488,LD0004,Website Form,Website,CP077,Contact Us Form,2024-06-22
+EG02491,LD1014,Social Media,Social Media,CP045,Comment Engagement,2025-06-29
+EG02497,LD0222,Webinar,Webinar,CP071,Webinar Registration,2024-05-16
+EG02502,LD1161,Trade Show,Trade Show,CP001,Event Registration,2024-05-03
+EG02505,LD1078,Partner Referral,Email,CP036,Co-branded Offer Email,2024-12-22
+EG02506,LD0740,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-06-07
+EG02507,LD1322,Webinar,Webinar,CP043,On-Demand Webinar View,2025-02-01
+EG02508,LD1339,Social Media,Social Media,CP070,Story View,2025-06-18
+EG02509,LD1217,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-25
+EG02510,LD1170,Website Form,Website,CP003,Form Submission,2025-05-30
+EG02513,LD0641,Social Media,Social Media,CP070,Story View,2025-05-30
+EG02516,LD0987,Website Form,Website,CP013,Form Submission,2024-08-17
+EG02517,LD1342,Email Campaign,Email,CP060,Newsletter Signup,2024-04-27
+EG02519,LD1189,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-22
+EG02523,LD0928,Website Form,Website,CP083,Form Submission,2024-04-07
+EG02524,LD0185,Email Campaign,Email,CP060,Email Open,2024-04-22
+EG02530,LD0470,Email Campaign,Email,CP080,Email Open,2024-06-28
+EG02535,LD1145,Email Campaign,Email,CP020,Unsubscribe Event,2025-02-15
+EG02537,LD0923,Trade Show,Trade Show,CP006,Product Demo at Booth,2025-05-17
+EG02539,LD0140,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-20
+EG02540,LD0384,Trade Show,Trade Show,CP046,Event Registration,2024-11-25
+EG02543,LD0590,Website Form,Website,CP058,Contact Us Form,2025-02-17
+EG02547,LD0480,Webinar,Webinar,CP065,On-Demand Webinar View,2024-04-24
+EG02549,LD0917,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-28
+EG02552,LD1459,Email Campaign,Email,CP036,Unsubscribe Event,2025-05-22
+EG02554,LD0029,Website Form,Website,CP083,Chatbot Interaction,2024-04-13
+EG02555,LD0665,Social Media,Social Media,CP070,Ad View,2025-06-09
+EG02556,LD0792,Trade Show,Trade Show,CP030,Lead Badge Scan,2024-10-15
+EG02557,LD0643,Webinar,Webinar,CP028,Webinar Registration,2024-11-27
+EG02561,LD0627,Partner Referral,Email,CP020,Partner Introduction Email,2025-02-22
+EG02565,LD1241,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG02567,LD0391,Website Form,Website,CP058,Form Submission,2025-05-14
+EG02568,LD0980,Website Form,Website,CP086,Resource Download,2025-03-31
+EG02569,LD0211,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-10
+EG02573,LD0514,Website Form,Website,CP075,Resource Download,2025-07-07
+EG02574,LD1495,Website Form,Website,CP044,Chatbot Interaction,2025-02-15
+EG02575,LD0478,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-04
+EG02576,LD1412,Social Media,Social Media,CP045,Social Post Click,2025-07-03
+EG02578,LD1150,Partner Referral,Email,CP060,Co-branded Offer Email,2024-03-30
+EG02579,LD0371,Website Form,Website,CP088,Resource Download,2025-03-06
+EG02580,LD0327,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-24
+EG02582,LD0457,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-17
+EG02586,LD0507,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-15
+EG02588,LD0356,Social Media,Social Media,CP045,Ad View,2025-06-24
+EG02592,LD1385,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-11
+EG02593,LD0380,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-27
+EG02594,LD1036,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-02
+EG02595,LD0513,Webinar,Webinar,CP064,Webinar Registration,2024-10-25
+EG02600,LD1198,Webinar,Webinar,CP065,Webinar Registration,2024-06-14
+EG02602,LD0279,Partner Referral,Email,CP036,Co-branded Offer Email,2024-09-08
+EG02603,LD0147,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-24
+EG02604,LD0612,Website Form,Website,CP086,Form Submission,2025-03-22
+EG02605,LD0333,Webinar,Webinar,CP069,Webinar Registration,2025-06-12
+EG02606,LD0350,Webinar,Webinar,CP064,Webinar Registration,2024-05-14
+EG02607,LD0878,Webinar,Webinar,CP009,Webinar Registration,2024-11-16
+EG02608,LD1030,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-30
+EG02613,LD0014,Email Campaign,Email,CP080,Newsletter Signup,2024-06-17
+EG02615,LD1027,Social Media,Social Media,CP070,Story View,2025-04-22
+EG02619,LD1229,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-01-11
+EG02626,LD0735,Trade Show,Trade Show,CP048,Event Registration,2025-06-19
+EG02627,LD0489,Email Campaign,Email,CP060,Newsletter Signup,2024-03-31
+EG02630,LD0265,Partner Referral,Email,CP020,Co-branded Offer Email,2024-12-26
+EG02631,LD0289,Website Form,Website,CP078,Contact Us Form,2025-06-01
+EG02633,LD0825,Website Form,Website,CP003,Resource Download,2024-08-19
+EG02634,LD1179,Social Media,Social Media,CP070,Story View,2025-06-12
+EG02639,LD0111,Website Form,Website,CP013,Resource Download,2025-03-25
+EG02642,LD0338,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-05-25
+EG02643,LD0649,Partner Referral,Email,CP020,Co-branded Offer Email,2025-03-03
+EG02645,LD1246,Webinar,Webinar,CP043,Webinar Registration,2025-05-12
+EG02648,LD1237,Webinar,Webinar,CP009,On-Demand Webinar View,2024-12-07
+EG02651,LD1062,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-26
+EG02654,LD1382,Webinar,Webinar,CP064,On-Demand Webinar View,2024-12-07
+EG02656,LD1103,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-25
+EG02658,LD1200,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-04
+EG02659,LD0660,Email Campaign,Email,CP080,Newsletter Signup,2024-06-02
+EG02660,LD0911,Email Campaign,Email,CP060,Newsletter Signup,2024-04-05
+EG02661,LD1152,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-20
+EG02663,LD1116,Webinar,Webinar,CP064,On-Demand Webinar View,2024-10-10
+EG02673,LD0292,Trade Show,Trade Show,CP046,Booth Visit,2025-05-17
+EG02676,LD0410,Website Form,Website,CP077,Form Submission,2025-05-20
+EG02681,LD1006,Website Form,Website,CP037,Chatbot Interaction,2025-06-19
+EG02683,LD0223,Email Campaign,Email,CP047,Newsletter Signup,2024-07-04
+EG02685,LD0074,Website Form,Website,CP003,Form Submission,2024-07-26
+EG02688,LD1035,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-15
+EG02689,LD0685,Partner Referral,Email,CP020,Partner Introduction Email,2025-01-05
+EG02690,LD0105,Partner Referral,Email,CP020,Co-branded Offer Email,2025-03-02
+EG02692,LD1318,Webinar,Webinar,CP038,On-Demand Webinar View,2025-04-24
+EG02693,LD0060,Social Media,Social Media,CP070,Social Post Click,2025-04-23
+EG02695,LD0873,Trade Show,Trade Show,CP048,Booth Visit,2025-07-05
+EG02698,LD0151,Website Form,Website,CP078,Resource Download,2025-05-27
+EG02700,LD0823,Email Campaign,Email,CP080,Email Open,2024-06-10
+EG02701,LD0867,Webinar,Webinar,CP028,Webinar Registration,2024-09-26
+EG02702,LD1240,Webinar,Webinar,CP028,On-Demand Webinar View,2024-12-19
+EG02703,LD0837,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-05
+EG02704,LD1217,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-01
+EG02708,LD0423,Social Media,Social Media,CP045,Shared Post,2025-07-01
+EG02709,LD0896,Website Form,Website,CP077,Contact Us Form,2024-04-14
+EG02711,LD1101,Trade Show,Trade Show,CP081,Booth Visit,2025-04-22
+EG02712,LD0035,Trade Show,Trade Show,CP030,Event Registration,2025-06-15
+EG02715,LD0744,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-05
+EG02719,LD0286,Email Campaign,Email,CP066,Newsletter Signup,2024-12-31
+EG02720,LD0874,Website Form,Website,CP078,Resource Download,2025-05-10
+EG02723,LD0863,Email Campaign,Email,CP080,Newsletter Signup,2024-06-17
+EG02724,LD1233,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-30
+EG02727,LD0648,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-21
+EG02728,LD0343,Email Campaign,Email,CP060,Email Open,2024-04-21
+EG02729,LD0214,Website Form,Website,CP003,Chatbot Interaction,2025-04-10
+EG02731,LD0504,Website Form,Website,CP075,Resource Download,2025-06-29
+EG02734,LD1327,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-22
+EG02736,LD0337,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-06
+EG02740,LD1305,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-15
+EG02742,LD0691,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-06
+EG02745,LD1280,Website Form,Website,CP037,Contact Us Form,2024-12-10
+EG02748,LD0084,Social Media,Social Media,CP045,Comment Engagement,2025-06-28
+EG02749,LD1089,Webinar,Webinar,CP065,Webinar Registration,2024-05-05
+EG02750,LD0252,Email Campaign,Email,CP066,Email Open,2025-01-07
+EG02751,LD1489,Website Form,Website,CP088,Chatbot Interaction,2025-03-14
+EG02753,LD0264,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-30
+EG02754,LD1358,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-02
+EG02755,LD0781,Website Form,Website,CP013,Contact Us Form,2024-05-25
+EG02761,LD0805,Trade Show,Trade Show,CP006,Booth Visit,2024-10-23
+EG02762,LD1082,Email Campaign,Email,CP047,Newsletter Signup,2024-07-01
+EG02763,LD1162,Social Media,Social Media,CP045,Story View,2025-06-26
+EG02764,LD0255,Webinar,Webinar,CP009,On-Demand Webinar View,2025-02-18
+EG02765,LD0867,Webinar,Webinar,CP069,Webinar Registration,2025-03-15
+EG02766,LD0218,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-01
+EG02769,LD1285,Webinar,Webinar,CP043,Webinar Registration,2025-05-29
+EG02770,LD1116,Webinar,Webinar,CP065,Webinar Registration,2024-02-24
+EG02772,LD0725,Trade Show,Trade Show,CP051,Event Registration,2025-04-25
+EG02773,LD0316,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-07-01
+EG02779,LD1389,Trade Show,Trade Show,CP079,Event Registration,2024-07-10
+EG02781,LD0292,Trade Show,Trade Show,CP046,Event Registration,2025-02-01
+EG02782,LD1271,Social Media,Social Media,CP045,Social Post Click,2025-07-01
+EG02784,LD1060,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-08
+EG02789,LD0666,Social Media,Social Media,CP070,Story View,2025-05-25
+EG02790,LD0546,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-07
+EG02792,LD0023,Webinar,Webinar,CP005,On-Demand Webinar View,2025-05-24
+EG02793,LD0311,Email Campaign,Email,CP066,Newsletter Signup,2024-12-25
+EG02795,LD0900,Trade Show,Trade Show,CP081,Booth Visit,2025-04-30
+EG02798,LD0907,Partner Referral,Email,CP020,Co-branded Offer Email,2025-06-20
+EG02800,LD1290,Trade Show,Trade Show,CP001,Booth Visit,2024-05-20
+EG02801,LD0342,Social Media,Social Media,CP070,Social Post Click,2025-07-04
+EG02807,LD1056,Website Form,Website,CP044,Form Submission,2025-04-03
+EG02808,LD0120,Website Form,Website,CP088,Chatbot Interaction,2025-03-10
+EG02809,LD0286,Email Campaign,Email,CP080,Newsletter Signup,2024-05-16
+EG02811,LD0200,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-06
+EG02813,LD1024,Webinar,Webinar,CP005,Webinar Registration,2024-10-17
+EG02818,LD1048,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-11
+EG02820,LD1068,Website Form,Website,CP088,Form Submission,2025-03-26
+EG02821,LD0819,Website Form,Website,CP004,Contact Us Form,2025-02-24
+EG02823,LD1004,Website Form,Website,CP058,Resource Download,2025-01-27
+EG02824,LD0349,Website Form,Website,CP086,Contact Us Form,2025-03-20
+EG02825,LD0632,Social Media,Social Media,CP045,Ad View,2025-06-25
+EG02827,LD1043,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-27
+EG02828,LD0525,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-08
+EG02829,LD0154,Social Media,Social Media,CP045,Ad View,2025-06-22
+EG02832,LD0468,Social Media,Social Media,CP070,Social Post Click,2025-06-02
+EG02833,LD1468,Email Campaign,Email,CP036,Email Open,2025-04-06
+EG02834,LD0875,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-10
+EG02836,LD0473,Webinar,Webinar,CP065,Webinar Registration,2024-06-29
+EG02837,LD1407,Email Campaign,Email,CP036,Email Open,2024-07-17
+EG02840,LD1447,Partner Referral,Email,CP020,Co-branded Offer Email,2025-06-07
+EG02841,LD0667,Webinar,Webinar,CP043,Webinar Registration,2025-02-05
+EG02842,LD0766,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-08
+EG02843,LD1352,Webinar,Webinar,CP005,Webinar Registration,2024-11-19
+EG02847,LD1153,Social Media,Social Media,CP070,Ad View,2025-06-06
+EG02850,LD0289,Website Form,Website,CP075,Chatbot Interaction,2025-05-21
+EG02851,LD0884,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-24
+EG02852,LD0707,Social Media,Social Media,CP045,Comment Engagement,2025-07-08
+EG02853,LD1251,Website Form,Website,CP083,Resource Download,2024-05-04
+EG02854,LD1211,Website Form,Website,CP088,Chatbot Interaction,2025-03-05
+EG02858,LD0159,Webinar,Webinar,CP069,On-Demand Webinar View,2025-03-15
+EG02862,LD1393,Website Form,Website,CP055,Resource Download,2025-06-12
+EG02863,LD1283,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-12-18
+EG02866,LD1178,Trade Show,Trade Show,CP011,Lead Badge Scan,2024-11-26
+EG02867,LD0594,Social Media,Social Media,CP070,Social Post Click,2025-07-03
+EG02869,LD1275,Website Form,Website,CP078,Contact Us Form,2025-06-01
+EG02872,LD1041,Webinar,Webinar,CP005,On-Demand Webinar View,2025-05-09
+EG02876,LD0922,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-03
+EG02877,LD0742,Webinar,Webinar,CP009,Webinar Registration,2025-01-29
+EG02879,LD1280,Website Form,Website,CP083,Contact Us Form,2024-04-15
+EG02880,LD0502,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-12
+EG02881,LD0216,Website Form,Website,CP003,Form Submission,2024-06-24
+EG02882,LD1410,Website Form,Website,CP008,Resource Download,2025-06-05
+EG02884,LD0929,Website Form,Website,CP078,Chatbot Interaction,2025-05-31
+EG02885,LD0393,Trade Show,Trade Show,CP001,Booth Visit,2024-05-07
+EG02886,LD0479,Website Form,Website,CP086,Contact Us Form,2025-04-24
+EG02888,LD0807,Trade Show,Trade Show,CP048,Event Registration,2025-06-23
+EG02889,LD1308,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-26
+EG02890,LD0494,Email Campaign,Email,CP036,Unsubscribe Event,2024-07-11
+EG02893,LD0007,Website Form,Website,CP013,Form Submission,2025-01-01
+EG02897,LD0202,Social Media,Social Media,CP070,Social Post Click,2025-05-30
+EG02899,LD0033,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-17
+EG02900,LD0087,Webinar,Webinar,CP069,Webinar Registration,2025-02-05
+EG02903,LD1340,Social Media,Social Media,CP070,Shared Post,2025-07-06
+EG02906,LD0384,Trade Show,Trade Show,CP081,Event Registration,2025-04-30
+EG02911,LD1148,Partner Referral,Email,CP036,Partner Introduction Email,2024-05-03
+EG02912,LD0474,Website Form,Website,CP044,Contact Us Form,2024-10-16
+EG02913,LD1190,Trade Show,Trade Show,CP048,Booth Visit,2025-06-15
+EG02915,LD0201,Partner Referral,Email,CP036,Co-branded Offer Email,2024-05-29
+EG02919,LD0361,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-02
+EG02920,LD1491,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-22
+EG02921,LD0233,Email Campaign,Email,CP020,Unsubscribe Event,2025-01-06
+EG02923,LD0354,Website Form,Website,CP078,Contact Us Form,2025-05-15
+EG02924,LD1251,Website Form,Website,CP083,Form Submission,2024-04-20
+EG02926,LD0734,Partner Referral,Email,CP036,Partner Introduction Email,2024-03-04
+EG02927,LD0781,Website Form,Website,CP058,Contact Us Form,2025-05-01
+EG02930,LD0723,Trade Show,Trade Show,CP046,Event Registration,2024-12-01
+EG02931,LD1103,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-17
+EG02933,LD0079,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-02
+EG02936,LD1484,Website Form,Website,CP013,Form Submission,2025-02-12
+EG02937,LD0126,Trade Show,Trade Show,CP051,Event Registration,2025-04-30
+EG02940,LD0295,Trade Show,Trade Show,CP048,Event Registration,2025-06-16
+EG02942,LD0185,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-07
+EG02945,LD1449,Email Campaign,Email,CP036,Email Open,2025-01-24
+EG02946,LD1025,Partner Referral,Email,CP036,Co-branded Offer Email,2025-06-18
+EG02948,LD0517,Trade Show,Trade Show,CP079,Booth Visit,2024-05-31
+EG02951,LD0516,Website Form,Website,CP086,Contact Us Form,2025-03-08
+EG02952,LD1276,Partner Referral,Email,CP020,Co-branded Offer Email,2025-01-23
+EG02953,LD0586,Webinar,Webinar,CP065,On-Demand Webinar View,2024-02-11
+EG02954,LD0566,Social Media,Social Media,CP045,Ad View,2025-06-30
+EG02957,LD1238,Trade Show,Trade Show,CP011,Product Demo at Booth,2024-12-21
+EG02958,LD0660,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG02962,LD1233,Email Campaign,Email,CP066,Email Open,2025-01-25
+EG02964,LD0987,Website Form,Website,CP077,Resource Download,2025-05-23
+EG02966,LD0548,Social Media,Social Media,CP070,Comment Engagement,2025-07-04
+EG02967,LD0845,Social Media,Social Media,CP045,Comment Engagement,2025-06-25
+EG02969,LD1130,Email Campaign,Email,CP080,Email Open,2024-05-20
+EG02970,LD0956,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG02971,LD1426,Website Form,Website,CP013,Contact Us Form,2024-05-20
+EG02972,LD0636,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-02
+EG02973,LD1246,Webinar,Webinar,CP082,On-Demand Webinar View,2024-05-02
+EG02974,LD0511,Trade Show,Trade Show,CP011,Booth Visit,2025-04-09
+EG02976,LD0603,Email Campaign,Email,CP047,Email Open,2024-07-01
+EG02977,LD0748,Social Media,Social Media,CP070,Social Post Click,2025-04-18
+EG02980,LD0042,Partner Referral,Email,CP060,Co-branded Offer Email,2024-05-04
+EG02981,LD1333,Email Campaign,Email,CP020,Email Open,2025-06-19
+EG02983,LD0597,Trade Show,Trade Show,CP011,Event Registration,2024-10-11
+EG02984,LD0654,Social Media,Social Media,CP045,Ad View,2025-06-23
+EG02985,LD1301,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-20
+EG02988,LD0073,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-06
+EG02990,LD1466,Social Media,Social Media,CP045,Comment Engagement,2025-06-30
+EG02993,LD0359,Partner Referral,Email,CP020,Partner Introduction Email,2024-12-25
+EG02998,LD0986,Website Form,Website,CP083,Form Submission,2024-04-10
+EG03001,LD0844,Partner Referral,Email,CP036,Co-branded Offer Email,2024-04-13
+EG03003,LD0166,Webinar,Webinar,CP009,Webinar Registration,2025-01-21
+EG03005,LD0274,Email Campaign,Email,CP047,Newsletter Signup,2024-06-30
+EG03009,LD0316,Trade Show,Trade Show,CP079,Booth Visit,2024-06-12
+EG03010,LD0679,Trade Show,Trade Show,CP048,Event Registration,2025-05-25
+EG03011,LD0570,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-08
+EG03014,LD1080,Webinar,Webinar,CP082,Webinar Registration,2024-05-05
+EG03018,LD0228,Trade Show,Trade Show,CP048,Event Registration,2025-07-02
+EG03020,LD1013,Social Media,Social Media,CP070,Story View,2025-05-18
+EG03021,LD0066,Webinar,Webinar,CP038,On-Demand Webinar View,2025-04-27
+EG03024,LD1047,Website Form,Website,CP023,Chatbot Interaction,2025-05-27
+EG03026,LD0043,Website Form,Website,CP058,Form Submission,2025-03-19
+EG03029,LD1069,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-28
+EG03030,LD0836,Webinar,Webinar,CP064,On-Demand Webinar View,2024-07-22
+EG03031,LD1436,Trade Show,Trade Show,CP048,Booth Visit,2025-05-17
+EG03033,LD0528,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-03
+EG03034,LD1211,Website Form,Website,CP088,Contact Us Form,2025-03-29
+EG03035,LD0469,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-29
+EG03037,LD1152,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-24
+EG03039,LD0058,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG03042,LD0730,Website Form,Website,CP086,Form Submission,2025-01-17
+EG03043,LD1074,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-14
+EG03045,LD0097,Website Form,Website,CP008,Chatbot Interaction,2025-01-14
+EG03047,LD0852,Partner Referral,Email,CP036,Partner Introduction Email,2025-03-25
+EG03049,LD0161,Partner Referral,Email,CP036,Co-branded Offer Email,2024-12-19
+EG03050,LD0339,Social Media,Social Media,CP045,Comment Engagement,2025-07-01
+EG03054,LD0528,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-12
+EG03055,LD1222,Email Campaign,Email,CP080,Newsletter Signup,2024-07-09
+EG03058,LD0825,Website Form,Website,CP019,Contact Us Form,2024-11-22
+EG03064,LD0389,Website Form,Website,CP058,Resource Download,2025-01-04
+EG03065,LD0983,Website Form,Website,CP058,Form Submission,2025-02-22
+EG03066,LD1428,Email Campaign,Email,CP047,Unsubscribe Event,2024-06-30
+EG03070,LD1496,Social Media,Social Media,CP070,Comment Engagement,2025-05-18
+EG03071,LD1437,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-05
+EG03072,LD1135,Email Campaign,Email,CP036,Unsubscribe Event,2024-01-17
+EG03073,LD0585,Website Form,Website,CP088,Chatbot Interaction,2025-04-06
+EG03076,LD0753,Social Media,Social Media,CP045,Social Post Click,2025-06-27
+EG03077,LD1335,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG03078,LD0465,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-17
+EG03079,LD0416,Partner Referral,Email,CP036,Co-branded Offer Email,2024-05-19
+EG03082,LD0947,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-05
+EG03087,LD0308,Social Media,Social Media,CP045,Social Post Click,2025-06-18
+EG03099,LD1094,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-21
+EG03105,LD0384,Trade Show,Trade Show,CP006,Product Demo at Booth,2025-01-19
+EG03111,LD1459,Email Campaign,Email,CP066,Email Open,2025-01-23
+EG03112,LD0073,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-27
+EG03116,LD0840,Website Form,Website,CP044,Contact Us Form,2024-10-14
+EG03119,LD0524,Trade Show,Trade Show,CP001,Event Registration,2024-05-07
+EG03120,LD1381,Website Form,Website,CP004,Resource Download,2025-03-07
+EG03121,LD0232,Trade Show,Trade Show,CP046,Booth Visit,2025-01-30
+EG03122,LD1316,Trade Show,Trade Show,CP030,Event Registration,2024-10-25
+EG03124,LD1197,Website Form,Website,CP058,Resource Download,2025-04-14
+EG03125,LD0904,Social Media,Social Media,CP070,Shared Post,2025-04-26
+EG03128,LD0282,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-01-05
+EG03129,LD0648,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-28
+EG03131,LD0788,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-14
+EG03132,LD0087,Webinar,Webinar,CP009,Webinar Registration,2025-03-06
+EG03134,LD0405,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-04
+EG03135,LD0425,Social Media,Social Media,CP045,Social Post Click,2025-06-21
+EG03138,LD0283,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-17
+EG03139,LD1169,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-07-08
+EG03142,LD0486,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-05-13
+EG03143,LD0511,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-28
+EG03144,LD1271,Social Media,Social Media,CP070,Story View,2025-04-18
+EG03146,LD1222,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-03
+EG03149,LD0504,Website Form,Website,CP044,Contact Us Form,2024-12-24
+EG03152,LD0100,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-05-06
+EG03153,LD1009,Trade Show,Trade Show,CP006,Booth Visit,2025-03-05
+EG03154,LD0511,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-07-09
+EG03155,LD1198,Webinar,Webinar,CP043,On-Demand Webinar View,2025-01-30
+EG03156,LD0249,Email Campaign,Email,CP066,Newsletter Signup,2025-01-29
+EG03160,LD0241,Social Media,Social Media,CP045,Ad View,2025-06-20
+EG03163,LD0667,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-03
+EG03164,LD0443,Social Media,Social Media,CP070,Comment Engagement,2025-04-17
+EG03169,LD0030,Website Form,Website,CP086,Form Submission,2025-03-23
+EG03171,LD0331,Partner Referral,Email,CP036,Co-branded Offer Email,2025-03-17
+EG03179,LD0148,Webinar,Webinar,CP005,Webinar Registration,2025-01-24
+EG03180,LD1264,Partner Referral,Email,CP036,Partner Introduction Email,2025-03-19
+EG03182,LD0299,Website Form,Website,CP044,Resource Download,2024-11-18
+EG03183,LD0006,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-13
+EG03186,LD0773,Email Campaign,Email,CP060,Newsletter Signup,2024-04-05
+EG03188,LD0944,Webinar,Webinar,CP009,Webinar Registration,2025-03-16
+EG03191,LD0457,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-05
+EG03193,LD0151,Website Form,Website,CP078,Chatbot Interaction,2025-05-03
+EG03195,LD0112,Website Form,Website,CP004,Form Submission,2025-02-27
+EG03199,LD0397,Trade Show,Trade Show,CP051,Booth Visit,2025-04-03
+EG03203,LD0600,Email Campaign,Email,CP047,Email Open,2024-07-06
+EG03207,LD0371,Website Form,Website,CP086,Contact Us Form,2025-03-10
+EG03211,LD0251,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-02
+EG03216,LD0678,Website Form,Website,CP088,Chatbot Interaction,2025-03-01
+EG03218,LD0814,Email Campaign,Email,CP036,Unsubscribe Event,2024-04-17
+EG03222,LD0924,Website Form,Website,CP055,Form Submission,2025-02-21
+EG03223,LD0876,Webinar,Webinar,CP069,Webinar Registration,2025-01-16
+EG03227,LD1325,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-23
+EG03229,LD1484,Website Form,Website,CP088,Form Submission,2025-03-06
+EG03232,LD1122,Partner Referral,Email,CP047,Partner Introduction Email,2024-06-30
+EG03233,LD0437,Website Form,Website,CP055,Resource Download,2025-07-05
+EG03234,LD0517,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-19
+EG03235,LD0008,Website Form,Website,CP037,Contact Us Form,2024-11-26
+EG03236,LD1342,Email Campaign,Email,CP036,Newsletter Signup,2024-09-17
+EG03237,LD0570,Webinar,Webinar,CP028,Webinar Registration,2024-09-16
+EG03240,LD0760,Webinar,Webinar,CP043,On-Demand Webinar View,2025-03-16
+EG03243,LD0532,Partner Referral,Email,CP036,Partner Introduction Email,2024-10-29
+EG03247,LD0832,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-08
+EG03249,LD0546,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-02
+EG03250,LD0854,Website Form,Website,CP023,Resource Download,2025-06-11
+EG03251,LD1050,Trade Show,Trade Show,CP001,Event Registration,2024-04-28
+EG03254,LD0640,Social Media,Social Media,CP045,Story View,2025-06-19
+EG03257,LD1434,Website Form,Website,CP037,Contact Us Form,2025-01-06
+EG03258,LD0663,Email Campaign,Email,CP060,Email Open,2024-04-19
+EG03260,LD0086,Trade Show,Trade Show,CP079,Booth Visit,2024-11-23
+EG03265,LD1042,Trade Show,Trade Show,CP081,Event Registration,2025-04-28
+EG03269,LD0470,Email Campaign,Email,CP020,Newsletter Signup,2025-04-06
+EG03271,LD0072,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-12
+EG03272,LD0530,Website Form,Website,CP078,Chatbot Interaction,2025-06-09
+EG03273,LD1338,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-06
+EG03274,LD0888,Website Form,Website,CP004,Chatbot Interaction,2025-05-10
+EG03277,LD0142,Webinar,Webinar,CP005,Webinar Registration,2025-04-14
+EG03278,LD0683,Webinar,Webinar,CP009,Webinar Registration,2025-03-18
+EG03279,LD0349,Website Form,Website,CP019,Chatbot Interaction,2025-01-08
+EG03280,LD1164,Webinar,Webinar,CP009,Webinar Registration,2025-06-19
+EG03282,LD0035,Trade Show,Trade Show,CP051,Booth Visit,2025-04-28
+EG03283,LD1487,Email Campaign,Email,CP060,Newsletter Signup,2024-04-06
+EG03284,LD1432,Trade Show,Trade Show,CP079,Booth Visit,2024-04-07
+EG03287,LD0931,Social Media,Social Media,CP045,Social Post Click,2025-06-22
+EG03288,LD0111,Website Form,Website,CP037,Resource Download,2025-06-30
+EG03290,LD0181,Email Campaign,Email,CP060,Newsletter Signup,2024-04-05
+EG03293,LD0602,Trade Show,Trade Show,CP046,Event Registration,2024-11-28
+EG03295,LD0993,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-18
+EG03297,LD0577,Trade Show,Trade Show,CP048,Event Registration,2025-06-10
+EG03298,LD0104,Email Campaign,Email,CP060,Newsletter Signup,2024-04-24
+EG03299,LD0752,Website Form,Website,CP019,Resource Download,2024-11-22
+EG03300,LD1017,Trade Show,Trade Show,CP048,Booth Visit,2025-06-03
+EG03301,LD1118,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-23
+EG03303,LD0721,Webinar,Webinar,CP028,On-Demand Webinar View,2024-09-01
+EG03304,LD0356,Social Media,Social Media,CP045,Shared Post,2025-06-22
+EG03305,LD0971,Website Form,Website,CP013,Form Submission,2024-04-26
+EG03308,LD1325,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG03313,LD1074,Trade Show,Trade Show,CP051,Booth Visit,2025-04-02
+EG03314,LD0352,Email Campaign,Email,CP047,Email Open,2024-07-04
+EG03315,LD0127,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-19
+EG03316,LD0298,Email Campaign,Email,CP020,Email Open,2025-04-22
+EG03317,LD0532,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-23
+EG03318,LD1052,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-31
+EG03320,LD1498,Webinar,Webinar,CP009,Webinar Registration,2024-12-12
+EG03322,LD0290,Social Media,Social Media,CP045,Shared Post,2025-07-05
+EG03324,LD1438,Social Media,Social Media,CP045,Comment Engagement,2025-06-18
+EG03326,LD0148,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-12
+EG03328,LD0793,Website Form,Website,CP078,Contact Us Form,2025-06-07
+EG03329,LD1055,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-31
+EG03335,LD1419,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-19
+EG03336,LD0203,Webinar,Webinar,CP071,Webinar Registration,2024-05-01
+EG03339,LD0250,Webinar,Webinar,CP082,Webinar Registration,2024-04-24
+EG03344,LD0994,Website Form,Website,CP019,Form Submission,2024-12-27
+EG03345,LD1246,Webinar,Webinar,CP064,On-Demand Webinar View,2024-05-24
+EG03349,LD0374,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-01
+EG03351,LD1118,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-21
+EG03352,LD1394,Email Campaign,Email,CP066,Newsletter Signup,2025-01-27
+EG03357,LD0151,Website Form,Website,CP037,Resource Download,2025-05-03
+EG03358,LD1436,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-05-25
+EG03359,LD1152,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-29
+EG03360,LD0610,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-06-06
+EG03361,LD1467,Social Media,Social Media,CP045,Comment Engagement,2025-06-24
+EG03365,LD0130,Social Media,Social Media,CP045,Comment Engagement,2025-07-06
+EG03368,LD0724,Trade Show,Trade Show,CP011,Booth Visit,2025-02-04
+EG03369,LD0609,Website Form,Website,CP075,Chatbot Interaction,2025-06-20
+EG03370,LD0466,Trade Show,Trade Show,CP030,Booth Visit,2025-02-25
+EG03371,LD0978,Trade Show,Trade Show,CP079,Event Registration,2024-07-03
+EG03372,LD1159,Webinar,Webinar,CP065,Webinar Registration,2024-03-31
+EG03376,LD0659,Social Media,Social Media,CP070,Ad View,2025-05-29
+EG03377,LD0189,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-01-27
+EG03381,LD0957,Website Form,Website,CP075,Chatbot Interaction,2025-06-26
+EG03382,LD0935,Webinar,Webinar,CP043,Webinar Registration,2025-05-21
+EG03383,LD0545,Email Campaign,Email,CP060,Newsletter Signup,2024-04-15
+EG03384,LD1460,Email Campaign,Email,CP066,Newsletter Signup,2025-01-26
+EG03389,LD1488,Email Campaign,Email,CP036,Email Open,2024-01-24
+EG03395,LD0028,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-21
+EG03396,LD0336,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-25
+EG03399,LD0192,Webinar,Webinar,CP043,Webinar Registration,2025-05-01
+EG03404,LD0291,Website Form,Website,CP003,Resource Download,2024-07-29
+EG03410,LD0930,Website Form,Website,CP075,Form Submission,2025-07-05
+EG03413,LD0481,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-04-15
+EG03415,LD0253,Webinar,Webinar,CP082,Webinar Registration,2024-04-12
+EG03418,LD0604,Webinar,Webinar,CP065,Webinar Registration,2024-06-26
+EG03419,LD1394,Email Campaign,Email,CP080,Newsletter Signup,2024-07-16
+EG03426,LD0609,Website Form,Website,CP003,Resource Download,2024-07-26
+EG03427,LD0821,Website Form,Website,CP086,Contact Us Form,2025-03-21
+EG03428,LD1247,Email Campaign,Email,CP020,Unsubscribe Event,2025-01-03
+EG03429,LD0005,Trade Show,Trade Show,CP079,Booth Visit,2025-03-07
+EG03430,LD0871,Webinar,Webinar,CP071,Webinar Registration,2024-06-04
+EG03431,LD0526,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-15
+EG03435,LD0775,Email Campaign,Email,CP066,Email Open,2025-01-07
+EG03437,LD0499,Webinar,Webinar,CP065,On-Demand Webinar View,2024-06-10
+EG03441,LD0614,Website Form,Website,CP003,Resource Download,2025-03-20
+EG03443,LD0670,Email Campaign,Email,CP047,Email Open,2024-07-04
+EG03444,LD1177,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG03449,LD0615,Trade Show,Trade Show,CP048,Event Registration,2025-06-12
+EG03452,LD1331,Website Form,Website,CP003,Contact Us Form,2025-03-03
+EG03453,LD1283,Trade Show,Trade Show,CP046,Booth Visit,2025-03-11
+EG03460,LD0525,Email Campaign,Email,CP060,Newsletter Signup,2024-04-08
+EG03464,LD0709,Website Form,Website,CP004,Resource Download,2025-06-09
+EG03468,LD1406,Webinar,Webinar,CP028,On-Demand Webinar View,2025-04-19
+EG03469,LD0472,Webinar,Webinar,CP009,Webinar Registration,2025-04-20
+EG03470,LD1293,Webinar,Webinar,CP064,Webinar Registration,2024-12-19
+EG03471,LD0943,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-02
+EG03472,LD1068,Website Form,Website,CP019,Form Submission,2025-01-08
+EG03475,LD0932,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-01-10
+EG03478,LD0353,Social Media,Social Media,CP045,Comment Engagement,2025-07-07
+EG03479,LD1139,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-12-27
+EG03480,LD1289,Partner Referral,Email,CP036,Co-branded Offer Email,2025-02-24
+EG03481,LD0318,Webinar,Webinar,CP049,On-Demand Webinar View,2025-06-01
+EG03484,LD0898,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-02
+EG03485,LD0377,Partner Referral,Email,CP020,Partner Introduction Email,2025-03-13
+EG03488,LD0546,Email Campaign,Email,CP060,Email Open,2024-05-04
+EG03490,LD0849,Social Media,Social Media,CP045,Shared Post,2025-06-28
+EG03493,LD0966,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-24
+EG03495,LD0746,Website Form,Website,CP075,Chatbot Interaction,2025-06-16
+EG03496,LD0925,Social Media,Social Media,CP070,Story View,2025-05-21
+EG03497,LD1259,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-10
+EG03498,LD1272,Website Form,Website,CP044,Contact Us Form,2025-04-16
+EG03500,LD1118,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-27
+EG03502,LD0218,Trade Show,Trade Show,CP079,Event Registration,2024-03-23
+EG03504,LD0337,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG03506,LD0865,Trade Show,Trade Show,CP030,Event Registration,2025-04-11
+EG03507,LD0836,Webinar,Webinar,CP005,Webinar Registration,2024-12-27
+EG03508,LD1122,Partner Referral,Email,CP036,Partner Introduction Email,2024-05-08
+EG03509,LD0310,Webinar,Webinar,CP009,Webinar Registration,2025-03-20
+EG03513,LD0576,Webinar,Webinar,CP028,Webinar Registration,2025-02-17
+EG03514,LD0359,Partner Referral,Email,CP036,Co-branded Offer Email,2025-03-21
+EG03515,LD1103,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-22
+EG03520,LD0390,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-28
+EG03524,LD1329,Webinar,Webinar,CP028,On-Demand Webinar View,2024-12-12
+EG03525,LD0139,Social Media,Social Media,CP070,Comment Engagement,2025-07-07
+EG03532,LD0365,Webinar,Webinar,CP043,Webinar Registration,2025-02-05
+EG03533,LD1387,Trade Show,Trade Show,CP048,Booth Visit,2025-06-02
+EG03534,LD1130,Email Campaign,Email,CP066,Newsletter Signup,2025-01-29
+EG03535,LD1144,Social Media,Social Media,CP070,Social Post Click,2025-04-24
+EG03536,LD0196,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-27
+EG03537,LD0701,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-06
+EG03538,LD1288,Trade Show,Trade Show,CP051,Booth Visit,2025-04-19
+EG03540,LD0588,Email Campaign,Email,CP047,Newsletter Signup,2024-07-06
+EG03541,LD0341,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-01-11
+EG03545,LD1373,Social Media,Social Media,CP070,Comment Engagement,2025-06-19
+EG03546,LD0368,Webinar,Webinar,CP071,Webinar Registration,2024-05-21
+EG03549,LD1041,Webinar,Webinar,CP065,Webinar Registration,2024-04-09
+EG03553,LD0589,Website Form,Website,CP023,Contact Us Form,2025-06-05
+EG03554,LD0854,Website Form,Website,CP083,Chatbot Interaction,2024-04-01
+EG03555,LD0744,Webinar,Webinar,CP071,Webinar Registration,2024-05-10
+EG03556,LD0431,Trade Show,Trade Show,CP011,Event Registration,2024-10-07
+EG03557,LD0030,Website Form,Website,CP037,Contact Us Form,2024-12-22
+EG03561,LD0195,Trade Show,Trade Show,CP051,Event Registration,2025-04-25
+EG03562,LD1154,Website Form,Website,CP023,Form Submission,2025-06-03
+EG03566,LD0701,Email Campaign,Email,CP047,Newsletter Signup,2024-07-03
+EG03568,LD1475,Email Campaign,Email,CP060,Email Open,2024-04-14
+EG03569,LD0761,Partner Referral,Email,CP060,Co-branded Offer Email,2024-05-01
+EG03570,LD0432,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-28
+EG03573,LD1177,Email Campaign,Email,CP080,Newsletter Signup,2024-06-09
+EG03574,LD0616,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-06
+EG03576,LD0312,Website Form,Website,CP003,Contact Us Form,2025-01-04
+EG03581,LD1497,Webinar,Webinar,CP069,On-Demand Webinar View,2025-01-22
+EG03583,LD0369,Trade Show,Trade Show,CP001,Event Registration,2024-04-29
+EG03584,LD0528,Trade Show,Trade Show,CP006,Event Registration,2025-01-01
+EG03587,LD0038,Trade Show,Trade Show,CP011,Lead Badge Scan,2024-11-12
+EG03588,LD0661,Trade Show,Trade Show,CP081,Event Registration,2025-05-04
+EG03591,LD0819,Website Form,Website,CP008,Form Submission,2025-06-07
+EG03592,LD0367,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-01
+EG03593,LD0004,Website Form,Website,CP088,Resource Download,2025-03-28
+EG03596,LD0637,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-20
+EG03598,LD0181,Email Campaign,Email,CP066,Newsletter Signup,2025-01-08
+EG03599,LD0162,Social Media,Social Media,CP045,Ad View,2025-06-22
+EG03600,LD0338,Trade Show,Trade Show,CP079,Booth Visit,2024-06-15
+EG03601,LD0987,Website Form,Website,CP075,Contact Us Form,2025-07-07
+EG03602,LD0083,Trade Show,Trade Show,CP011,Booth Visit,2024-11-02
+EG03603,LD0081,Email Campaign,Email,CP066,Email Open,2025-01-26
+EG03605,LD1304,Social Media,Social Media,CP045,Ad View,2025-07-03
+EG03606,LD1368,Email Campaign,Email,CP066,Newsletter Signup,2025-01-11
+EG03607,LD0005,Trade Show,Trade Show,CP048,Event Registration,2025-06-26
+EG03610,LD0172,Social Media,Social Media,CP045,Story View,2025-06-28
+EG03612,LD1374,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-06-03
+EG03613,LD1236,Email Campaign,Email,CP047,Email Open,2024-07-01
+EG03614,LD0438,Email Campaign,Email,CP036,Email Open,2024-09-03
+EG03615,LD0044,Social Media,Social Media,CP045,Ad View,2025-07-01
+EG03617,LD0731,Webinar,Webinar,CP082,Webinar Registration,2024-04-28
+EG03619,LD0269,Webinar,Webinar,CP082,Webinar Registration,2024-05-03
+EG03620,LD1238,Trade Show,Trade Show,CP079,Event Registration,2024-02-27
+EG03622,LD0339,Social Media,Social Media,CP070,Social Post Click,2025-05-30
+EG03623,LD0423,Social Media,Social Media,CP070,Social Post Click,2025-06-15
+EG03624,LD0465,Webinar,Webinar,CP038,Webinar Registration,2025-04-25
+EG03626,LD1363,Trade Show,Trade Show,CP079,Event Registration,2024-08-09
+EG03629,LD0151,Website Form,Website,CP003,Chatbot Interaction,2024-08-01
+EG03636,LD0094,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-20
+EG03639,LD1463,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-20
+EG03640,LD0069,Social Media,Social Media,CP070,Social Post Click,2025-05-14
+EG03645,LD0603,Email Campaign,Email,CP036,Unsubscribe Event,2024-02-10
+EG03648,LD0739,Social Media,Social Media,CP045,Social Post Click,2025-07-06
+EG03649,LD0222,Webinar,Webinar,CP064,On-Demand Webinar View,2024-09-08
+EG03650,LD1190,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-02
+EG03651,LD0346,Trade Show,Trade Show,CP001,Event Registration,2024-05-27
+EG03652,LD1108,Email Campaign,Email,CP066,Newsletter Signup,2025-01-15
+EG03653,LD0750,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-22
+EG03659,LD0613,Email Campaign,Email,CP066,Email Open,2025-01-22
+EG03661,LD0101,Social Media,Social Media,CP045,Social Post Click,2025-07-04
+EG03663,LD0687,Trade Show,Trade Show,CP048,Booth Visit,2025-06-18
+EG03667,LD0143,Trade Show,Trade Show,CP046,Booth Visit,2024-12-03
+EG03670,LD0277,Email Campaign,Email,CP036,Newsletter Signup,2024-01-11
+EG03672,LD1403,Trade Show,Trade Show,CP079,Event Registration,2024-09-19
+EG03674,LD1332,Webinar,Webinar,CP065,On-Demand Webinar View,2024-06-21
+EG03675,LD1019,Partner Referral,Email,CP020,Partner Introduction Email,2025-03-07
+EG03676,LD0893,Webinar,Webinar,CP005,On-Demand Webinar View,2024-10-20
+EG03677,LD1119,Partner Referral,Email,CP020,Partner Introduction Email,2025-05-11
+EG03678,LD0446,Social Media,Social Media,CP070,Ad View,2025-05-03
+EG03679,LD0298,Email Campaign,Email,CP060,Email Open,2024-04-25
+EG03680,LD0179,Website Form,Website,CP075,Form Submission,2025-06-01
+EG03685,LD0296,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG03688,LD0629,Website Form,Website,CP077,Form Submission,2024-10-30
+EG03689,LD1250,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-05-23
+EG03690,LD1064,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-14
+EG03692,LD0923,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-11
+EG03695,LD0336,Webinar,Webinar,CP064,Webinar Registration,2024-08-26
+EG03697,LD0724,Trade Show,Trade Show,CP011,Booth Visit,2025-06-11
+EG03702,LD0955,Webinar,Webinar,CP065,Webinar Registration,2024-06-20
+EG03704,LD0250,Webinar,Webinar,CP064,On-Demand Webinar View,2024-09-27
+EG03705,LD0901,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-08
+EG03706,LD1353,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-06
+EG03707,LD0178,Webinar,Webinar,CP005,On-Demand Webinar View,2025-06-18
+EG03708,LD1185,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-20
+EG03709,LD1308,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-02
+EG03710,LD1010,Social Media,Social Media,CP070,Ad View,2025-07-05
+EG03711,LD0229,Trade Show,Trade Show,CP051,Event Registration,2025-04-22
+EG03715,LD1203,Email Campaign,Email,CP047,Unsubscribe Event,2024-06-30
+EG03716,LD0447,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-04
+EG03718,LD0724,Trade Show,Trade Show,CP001,Booth Visit,2024-05-30
+EG03719,LD1013,Social Media,Social Media,CP070,Comment Engagement,2025-05-17
+EG03722,LD0228,Trade Show,Trade Show,CP011,Lead Badge Scan,2024-11-20
+EG03723,LD1046,Trade Show,Trade Show,CP006,Booth Visit,2024-06-10
+EG03725,LD0126,Trade Show,Trade Show,CP081,Event Registration,2025-04-24
+EG03726,LD0611,Partner Referral,Email,CP020,Co-branded Offer Email,2025-04-28
+EG03727,LD0630,Email Campaign,Email,CP060,Email Open,2024-04-21
+EG03728,LD0990,Webinar,Webinar,CP082,Webinar Registration,2024-05-03
+EG03730,LD0397,Trade Show,Trade Show,CP081,Event Registration,2025-04-03
+EG03732,LD0996,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-27
+EG03733,LD0038,Trade Show,Trade Show,CP079,Product Demo at Booth,2024-04-03
+EG03735,LD0196,Partner Referral,Email,CP036,Partner Introduction Email,2024-03-29
+EG03739,LD0835,Website Form,Website,CP016,Chatbot Interaction,2025-06-17
+EG03741,LD0309,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-27
+EG03747,LD0109,Website Form,Website,CP008,Form Submission,2024-12-22
+EG03750,LD0315,Email Campaign,Email,CP060,Email Open,2024-04-03
+EG03753,LD0594,Social Media,Social Media,CP070,Story View,2025-07-05
+EG03755,LD0355,Email Campaign,Email,CP047,Email Open,2024-06-30
+EG03757,LD0068,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-28
+EG03758,LD0933,Social Media,Social Media,CP070,Ad View,2025-04-14
+EG03759,LD0954,Partner Referral,Email,CP020,Co-branded Offer Email,2025-01-17
+EG03760,LD1423,Social Media,Social Media,CP070,Comment Engagement,2025-04-19
+EG03762,LD0612,Website Form,Website,CP083,Chatbot Interaction,2024-05-03
+EG03764,LD0953,Trade Show,Trade Show,CP011,Booth Visit,2025-04-29
+EG03766,LD0751,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-16
+EG03770,LD1381,Website Form,Website,CP075,Contact Us Form,2025-05-26
+EG03771,LD0493,Social Media,Social Media,CP070,Shared Post,2025-04-25
+EG03773,LD0205,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-04-22
+EG03775,LD1128,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-04
+EG03777,LD0993,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-30
+EG03783,LD0981,Trade Show,Trade Show,CP079,Event Registration,2024-08-12
+EG03787,LD0494,Email Campaign,Email,CP080,Email Open,2024-05-13
+EG03789,LD0823,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-05
+EG03790,LD0670,Email Campaign,Email,CP080,Email Open,2024-07-05
+EG03791,LD0682,Partner Referral,Email,CP020,Partner Introduction Email,2025-06-27
+EG03792,LD0208,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-20
+EG03796,LD0458,Partner Referral,Email,CP060,Partner Introduction Email,2024-03-29
+EG03798,LD0242,Webinar,Webinar,CP028,On-Demand Webinar View,2025-04-07
+EG03802,LD0425,Social Media,Social Media,CP045,Comment Engagement,2025-06-30
+EG03805,LD1305,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-15
+EG03806,LD0713,Webinar,Webinar,CP005,Webinar Registration,2025-04-06
+EG03808,LD1471,Partner Referral,Email,CP020,Partner Introduction Email,2025-04-26
+EG03810,LD0377,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-13
+EG03813,LD0145,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-05
+EG03815,LD1090,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-12
+EG03816,LD0919,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-15
+EG03817,LD0034,Social Media,Social Media,CP070,Ad View,2025-07-08
+EG03818,LD0209,Trade Show,Trade Show,CP048,Event Registration,2025-06-28
+EG03819,LD0179,Website Form,Website,CP075,Contact Us Form,2025-06-02
+EG03822,LD1377,Webinar,Webinar,CP082,Webinar Registration,2024-04-17
+EG03826,LD1303,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-10
+EG03827,LD0959,Social Media,Social Media,CP070,Ad View,2025-04-26
+EG03829,LD0799,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-06-04
+EG03830,LD0050,Website Form,Website,CP083,Resource Download,2024-04-24
+EG03831,LD1426,Website Form,Website,CP037,Chatbot Interaction,2024-12-26
+EG03832,LD0284,Webinar,Webinar,CP071,On-Demand Webinar View,2024-06-05
+EG03833,LD0495,Website Form,Website,CP004,Chatbot Interaction,2025-05-03
+EG03835,LD0704,Social Media,Social Media,CP045,Social Post Click,2025-06-29
+EG03836,LD0774,Social Media,Social Media,CP070,Shared Post,2025-05-21
+EG03838,LD1303,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-02
+EG03845,LD0172,Social Media,Social Media,CP070,Ad View,2025-07-01
+EG03846,LD1254,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-09-19
+EG03849,LD1403,Trade Show,Trade Show,CP079,Event Registration,2025-01-05
+EG03851,LD1253,Webinar,Webinar,CP064,On-Demand Webinar View,2024-11-06
+EG03852,LD0606,Trade Show,Trade Show,CP051,Event Registration,2025-04-02
+EG03854,LD0002,Social Media,Social Media,CP070,Social Post Click,2025-05-03
+EG03855,LD1361,Website Form,Website,CP019,Form Submission,2024-11-27
+EG03856,LD1231,Website Form,Website,CP078,Contact Us Form,2025-06-02
+EG03857,LD0657,Email Campaign,Email,CP060,Newsletter Signup,2024-04-03
+EG03859,LD0240,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-05
+EG03862,LD1157,Social Media,Social Media,CP045,Ad View,2025-07-04
+EG03867,LD0848,Trade Show,Trade Show,CP030,Booth Visit,2024-11-11
+EG03869,LD1447,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-13
+EG03870,LD1431,Social Media,Social Media,CP070,Social Post Click,2025-05-10
+EG03871,LD0795,Email Campaign,Email,CP080,Newsletter Signup,2024-07-11
+EG03872,LD0543,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-04
+EG03875,LD0899,Email Campaign,Email,CP066,Newsletter Signup,2025-01-19
+EG03876,LD1018,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-06-05
+EG03877,LD0605,Webinar,Webinar,CP028,Webinar Registration,2025-04-30
+EG03878,LD0252,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-28
+EG03879,LD1064,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-01
+EG03881,LD0381,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-02
+EG03885,LD1062,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG03887,LD1204,Email Campaign,Email,CP066,Newsletter Signup,2024-12-20
+EG03891,LD0811,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-08
+EG03897,LD0466,Trade Show,Trade Show,CP048,Booth Visit,2025-07-05
+EG03900,LD0624,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-02
+EG03902,LD1441,Email Campaign,Email,CP047,Newsletter Signup,2024-07-02
+EG03903,LD1422,Webinar,Webinar,CP069,On-Demand Webinar View,2025-01-28
+EG03904,LD1213,Partner Referral,Email,CP036,Partner Introduction Email,2024-08-04
+EG03905,LD1418,Email Campaign,Email,CP060,Newsletter Signup,2024-04-30
+EG03907,LD0842,Social Media,Social Media,CP070,Ad View,2025-06-10
+EG03912,LD0500,Webinar,Webinar,CP082,Webinar Registration,2024-04-15
+EG03914,LD0110,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-06
+EG03916,LD1047,Website Form,Website,CP058,Form Submission,2025-06-08
+EG03926,LD0786,Trade Show,Trade Show,CP006,Lead Badge Scan,2025-01-08
+EG03928,LD1397,Social Media,Social Media,CP045,Social Post Click,2025-06-29
+EG03930,LD1000,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-05-02
+EG03931,LD0046,Webinar,Webinar,CP009,Webinar Registration,2025-01-10
+EG03932,LD0956,Partner Referral,Email,CP060,Co-branded Offer Email,2024-05-02
+EG03934,LD1220,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-15
+EG03935,LD0312,Website Form,Website,CP003,Resource Download,2024-11-27
+EG03936,LD0646,Social Media,Social Media,CP045,Shared Post,2025-07-04
+EG03937,LD1247,Email Campaign,Email,CP080,Email Open,2024-06-27
+EG03940,LD0156,Website Form,Website,CP055,Chatbot Interaction,2025-01-01
+EG03941,LD0907,Partner Referral,Email,CP047,Partner Introduction Email,2024-06-30
+EG03942,LD0120,Website Form,Website,CP013,Form Submission,2025-02-07
+EG03944,LD0003,Webinar,Webinar,CP028,On-Demand Webinar View,2025-03-27
+EG03945,LD0844,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-13
+EG03946,LD1238,Trade Show,Trade Show,CP079,Event Registration,2024-08-01
+EG03950,LD1374,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-05
+EG03952,LD0379,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-05-24
+EG03954,LD0298,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-01
+EG03955,LD0031,Trade Show,Trade Show,CP048,Event Registration,2025-05-22
+EG03958,LD1386,Webinar,Webinar,CP043,On-Demand Webinar View,2025-01-29
+EG03962,LD0260,Website Form,Website,CP088,Form Submission,2025-04-04
+EG03963,LD1376,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-05-02
+EG03964,LD1007,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-26
+EG03966,LD0307,Website Form,Website,CP019,Resource Download,2024-12-14
+EG03967,LD1325,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-07
+EG03969,LD0545,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-01
+EG03970,LD1107,Website Form,Website,CP086,Form Submission,2025-01-19
+EG03979,LD0600,Email Campaign,Email,CP066,Newsletter Signup,2024-12-30
+EG03980,LD0780,Website Form,Website,CP075,Contact Us Form,2025-05-16
+EG03981,LD0385,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-03
+EG03984,LD0806,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-25
+EG03986,LD0170,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-01
+EG03987,LD1011,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-07
+EG03988,LD1276,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-19
+EG03990,LD0996,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-20
+EG03992,LD0637,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-23
+EG03993,LD0442,Social Media,Social Media,CP045,Ad View,2025-06-22
+EG03995,LD0259,Email Campaign,Email,CP080,Email Open,2024-06-30
+EG03996,LD1367,Webinar,Webinar,CP038,Webinar Registration,2025-06-16
+EG03998,LD0870,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-28
+EG04002,LD1450,Partner Referral,Email,CP020,Partner Introduction Email,2025-07-08
+EG04005,LD0270,Trade Show,Trade Show,CP011,Booth Visit,2025-04-07
+EG04008,LD0938,Trade Show,Trade Show,CP011,Event Registration,2025-05-05
+EG04009,LD0238,Webinar,Webinar,CP049,Webinar Registration,2025-06-15
+EG04010,LD0699,Webinar,Webinar,CP082,Webinar Registration,2024-04-13
+EG04012,LD0912,Website Form,Website,CP037,Chatbot Interaction,2025-03-23
+EG04014,LD1277,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-20
+EG04016,LD0043,Website Form,Website,CP016,Contact Us Form,2025-06-11
+EG04018,LD0288,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-29
+EG04021,LD1484,Website Form,Website,CP077,Contact Us Form,2024-05-17
+EG04023,LD1054,Email Campaign,Email,CP080,Email Open,2024-07-07
+EG04025,LD0838,Website Form,Website,CP078,Chatbot Interaction,2025-07-01
+EG04028,LD0583,Email Campaign,Email,CP036,Newsletter Signup,2024-03-17
+EG04030,LD0016,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-19
+EG04031,LD0921,Trade Show,Trade Show,CP048,Booth Visit,2025-05-26
+EG04032,LD0169,Partner Referral,Email,CP036,Co-branded Offer Email,2024-10-20
+EG04033,LD1299,Social Media,Social Media,CP070,Shared Post,2025-06-17
+EG04034,LD1108,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG04037,LD1138,Trade Show,Trade Show,CP011,Booth Visit,2025-06-06
+EG04039,LD0032,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-04
+EG04040,LD1340,Social Media,Social Media,CP045,Social Post Click,2025-07-04
+EG04042,LD1367,Webinar,Webinar,CP082,Webinar Registration,2024-04-06
+EG04043,LD0705,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-08
+EG04044,LD0253,Webinar,Webinar,CP038,Webinar Registration,2025-06-06
+EG04046,LD0609,Website Form,Website,CP037,Chatbot Interaction,2025-07-05
+EG04047,LD0924,Website Form,Website,CP058,Resource Download,2025-03-14
+EG04049,LD1402,Website Form,Website,CP077,Resource Download,2024-05-15
+EG04050,LD1036,Partner Referral,Email,CP036,Partner Introduction Email,2025-05-09
+EG04058,LD0789,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-03-18
+EG04059,LD0729,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG04060,LD1263,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-04
+EG04061,LD1254,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-03-18
+EG04063,LD0463,Partner Referral,Email,CP020,Partner Introduction Email,2025-02-24
+EG04064,LD1460,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-02
+EG04066,LD1111,Website Form,Website,CP008,Form Submission,2025-04-07
+EG04067,LD1217,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-21
+EG04068,LD0571,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-29
+EG04070,LD1082,Email Campaign,Email,CP060,Unsubscribe Event,2024-05-01
+EG04075,LD0026,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-05
+EG04079,LD0064,Email Campaign,Email,CP080,Email Open,2024-05-31
+EG04080,LD0373,Email Campaign,Email,CP060,Newsletter Signup,2024-03-31
+EG04081,LD0017,Webinar,Webinar,CP038,On-Demand Webinar View,2025-07-01
+EG04083,LD1001,Website Form,Website,CP088,Form Submission,2025-03-31
+EG04085,LD1102,Email Campaign,Email,CP036,Email Open,2024-05-24
+EG04086,LD0535,Website Form,Website,CP086,Contact Us Form,2025-03-30
+EG04087,LD0512,Email Campaign,Email,CP036,Unsubscribe Event,2024-04-25
+EG04088,LD1186,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG04089,LD0649,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-08
+EG04090,LD0793,Website Form,Website,CP044,Form Submission,2024-07-29
+EG04091,LD0792,Trade Show,Trade Show,CP006,Product Demo at Booth,2024-12-27
+EG04093,LD1191,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-05
+EG04094,LD0556,Social Media,Social Media,CP045,Ad View,2025-06-20
+EG04099,LD0037,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-04
+EG04101,LD1176,Email Campaign,Email,CP080,Newsletter Signup,2024-06-15
+EG04103,LD0858,Email Campaign,Email,CP020,Newsletter Signup,2025-04-06
+EG04109,LD0975,Email Campaign,Email,CP080,Newsletter Signup,2024-06-01
+EG04110,LD0347,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-11
+EG04111,LD1362,Webinar,Webinar,CP028,Webinar Registration,2024-12-19
+EG04112,LD1321,Webinar,Webinar,CP064,Webinar Registration,2025-02-05
+EG04113,LD0480,Webinar,Webinar,CP065,On-Demand Webinar View,2024-02-27
+EG04114,LD0456,Email Campaign,Email,CP060,Newsletter Signup,2024-04-06
+EG04120,LD0409,Webinar,Webinar,CP064,On-Demand Webinar View,2024-07-10
+EG04122,LD1045,Partner Referral,Email,CP036,Co-branded Offer Email,2024-08-11
+EG04123,LD0509,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-05-26
+EG04126,LD1179,Social Media,Social Media,CP045,Shared Post,2025-06-21
+EG04128,LD1203,Email Campaign,Email,CP060,Newsletter Signup,2024-05-02
+EG04129,LD1169,Trade Show,Trade Show,CP079,Event Registration,2024-06-14
+EG04131,LD0585,Website Form,Website,CP078,Contact Us Form,2025-05-16
+EG04132,LD0523,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-04-29
+EG04138,LD1045,Partner Referral,Email,CP036,Partner Introduction Email,2024-08-31
+EG04139,LD1268,Trade Show,Trade Show,CP048,Booth Visit,2025-05-26
+EG04140,LD0629,Website Form,Website,CP075,Resource Download,2025-05-15
+EG04141,LD0438,Email Campaign,Email,CP060,Newsletter Signup,2024-03-29
+EG04143,LD0297,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-05-04
+EG04144,LD0482,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-21
+EG04145,LD1422,Webinar,Webinar,CP028,On-Demand Webinar View,2025-04-13
+EG04147,LD0269,Webinar,Webinar,CP065,Webinar Registration,2024-05-08
+EG04148,LD1427,Website Form,Website,CP077,Contact Us Form,2024-06-09
+EG04150,LD1134,Webinar,Webinar,CP038,Webinar Registration,2025-04-21
+EG04151,LD0416,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-29
+EG04154,LD0189,Trade Show,Trade Show,CP048,Booth Visit,2025-06-26
+EG04155,LD1380,Partner Referral,Email,CP060,Co-branded Offer Email,2024-05-02
+EG04158,LD0282,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-15
+EG04159,LD0314,Webinar,Webinar,CP064,On-Demand Webinar View,2024-06-22
+EG04160,LD1086,Webinar,Webinar,CP049,On-Demand Webinar View,2025-05-11
+EG04161,LD0682,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-22
+EG04163,LD1376,Trade Show,Trade Show,CP079,Product Demo at Booth,2024-07-27
+EG04165,LD1131,Website Form,Website,CP083,Resource Download,2024-04-20
+EG04167,LD0067,Website Form,Website,CP058,Chatbot Interaction,2025-07-03
+EG04168,LD0070,Website Form,Website,CP058,Chatbot Interaction,2025-01-04
+EG04174,LD0953,Trade Show,Trade Show,CP030,Booth Visit,2025-03-09
+EG04175,LD0191,Email Campaign,Email,CP080,Newsletter Signup,2024-06-21
+EG04183,LD0551,Webinar,Webinar,CP028,On-Demand Webinar View,2025-04-24
+EG04184,LD0943,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-06
+EG04186,LD1471,Partner Referral,Email,CP060,Partner Introduction Email,2024-05-02
+EG04188,LD0465,Webinar,Webinar,CP009,On-Demand Webinar View,2025-01-17
+EG04189,LD0956,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-09
+EG04190,LD0173,Webinar,Webinar,CP064,Webinar Registration,2024-09-29
+EG04191,LD0220,Website Form,Website,CP044,Resource Download,2025-01-21
+EG04192,LD0284,Webinar,Webinar,CP064,Webinar Registration,2024-11-16
+EG04193,LD0970,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG04195,LD0390,Email Campaign,Email,CP066,Email Open,2024-12-22
+EG04196,LD0574,Website Form,Website,CP044,Resource Download,2024-03-14
+EG04197,LD1008,Social Media,Social Media,CP070,Ad View,2025-06-02
+EG04198,LD1464,Website Form,Website,CP078,Chatbot Interaction,2025-04-30
+EG04202,LD0712,Partner Referral,Email,CP036,Partner Introduction Email,2024-01-12
+EG04203,LD0404,Website Form,Website,CP055,Chatbot Interaction,2025-06-15
+EG04204,LD0881,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-14
+EG04206,LD1499,Website Form,Website,CP055,Contact Us Form,2025-06-20
+EG04207,LD0135,Partner Referral,Email,CP036,Co-branded Offer Email,2025-04-01
+EG04208,LD1385,Webinar,Webinar,CP071,Webinar Registration,2024-06-04
+EG04209,LD1151,Email Campaign,Email,CP060,Email Open,2024-04-01
+EG04211,LD1460,Email Campaign,Email,CP036,Email Open,2024-01-29
+EG04212,LD1269,Email Campaign,Email,CP060,Email Open,2024-03-30
+EG04214,LD0289,Website Form,Website,CP037,Chatbot Interaction,2025-05-14
+EG04217,LD0780,Website Form,Website,CP008,Form Submission,2025-01-01
+EG04218,LD0934,Webinar,Webinar,CP049,Webinar Registration,2025-06-01
+EG04219,LD0114,Webinar,Webinar,CP009,Webinar Registration,2024-12-15
+EG04221,LD0364,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-30
+EG04223,LD1327,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-05-27
+EG04224,LD1294,Website Form,Website,CP078,Chatbot Interaction,2025-06-14
+EG04225,LD0524,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-20
+EG04226,LD1172,Social Media,Social Media,CP045,Story View,2025-06-23
+EG04227,LD0166,Webinar,Webinar,CP064,On-Demand Webinar View,2025-04-18
+EG04228,LD0229,Trade Show,Trade Show,CP030,Booth Visit,2024-11-27
+EG04231,LD0270,Trade Show,Trade Show,CP081,Event Registration,2025-04-01
+EG04234,LD1199,Email Campaign,Email,CP066,Newsletter Signup,2025-01-09
+EG04235,LD0045,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-04-18
+EG04237,LD0535,Website Form,Website,CP077,Form Submission,2025-02-20
+EG04238,LD0303,Webinar,Webinar,CP071,On-Demand Webinar View,2024-06-03
+EG04239,LD1415,Webinar,Webinar,CP065,On-Demand Webinar View,2024-04-09
+EG04242,LD1380,Partner Referral,Email,CP036,Partner Introduction Email,2025-05-03
+EG04244,LD0141,Website Form,Website,CP088,Chatbot Interaction,2025-04-03
+EG04249,LD0135,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-05
+EG04253,LD0165,Email Campaign,Email,CP066,Newsletter Signup,2025-01-01
+EG04257,LD0969,Website Form,Website,CP003,Contact Us Form,2024-12-24
+EG04258,LD0809,Email Campaign,Email,CP060,Newsletter Signup,2024-05-01
+EG04262,LD0643,Webinar,Webinar,CP005,On-Demand Webinar View,2025-03-27
+EG04263,LD0802,Social Media,Social Media,CP070,Comment Engagement,2025-05-23
+EG04265,LD0581,Webinar,Webinar,CP043,On-Demand Webinar View,2025-05-25
+EG04266,LD0578,Website Form,Website,CP037,Contact Us Form,2025-05-28
+EG04267,LD1196,Website Form,Website,CP016,Chatbot Interaction,2025-06-05
+EG04269,LD0371,Website Form,Website,CP055,Chatbot Interaction,2025-04-06
+EG04274,LD0444,Website Form,Website,CP088,Form Submission,2025-04-03
+EG04277,LD0110,Email Campaign,Email,CP080,Email Open,2024-05-27
+EG04278,LD0638,Website Form,Website,CP083,Resource Download,2024-04-27
+EG04281,LD0926,Webinar,Webinar,CP069,On-Demand Webinar View,2025-02-07
+EG04282,LD1283,Trade Show,Trade Show,CP006,Event Registration,2025-04-19
+EG04283,LD0142,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-05
+EG04285,LD0076,Email Campaign,Email,CP060,Newsletter Signup,2024-05-04
+EG04289,LD1025,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-18
+EG04290,LD0494,Email Campaign,Email,CP020,Newsletter Signup,2025-01-31
+EG04291,LD1283,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-30
+EG04293,LD0758,Email Campaign,Email,CP060,Email Open,2024-03-29
+EG04294,LD1489,Website Form,Website,CP058,Chatbot Interaction,2025-06-07
+EG04295,LD0324,Website Form,Website,CP088,Chatbot Interaction,2025-04-08
+EG04297,LD0989,Social Media,Social Media,CP070,Shared Post,2025-05-15
+EG04298,LD0738,Trade Show,Trade Show,CP046,Lead Badge Scan,2024-11-23
+EG04299,LD1500,Website Form,Website,CP003,Resource Download,2024-07-28
+EG04301,LD1032,Website Form,Website,CP037,Form Submission,2025-05-13
+EG04303,LD0899,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-26
+EG04307,LD1281,Webinar,Webinar,CP082,Webinar Registration,2024-04-23
+EG04308,LD0993,Trade Show,Trade Show,CP048,Event Registration,2025-06-19
+EG04309,LD0919,Email Campaign,Email,CP020,Newsletter Signup,2025-03-28
+EG04311,LD0679,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-04-21
+EG04312,LD0503,Trade Show,Trade Show,CP048,Booth Visit,2025-06-03
+EG04315,LD1286,Webinar,Webinar,CP069,Webinar Registration,2025-01-03
+EG04319,LD0921,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-07-06
+EG04320,LD0562,Email Campaign,Email,CP066,Email Open,2025-01-12
+EG04321,LD1327,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-12
+EG04325,LD0322,Webinar,Webinar,CP043,Webinar Registration,2025-04-17
+EG04328,LD0351,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-04-09
+EG04329,LD0852,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG04330,LD1244,Email Campaign,Email,CP080,Email Open,2024-05-29
+EG04332,LD0368,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-28
+EG04333,LD1053,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-30
+EG04335,LD0829,Website Form,Website,CP058,Form Submission,2025-06-30
+EG04336,LD1446,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-24
+EG04337,LD0872,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-24
+EG04345,LD0688,Email Campaign,Email,CP080,Email Open,2024-07-02
+EG04347,LD0923,Trade Show,Trade Show,CP051,Event Registration,2025-04-09
+EG04348,LD1016,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-16
+EG04349,LD1226,Email Campaign,Email,CP047,Newsletter Signup,2024-07-04
+EG04350,LD1099,Social Media,Social Media,CP045,Comment Engagement,2025-06-29
+EG04351,LD0150,Webinar,Webinar,CP049,Webinar Registration,2025-06-19
+EG04352,LD0019,Website Form,Website,CP058,Chatbot Interaction,2025-01-17
+EG04355,LD0138,Email Campaign,Email,CP020,Email Open,2025-06-12
+EG04358,LD1162,Social Media,Social Media,CP070,Story View,2025-05-02
+EG04359,LD0176,Website Form,Website,CP008,Resource Download,2025-04-04
+EG04360,LD0173,Webinar,Webinar,CP043,On-Demand Webinar View,2025-01-03
+EG04361,LD0701,Email Campaign,Email,CP047,Email Open,2024-07-04
+EG04362,LD0495,Website Form,Website,CP088,Chatbot Interaction,2025-04-16
+EG04364,LD0824,Social Media,Social Media,CP045,Shared Post,2025-07-05
+EG04365,LD0898,Email Campaign,Email,CP080,Email Open,2024-05-28
+EG04368,LD1147,Trade Show,Trade Show,CP081,Lead Badge Scan,2025-04-23
+EG04370,LD1106,Social Media,Social Media,CP070,Comment Engagement,2025-06-27
+EG04372,LD1360,Webinar,Webinar,CP043,Webinar Registration,2025-04-24
+EG04374,LD1499,Website Form,Website,CP008,Contact Us Form,2024-09-09
+EG04377,LD0884,Partner Referral,Email,CP036,Partner Introduction Email,2025-06-09
+EG04379,LD0309,Email Campaign,Email,CP080,Unsubscribe Event,2024-05-12
+EG04380,LD0449,Website Form,Website,CP086,Form Submission,2025-04-24
+EG04381,LD0283,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-29
+EG04384,LD1413,Website Form,Website,CP078,Form Submission,2025-06-13
+EG04386,LD0382,Partner Referral,Email,CP020,Partner Introduction Email,2024-12-23
+EG04391,LD0982,Email Campaign,Email,CP047,Email Open,2024-07-06
+EG04393,LD0730,Website Form,Website,CP083,Chatbot Interaction,2024-04-18
+EG04398,LD1423,Social Media,Social Media,CP070,Ad View,2025-05-26
+EG04399,LD1323,Trade Show,Trade Show,CP030,Booth Visit,2025-01-28
+EG04404,LD0926,Webinar,Webinar,CP005,On-Demand Webinar View,2025-04-29
+EG04405,LD0350,Webinar,Webinar,CP043,Webinar Registration,2025-02-04
+EG04407,LD1366,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-11
+EG04410,LD0367,Webinar,Webinar,CP065,On-Demand Webinar View,2024-04-12
+EG04411,LD0075,Social Media,Social Media,CP070,Story View,2025-04-14
+EG04412,LD1098,Webinar,Webinar,CP043,Webinar Registration,2025-01-04
+EG04415,LD1488,Email Campaign,Email,CP060,Email Open,2024-04-30
+EG04417,LD1340,Social Media,Social Media,CP070,Social Post Click,2025-05-29
+EG04418,LD0918,Email Campaign,Email,CP036,Newsletter Signup,2024-06-21
+EG04421,LD1245,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-17
+EG04423,LD0611,Partner Referral,Email,CP020,Co-branded Offer Email,2025-02-07
+EG04426,LD1362,Webinar,Webinar,CP005,Webinar Registration,2024-10-08
+EG04428,LD1465,Webinar,Webinar,CP005,Webinar Registration,2025-06-05
+EG04430,LD0567,Webinar,Webinar,CP028,On-Demand Webinar View,2024-08-23
+EG04432,LD1253,Webinar,Webinar,CP005,Webinar Registration,2024-10-04
+EG04434,LD1497,Webinar,Webinar,CP064,Webinar Registration,2024-10-17
+EG04441,LD0431,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-05-21
+EG04443,LD1068,Website Form,Website,CP088,Chatbot Interaction,2025-04-09
+EG04444,LD0711,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-03
+EG04446,LD0376,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-25
+EG04447,LD0130,Social Media,Social Media,CP045,Shared Post,2025-06-23
+EG04449,LD0816,Webinar,Webinar,CP065,Webinar Registration,2024-03-19
+EG04450,LD0159,Webinar,Webinar,CP009,Webinar Registration,2025-06-14
+EG04454,LD0444,Website Form,Website,CP003,Form Submission,2024-10-08
+EG04456,LD1102,Email Campaign,Email,CP036,Unsubscribe Event,2025-04-04
+EG04457,LD1050,Trade Show,Trade Show,CP079,Event Registration,2024-03-25
+EG04460,LD0809,Email Campaign,Email,CP020,Email Open,2025-04-04
+EG04461,LD0484,Email Campaign,Email,CP066,Email Open,2024-12-22
+EG04462,LD0859,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-22
+EG04464,LD1249,Webinar,Webinar,CP009,On-Demand Webinar View,2024-12-14
+EG04468,LD0565,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-13
+EG04469,LD0412,Webinar,Webinar,CP064,Webinar Registration,2024-04-23
+EG04472,LD0133,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-01
+EG04473,LD0971,Website Form,Website,CP013,Resource Download,2024-11-11
+EG04475,LD0318,Webinar,Webinar,CP082,Webinar Registration,2024-04-30
+EG04476,LD1086,Webinar,Webinar,CP071,Webinar Registration,2024-05-01
+EG04478,LD0427,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-22
+EG04479,LD1231,Website Form,Website,CP019,Chatbot Interaction,2024-12-30
+EG04480,LD0531,Website Form,Website,CP037,Resource Download,2025-03-04
+EG04481,LD0819,Website Form,Website,CP083,Contact Us Form,2024-04-11
+EG04483,LD1469,Trade Show,Trade Show,CP006,Lead Badge Scan,2024-09-03
+EG04485,LD1110,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-10
+EG04486,LD0474,Website Form,Website,CP077,Resource Download,2024-11-09
+EG04490,LD0676,Webinar,Webinar,CP064,Webinar Registration,2024-10-14
+EG04491,LD0680,Social Media,Social Media,CP045,Comment Engagement,2025-06-26
+EG04494,LD0247,Email Campaign,Email,CP047,Newsletter Signup,2024-07-04
+EG04496,LD1296,Website Form,Website,CP019,Resource Download,2025-01-04
+EG04498,LD0253,Webinar,Webinar,CP065,Webinar Registration,2024-05-16
+EG04499,LD1382,Webinar,Webinar,CP082,Webinar Registration,2024-05-01
+EG04500,LD0773,Email Campaign,Email,CP066,Email Open,2024-12-25
+EG04502,LD0303,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-21
+EG04504,LD0736,Website Form,Website,CP023,Contact Us Form,2025-06-18
+EG04505,LD0341,Trade Show,Trade Show,CP051,Booth Visit,2025-04-20
+EG04507,LD0318,Webinar,Webinar,CP064,Webinar Registration,2024-06-02
+EG04512,LD1191,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-03-16
+EG04514,LD1259,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-23
+EG04515,LD0127,Webinar,Webinar,CP009,On-Demand Webinar View,2024-12-01
+EG04516,LD0490,Website Form,Website,CP013,Form Submission,2024-05-15
+EG04517,LD0349,Website Form,Website,CP083,Resource Download,2024-04-19
+EG04518,LD0565,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-02
+EG04519,LD0404,Website Form,Website,CP088,Contact Us Form,2025-03-15
+EG04522,LD1471,Partner Referral,Email,CP036,Partner Introduction Email,2025-05-02
+EG04525,LD0696,Partner Referral,Email,CP020,Partner Introduction Email,2025-06-25
+EG04526,LD0575,Webinar,Webinar,CP009,Webinar Registration,2025-06-20
+EG04528,LD0195,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-05-04
+EG04531,LD0743,Website Form,Website,CP055,Form Submission,2025-02-23
+EG04534,LD0456,Email Campaign,Email,CP036,Unsubscribe Event,2024-03-10
+EG04535,LD0090,Partner Referral,Email,CP036,Partner Introduction Email,2025-02-27
+EG04537,LD0934,Webinar,Webinar,CP028,On-Demand Webinar View,2025-05-26
+EG04538,LD0892,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-06
+EG04539,LD1287,Social Media,Social Media,CP070,Shared Post,2025-04-22
+EG04541,LD0334,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-06-29
+EG04543,LD0509,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-28
+EG04546,LD1404,Webinar,Webinar,CP069,On-Demand Webinar View,2025-05-09
+EG04547,LD1147,Trade Show,Trade Show,CP051,Event Registration,2025-04-20
+EG04553,LD1167,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-03
+EG04554,LD0720,Website Form,Website,CP037,Form Submission,2025-03-16
+EG04555,LD0775,Email Campaign,Email,CP066,Newsletter Signup,2025-01-03
+EG04564,LD1473,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-04-01
+EG04565,LD0298,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-23
+EG04568,LD1157,Social Media,Social Media,CP070,Comment Engagement,2025-06-22
+EG04570,LD0510,Webinar,Webinar,CP009,Webinar Registration,2024-12-03
+EG04571,LD0811,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-06
+EG04572,LD1150,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-20
+EG04576,LD0583,Email Campaign,Email,CP060,Email Open,2024-04-02
+EG04579,LD1464,Website Form,Website,CP044,Contact Us Form,2025-04-21
+EG04581,LD0751,Email Campaign,Email,CP020,Unsubscribe Event,2025-04-07
+EG04583,LD0475,Trade Show,Trade Show,CP079,Event Registration,2024-05-30
+EG04584,LD1273,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-20
+EG04585,LD0393,Trade Show,Trade Show,CP001,Booth Visit,2024-05-29
+EG04586,LD0594,Social Media,Social Media,CP070,Comment Engagement,2025-04-21
+EG04589,LD0117,Website Form,Website,CP083,Form Submission,2024-04-17
+EG04590,LD0599,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-25
+EG04591,LD1343,Webinar,Webinar,CP065,On-Demand Webinar View,2024-02-11
+EG04594,LD0886,Email Campaign,Email,CP066,Newsletter Signup,2025-01-08
+EG04598,LD0389,Website Form,Website,CP019,Contact Us Form,2024-11-22
+EG04599,LD1115,Social Media,Social Media,CP070,Ad View,2025-05-04
+EG04600,LD0334,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-01-02
+EG04601,LD0538,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-13
+EG04604,LD1317,Email Campaign,Email,CP047,Email Open,2024-07-06
+EG04605,LD0991,Webinar,Webinar,CP043,On-Demand Webinar View,2025-01-14
+EG04608,LD0946,Social Media,Social Media,CP045,Comment Engagement,2025-06-27
+EG04609,LD1145,Email Campaign,Email,CP080,Newsletter Signup,2024-06-23
+EG04610,LD1457,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-07
+EG04615,LD1027,Social Media,Social Media,CP070,Comment Engagement,2025-05-26
+EG04616,LD0815,Email Campaign,Email,CP047,Unsubscribe Event,2024-06-30
+EG04617,LD1185,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-01-16
+EG04620,LD1042,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-21
+EG04623,LD0921,Trade Show,Trade Show,CP081,Event Registration,2025-04-12
+EG04624,LD1051,Website Form,Website,CP008,Form Submission,2024-08-17
+EG04625,LD0340,Website Form,Website,CP088,Form Submission,2025-04-27
+EG04626,LD0414,Email Campaign,Email,CP066,Unsubscribe Event,2024-12-25
+EG04627,LD0249,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-05
+EG04628,LD0337,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-04
+EG04630,LD1224,Partner Referral,Email,CP036,Co-branded Offer Email,2024-11-25
+EG04631,LD0939,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG04632,LD0266,Website Form,Website,CP083,Form Submission,2024-03-31
+EG04633,LD0800,Webinar,Webinar,CP009,Webinar Registration,2024-11-13
+EG04634,LD1219,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-02
+EG04635,LD0558,Email Campaign,Email,CP036,Unsubscribe Event,2025-03-11
+EG04638,LD0642,Social Media,Social Media,CP045,Story View,2025-07-08
+EG04641,LD0681,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-07
+EG04644,LD0032,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-05
+EG04649,LD0953,Trade Show,Trade Show,CP006,Lead Badge Scan,2024-05-14
+EG04650,LD0801,Trade Show,Trade Show,CP006,Booth Visit,2025-07-04
+EG04655,LD1197,Website Form,Website,CP075,Form Submission,2025-07-02
+EG04656,LD0167,Trade Show,Trade Show,CP046,Event Registration,2025-06-26
+EG04658,LD0052,Webinar,Webinar,CP064,Webinar Registration,2024-07-27
+EG04659,LD0552,Trade Show,Trade Show,CP048,Event Registration,2025-07-08
+EG04668,LD0018,Webinar,Webinar,CP005,On-Demand Webinar View,2025-06-30
+EG04671,LD0711,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-10
+EG04672,LD0467,Website Form,Website,CP086,Chatbot Interaction,2024-12-14
+EG04673,LD0878,Webinar,Webinar,CP064,Webinar Registration,2024-05-15
+EG04674,LD1422,Webinar,Webinar,CP071,Webinar Registration,2024-04-12
+EG04675,LD0120,Website Form,Website,CP055,Resource Download,2025-06-27
+EG04676,LD0783,Website Form,Website,CP055,Resource Download,2025-05-04
+EG04678,LD0385,Trade Show,Trade Show,CP079,Event Registration,2025-01-10
+EG04679,LD0325,Website Form,Website,CP023,Resource Download,2025-06-22
+EG04680,LD0033,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-16
+EG04683,LD0403,Webinar,Webinar,CP028,Webinar Registration,2024-08-26
+EG04684,LD0288,Email Campaign,Email,CP080,Email Open,2024-06-07
+EG04686,LD0365,Webinar,Webinar,CP009,Webinar Registration,2025-01-07
+EG04687,LD0960,Partner Referral,Email,CP047,Partner Introduction Email,2024-06-30
+EG04692,LD0966,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-08
+EG04697,LD1220,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-24
+EG04698,LD0297,Trade Show,Trade Show,CP051,Booth Visit,2025-04-05
+EG04700,LD0321,Social Media,Social Media,CP070,Comment Engagement,2025-06-28
+EG04707,LD1353,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-03
+EG04708,LD1332,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-05
+EG04709,LD1034,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-24
+EG04711,LD0464,Trade Show,Trade Show,CP030,Product Demo at Booth,2024-11-04
+EG04714,LD0647,Social Media,Social Media,CP070,Story View,2025-05-01
+EG04717,LD0928,Website Form,Website,CP055,Form Submission,2025-07-04
+EG04718,LD1459,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-20
+EG04721,LD0160,Email Campaign,Email,CP020,Email Open,2024-12-29
+EG04723,LD0565,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-21
+EG04724,LD0243,Website Form,Website,CP019,Contact Us Form,2024-12-11
+EG04726,LD0335,Website Form,Website,CP044,Form Submission,2025-05-23
+EG04728,LD1305,Partner Referral,Email,CP080,Co-branded Offer Email,2024-05-19
+EG04729,LD0544,Website Form,Website,CP003,Resource Download,2024-07-21
+EG04730,LD0005,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-12-02
+EG04731,LD0683,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-17
+EG04734,LD1272,Website Form,Website,CP003,Resource Download,2025-02-13
+EG04738,LD0729,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-12
+EG04740,LD1349,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-29
+EG04743,LD0615,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-04-06
+EG04744,LD0894,Website Form,Website,CP088,Contact Us Form,2025-04-26
+EG04745,LD0722,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-10
+EG04748,LD1240,Webinar,Webinar,CP005,Webinar Registration,2025-01-26
+EG04750,LD0653,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-03-02
+EG04753,LD0263,Webinar,Webinar,CP043,On-Demand Webinar View,2025-02-16
+EG04754,LD0536,Webinar,Webinar,CP082,Webinar Registration,2024-04-05
+EG04755,LD0217,Trade Show,Trade Show,CP079,Event Registration,2024-02-28
+EG04756,LD0988,Trade Show,Trade Show,CP030,Product Demo at Booth,2025-05-01
+EG04758,LD0751,Email Campaign,Email,CP060,Newsletter Signup,2024-04-26
+EG04759,LD0020,Website Form,Website,CP055,Resource Download,2025-06-19
+EG04761,LD1100,Website Form,Website,CP008,Chatbot Interaction,2025-02-04
+EG04762,LD1425,Webinar,Webinar,CP064,On-Demand Webinar View,2024-10-05
+EG04765,LD0238,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-10
+EG04766,LD0705,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-25
+EG04767,LD0031,Trade Show,Trade Show,CP081,Event Registration,2025-04-01
+EG04768,LD0779,Social Media,Social Media,CP045,Ad View,2025-06-22
+EG04769,LD0135,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-07
+EG04770,LD0213,Trade Show,Trade Show,CP046,Booth Visit,2025-02-28
+EG04773,LD0340,Website Form,Website,CP003,Form Submission,2024-10-22
+EG04774,LD0901,Partner Referral,Email,CP020,Partner Introduction Email,2025-02-27
+EG04775,LD0315,Email Campaign,Email,CP080,Newsletter Signup,2024-07-01
+EG04778,LD0877,Website Form,Website,CP075,Form Submission,2025-05-21
+EG04779,LD0793,Website Form,Website,CP078,Form Submission,2025-06-25
+EG04781,LD0860,Email Campaign,Email,CP066,Email Open,2025-01-05
+EG04782,LD0575,Webinar,Webinar,CP005,On-Demand Webinar View,2024-12-04
+EG04787,LD0540,Webinar,Webinar,CP065,On-Demand Webinar View,2024-06-26
+EG04789,LD0972,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-06
+EG04790,LD0359,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-11
+EG04791,LD1473,Trade Show,Trade Show,CP046,Booth Visit,2025-03-05
+EG04795,LD1378,Social Media,Social Media,CP045,Story View,2025-06-22
+EG04799,LD0592,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-22
+EG04800,LD0789,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-27
+EG04801,LD1109,Email Campaign,Email,CP047,Email Open,2024-06-30
+EG04802,LD0930,Website Form,Website,CP013,Resource Download,2024-08-27
+EG04803,LD1285,Webinar,Webinar,CP038,On-Demand Webinar View,2025-06-15
+EG04810,LD0429,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-16
+EG04811,LD0528,Trade Show,Trade Show,CP079,Booth Visit,2024-07-05
+EG04812,LD0853,Social Media,Social Media,CP045,Story View,2025-07-03
+EG04813,LD0445,Partner Referral,Email,CP036,Co-branded Offer Email,2024-01-23
+EG04814,LD0465,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-21
+EG04815,LD1077,Social Media,Social Media,CP070,Social Post Click,2025-05-12
+EG04816,LD1070,Email Campaign,Email,CP060,Email Open,2024-04-02
+EG04818,LD0420,Trade Show,Trade Show,CP011,Event Registration,2025-01-13
+EG04819,LD0077,Website Form,Website,CP075,Chatbot Interaction,2025-06-12
+EG04820,LD1024,Webinar,Webinar,CP028,Webinar Registration,2024-12-10
+EG04821,LD0400,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-29
+EG04827,LD0292,Trade Show,Trade Show,CP046,Lead Badge Scan,2025-07-03
+EG04831,LD0130,Social Media,Social Media,CP070,Social Post Click,2025-07-04
+EG04833,LD0574,Website Form,Website,CP008,Contact Us Form,2024-11-20
+EG04834,LD1172,Social Media,Social Media,CP070,Social Post Click,2025-05-05
+EG04836,LD0371,Website Form,Website,CP008,Contact Us Form,2025-06-16
+EG04838,LD0559,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-18
+EG04842,LD1056,Website Form,Website,CP077,Resource Download,2024-05-05
+EG04846,LD0474,Website Form,Website,CP086,Contact Us Form,2025-03-15
+EG04847,LD1215,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-03
+EG04848,LD0134,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG04849,LD1036,Partner Referral,Email,CP036,Partner Introduction Email,2024-06-01
+EG04851,LD0260,Website Form,Website,CP055,Contact Us Form,2025-06-15
+EG04852,LD1401,Website Form,Website,CP077,Contact Us Form,2024-10-10
+EG04853,LD1259,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-30
+EG04857,LD1379,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-30
+EG04861,LD0188,Social Media,Social Media,CP070,Social Post Click,2025-05-15
+EG04864,LD0609,Website Form,Website,CP083,Resource Download,2024-04-04
+EG04865,LD0903,Website Form,Website,CP058,Contact Us Form,2025-01-04
+EG04866,LD0699,Webinar,Webinar,CP005,On-Demand Webinar View,2025-02-24
+EG04868,LD1270,Email Campaign,Email,CP080,Newsletter Signup,2024-06-01
+EG04869,LD0089,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-02-04
+EG04872,LD0467,Website Form,Website,CP075,Chatbot Interaction,2025-05-26
+EG04873,LD0914,Partner Referral,Email,CP036,Co-branded Offer Email,2024-07-20
+EG04876,LD0169,Partner Referral,Email,CP020,Co-branded Offer Email,2025-03-19
+EG04879,LD0819,Website Form,Website,CP019,Chatbot Interaction,2025-01-05
+EG04880,LD0302,Webinar,Webinar,CP043,Webinar Registration,2025-05-25
+EG04882,LD0145,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-24
+EG04883,LD0076,Email Campaign,Email,CP080,Newsletter Signup,2024-06-26
+EG04889,LD0881,Email Campaign,Email,CP060,Email Open,2024-03-28
+EG04891,LD0549,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-12-12
+EG04893,LD1019,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-16
+EG04894,LD1432,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-04-21
+EG04897,LD0754,Email Campaign,Email,CP060,Newsletter Signup,2024-04-24
+EG04898,LD0341,Trade Show,Trade Show,CP051,Booth Visit,2025-04-14
+EG04901,LD0155,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-10
+EG04903,LD0186,Email Campaign,Email,CP080,Email Open,2024-05-22
+EG04904,LD0484,Email Campaign,Email,CP080,Email Open,2024-06-21
+EG04905,LD0460,Trade Show,Trade Show,CP048,Product Demo at Booth,2025-06-20
+EG04907,LD1432,Trade Show,Trade Show,CP048,Event Registration,2025-06-28
+EG04910,LD1237,Webinar,Webinar,CP082,Webinar Registration,2024-04-27
+EG04913,LD0211,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-06
+EG04916,LD0520,Website Form,Website,CP075,Resource Download,2025-05-17
+EG04920,LD1080,Webinar,Webinar,CP005,Webinar Registration,2024-12-31
+EG04921,LD0403,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-12
+EG04922,LD0714,Trade Show,Trade Show,CP079,Event Registration,2024-11-26
+EG04923,LD0781,Website Form,Website,CP044,Resource Download,2024-10-18
+EG04924,LD0212,Webinar,Webinar,CP009,On-Demand Webinar View,2024-12-12
+EG04925,LD0265,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-08
+EG04926,LD0612,Website Form,Website,CP077,Form Submission,2024-10-21
+EG04927,LD1319,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-27
+EG04928,LD0128,Social Media,Social Media,CP045,Ad View,2025-06-27
+EG04934,LD1191,Trade Show,Trade Show,CP046,Booth Visit,2025-04-02
+EG04935,LD1240,Webinar,Webinar,CP082,Webinar Registration,2024-04-15
+EG04936,LD1173,Email Campaign,Email,CP036,Unsubscribe Event,2024-11-22
+EG04940,LD0962,Webinar,Webinar,CP043,Webinar Registration,2025-01-14
+EG04943,LD1458,Trade Show,Trade Show,CP030,Event Registration,2025-01-06
+EG04946,LD1070,Email Campaign,Email,CP020,Unsubscribe Event,2025-03-16
+EG04947,LD0256,Social Media,Social Media,CP070,Ad View,2025-04-13
+EG04948,LD1112,Trade Show,Trade Show,CP046,Event Registration,2024-12-09
+EG04949,LD1286,Webinar,Webinar,CP005,On-Demand Webinar View,2024-11-30
+EG04950,LD1168,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-08
+EG04951,LD1407,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-02
+EG04952,LD0217,Trade Show,Trade Show,CP048,Event Registration,2025-06-23
+EG04953,LD0325,Website Form,Website,CP075,Contact Us Form,2025-06-02
+EG04956,LD0946,Social Media,Social Media,CP045,Shared Post,2025-07-02
+EG04957,LD1239,Social Media,Social Media,CP070,Ad View,2025-05-17
+EG04959,LD0024,Trade Show,Trade Show,CP079,Booth Visit,2024-05-16
+EG04960,LD0575,Webinar,Webinar,CP043,Webinar Registration,2025-01-05
+EG04961,LD0249,Email Campaign,Email,CP020,Email Open,2025-05-01
+EG04962,LD1311,Email Campaign,Email,CP066,Email Open,2024-12-25
+EG04963,LD1193,Social Media,Social Media,CP070,Social Post Click,2025-06-23
+EG04964,LD0173,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-29
+EG04965,LD0986,Website Form,Website,CP003,Resource Download,2025-02-18
+EG04966,LD1349,Webinar,Webinar,CP065,On-Demand Webinar View,2024-04-12
+EG04967,LD0052,Webinar,Webinar,CP071,On-Demand Webinar View,2024-05-23
+EG04968,LD1252,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-03
+EG04969,LD1247,Email Campaign,Email,CP047,Newsletter Signup,2024-07-02
+EG04970,LD1007,Webinar,Webinar,CP065,Webinar Registration,2024-06-14
+EG04971,LD1069,Email Campaign,Email,CP020,Unsubscribe Event,2025-02-17
+EG04972,LD0172,Social Media,Social Media,CP070,Shared Post,2025-04-29
+EG04974,LD0214,Website Form,Website,CP083,Contact Us Form,2024-04-20
+EG04976,LD0678,Website Form,Website,CP086,Chatbot Interaction,2025-05-01
+EG04978,LD0034,Social Media,Social Media,CP045,Shared Post,2025-06-18
+EG04983,LD0056,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-28
+EG04984,LD0897,Social Media,Social Media,CP045,Story View,2025-06-20
+EG04985,LD0679,Trade Show,Trade Show,CP079,Booth Visit,2025-01-16
+EG04986,LD1364,Webinar,Webinar,CP064,On-Demand Webinar View,2024-08-05
+EG04988,LD0191,Email Campaign,Email,CP066,Email Open,2025-01-06
+EG04990,LD1053,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-09
+EG04992,LD0404,Website Form,Website,CP003,Chatbot Interaction,2024-08-19
+EG04994,LD1428,Email Campaign,Email,CP080,Unsubscribe Event,2024-07-07
+EG04996,LD0200,Email Campaign,Email,CP036,Newsletter Signup,2025-01-10
+EG04998,LD0190,Social Media,Social Media,CP045,Social Post Click,2025-06-24
+EG05001,LD1477,Partner Referral,Email,CP036,Partner Introduction Email,2024-07-25
+EG05002,LD1288,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-04-23
+EG05005,LD0366,Email Campaign,Email,CP036,Email Open,2024-04-13
+EG05008,LD0391,Website Form,Website,CP016,Form Submission,2025-06-14
+EG05010,LD0230,Social Media,Social Media,CP070,Shared Post,2025-06-16
+EG05011,LD1130,Email Campaign,Email,CP080,Email Open,2024-07-01
+EG05012,LD0176,Website Form,Website,CP058,Form Submission,2025-01-31
+EG05013,LD1408,Social Media,Social Media,CP045,Social Post Click,2025-06-18
+EG05016,LD1137,Website Form,Website,CP088,Contact Us Form,2025-04-15
+EG05018,LD1430,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-10
+EG05019,LD0694,Trade Show,Trade Show,CP006,Event Registration,2025-07-06
+EG05020,LD0588,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-26
+EG05021,LD0746,Website Form,Website,CP019,Form Submission,2024-12-15
+EG05023,LD1043,Partner Referral,Email,CP080,Co-branded Offer Email,2024-07-01
+EG05024,LD0448,Email Campaign,Email,CP066,Email Open,2025-01-26
+EG05025,LD0927,Website Form,Website,CP023,Form Submission,2025-05-22
+EG05026,LD0067,Website Form,Website,CP013,Chatbot Interaction,2025-01-04
+EG05029,LD1353,Partner Referral,Email,CP066,Co-branded Offer Email,2024-12-28
+EG05031,LD1340,Social Media,Social Media,CP070,Shared Post,2025-05-01
+EG05033,LD0103,Trade Show,Trade Show,CP046,Product Demo at Booth,2025-02-02
+EG05038,LD0898,Email Campaign,Email,CP080,Newsletter Signup,2024-06-19
+EG05041,LD0716,Partner Referral,Email,CP036,Partner Introduction Email,2024-06-19
+EG05042,LD1368,Email Campaign,Email,CP047,Newsletter Signup,2024-07-08
+EG05043,LD0969,Website Form,Website,CP088,Chatbot Interaction,2025-03-14
+EG05044,LD0977,Partner Referral,Email,CP020,Partner Introduction Email,2025-02-22
+EG05045,LD0310,Webinar,Webinar,CP065,On-Demand Webinar View,2024-02-08
+EG05046,LD0889,Partner Referral,Email,CP080,Partner Introduction Email,2024-06-14
+EG05047,LD0635,Social Media,Social Media,CP045,Story View,2025-07-03
+EG05051,LD0720,Website Form,Website,CP058,Contact Us Form,2024-12-29
+EG05055,LD0693,Website Form,Website,CP004,Form Submission,2025-04-15
+EG05057,LD0433,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-25
+EG05060,LD0707,Social Media,Social Media,CP070,Comment Engagement,2025-06-03
+EG05062,LD0171,Webinar,Webinar,CP065,On-Demand Webinar View,2024-05-18
+EG05063,LD1143,Webinar,Webinar,CP065,Webinar Registration,2024-06-04
+EG05064,LD0135,Partner Referral,Email,CP047,Co-branded Offer Email,2024-06-30
+EG05066,LD1278,Trade Show,Trade Show,CP046,Product Demo at Booth,2024-12-10
+EG05067,LD0089,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-01-06
+EG05068,LD0137,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-22
+EG05072,LD0631,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-06
+EG05074,LD0722,Partner Referral,Email,CP020,Partner Introduction Email,2025-01-12
+EG05076,LD0916,Email Campaign,Email,CP036,Email Open,2024-09-04
+EG05077,LD0592,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-14
+EG05079,LD0913,Email Campaign,Email,CP066,Email Open,2024-12-25
+EG05080,LD0714,Trade Show,Trade Show,CP001,Event Registration,2024-05-27
+EG05083,LD0664,Email Campaign,Email,CP066,Newsletter Signup,2025-01-12
+EG05084,LD0880,Webinar,Webinar,CP005,On-Demand Webinar View,2025-03-05
+EG05085,LD0541,Social Media,Social Media,CP070,Ad View,2025-04-28
+EG05088,LD1267,Webinar,Webinar,CP005,Webinar Registration,2025-01-25
+EG05089,LD1414,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-13
+EG05092,LD1259,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-25
+EG05094,LD0378,Website Form,Website,CP088,Form Submission,2025-03-26
+EG05095,LD0083,Trade Show,Trade Show,CP030,Booth Visit,2025-01-20
+EG05096,LD0292,Trade Show,Trade Show,CP079,Event Registration,2025-02-11
+EG05097,LD1173,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-16
+EG05098,LD0376,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-05
+EG05099,LD1475,Email Campaign,Email,CP060,Newsletter Signup,2024-04-11
+EG05101,LD0585,Website Form,Website,CP019,Contact Us Form,2024-12-12
+EG05102,LD0856,Email Campaign,Email,CP060,Newsletter Signup,2024-04-19
+EG05104,LD1335,Email Campaign,Email,CP047,Email Open,2024-07-04
+EG05106,LD0451,Email Campaign,Email,CP020,Newsletter Signup,2025-03-18
+EG05107,LD0014,Email Campaign,Email,CP080,Email Open,2024-07-09
+EG05109,LD1017,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-09
+EG05113,LD0642,Social Media,Social Media,CP045,Ad View,2025-06-26
+EG05115,LD1174,Webinar,Webinar,CP082,Webinar Registration,2024-05-03
+EG05117,LD0068,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-01
+EG05119,LD1353,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-04
+EG05120,LD0902,Partner Referral,Email,CP036,Co-branded Offer Email,2024-06-07
+EG05121,LD0360,Trade Show,Trade Show,CP048,Booth Visit,2025-05-31
+EG05122,LD1099,Social Media,Social Media,CP070,Story View,2025-06-07
+EG05125,LD0943,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-10
+EG05127,LD1115,Social Media,Social Media,CP045,Social Post Click,2025-07-08
+EG05129,LD0744,Webinar,Webinar,CP065,Webinar Registration,2024-03-10
+EG05132,LD1333,Email Campaign,Email,CP047,Email Open,2024-07-08
+EG05139,LD0614,Website Form,Website,CP044,Chatbot Interaction,2025-05-02
+EG05142,LD0926,Webinar,Webinar,CP043,On-Demand Webinar View,2025-02-20
+EG05144,LD0805,Trade Show,Trade Show,CP011,Event Registration,2025-05-25
+EG05146,LD1240,Webinar,Webinar,CP065,Webinar Registration,2024-06-26
+EG05148,LD0993,Trade Show,Trade Show,CP079,Event Registration,2024-09-08
+EG05149,LD0712,Partner Referral,Email,CP036,Co-branded Offer Email,2024-10-04
+EG05151,LD0117,Website Form,Website,CP004,Form Submission,2025-05-10
+EG05152,LD0679,Trade Show,Trade Show,CP051,Product Demo at Booth,2025-04-22
+EG05153,LD1233,Email Campaign,Email,CP080,Newsletter Signup,2024-06-11
+EG05161,LD0654,Social Media,Social Media,CP045,Story View,2025-06-21
+EG05162,LD0972,Email Campaign,Email,CP060,Email Open,2024-04-20
+EG05163,LD0144,Webinar,Webinar,CP005,Webinar Registration,2025-05-31
+EG05164,LD0476,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-12
+EG05166,LD0383,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-04
+EG05167,LD1171,Email Campaign,Email,CP047,Newsletter Signup,2024-07-04
+EG05168,LD0956,Partner Referral,Email,CP020,Partner Introduction Email,2025-04-05
+EG05170,LD1169,Trade Show,Trade Show,CP079,Lead Badge Scan,2025-02-14
+EG05174,LD0090,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-12
+EG05177,LD0700,Email Campaign,Email,CP060,Email Open,2024-04-22
+EG05180,LD0311,Email Campaign,Email,CP066,Newsletter Signup,2025-01-06
+EG05187,LD0044,Social Media,Social Media,CP070,Ad View,2025-06-20
+EG05193,LD0385,Trade Show,Trade Show,CP051,Event Registration,2025-04-18
+EG05194,LD1063,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-04-07
+EG05195,LD0674,Trade Show,Trade Show,CP048,Event Registration,2025-07-03
+EG05198,LD1166,Trade Show,Trade Show,CP030,Lead Badge Scan,2025-04-14
+EG05200,LD0927,Website Form,Website,CP077,Contact Us Form,2024-11-21
+EG05201,LD0569,Email Campaign,Email,CP047,Email Open,2024-07-05
+EG05204,LD0807,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-05-08
+EG05205,LD0085,Trade Show,Trade Show,CP011,Lead Badge Scan,2025-01-13
+EG05210,LD0726,Webinar,Webinar,CP065,Webinar Registration,2024-05-08
+EG05212,LD0281,Email Campaign,Email,CP060,Email Open,2024-04-24
+EG05213,LD1405,Social Media,Social Media,CP045,Story View,2025-07-01
+EG05214,LD0957,Website Form,Website,CP013,Resource Download,2024-07-19
+EG05215,LD0455,Trade Show,Trade Show,CP048,Booth Visit,2025-05-23
+EG05219,LD0172,Social Media,Social Media,CP045,Social Post Click,2025-07-06
+EG05220,LD1243,Webinar,Webinar,CP005,On-Demand Webinar View,2025-03-09
+EG05221,LD0773,Email Campaign,Email,CP060,Newsletter Signup,2024-03-29
+EG05223,LD0694,Trade Show,Trade Show,CP046,Lead Badge Scan,2024-11-16
+EG05226,LD0359,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-20
+EG05228,LD0599,Partner Referral,Email,CP036,Partner Introduction Email,2024-04-07
+EG05230,LD0882,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-05
+EG05234,LD1480,Email Campaign,Email,CP020,Email Open,2025-03-06
+EG05235,LD0656,Website Form,Website,CP013,Resource Download,2024-08-10
+EG05239,LD1124,Trade Show,Trade Show,CP006,Event Registration,2025-05-23
+EG05240,LD1208,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-07-30
+EG05243,LD0321,Social Media,Social Media,CP045,Comment Engagement,2025-06-29
+EG05244,LD0876,Webinar,Webinar,CP071,On-Demand Webinar View,2024-04-19
+EG05246,LD0401,Trade Show,Trade Show,CP081,Product Demo at Booth,2025-04-01
+EG05247,LD1364,Webinar,Webinar,CP082,Webinar Registration,2024-04-19
+EG05249,LD1381,Website Form,Website,CP086,Contact Us Form,2025-01-01
+EG05251,LD0275,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-20
+EG05253,LD1274,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-01
+EG05254,LD0648,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-06
+EG05256,LD0530,Website Form,Website,CP008,Chatbot Interaction,2025-03-02
+EG05257,LD0011,Email Campaign,Email,CP020,Newsletter Signup,2025-02-23
+EG05261,LD0327,Trade Show,Trade Show,CP011,Product Demo at Booth,2025-03-24
+EG05262,LD0383,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-04
+EG05264,LD0147,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-06
+EG05266,LD0532,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-07
+EG05269,LD0357,Partner Referral,Email,CP047,Co-branded Offer Email,2024-07-01
+EG05273,LD0428,Email Campaign,Email,CP066,Unsubscribe Event,2025-01-08
+EG05274,LD0995,Social Media,Social Media,CP045,Shared Post,2025-07-01
+EG05278,LD1490,Partner Referral,Email,CP036,Partner Introduction Email,2025-03-06
+EG05280,LD0828,Website Form,Website,CP083,Form Submission,2024-04-26
+EG05282,LD1012,Website Form,Website,CP013,Form Submission,2024-04-20
+EG05284,LD1192,Webinar,Webinar,CP028,Webinar Registration,2024-09-04
+EG05286,LD0178,Webinar,Webinar,CP065,Webinar Registration,2024-03-03
+EG05288,LD0032,Partner Referral,Email,CP080,Co-branded Offer Email,2024-06-26
+EG05289,LD0665,Social Media,Social Media,CP070,Story View,2025-05-25
+EG05290,LD1233,Email Campaign,Email,CP060,Unsubscribe Event,2024-04-06
+EG05291,LD0898,Email Campaign,Email,CP060,Email Open,2024-04-04
+EG05292,LD0544,Website Form,Website,CP004,Contact Us Form,2025-03-09
+EG05293,LD0503,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-06-07
+EG05295,LD1178,Trade Show,Trade Show,CP001,Event Registration,2024-05-19
+EG05296,LD0625,Webinar,Webinar,CP069,Webinar Registration,2025-02-17
+EG05297,LD0014,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-16
+EG05300,LD0018,Webinar,Webinar,CP064,On-Demand Webinar View,2024-08-06
+EG05301,LD0458,Partner Referral,Email,CP020,Co-branded Offer Email,2025-06-26
+EG05302,LD0762,Trade Show,Trade Show,CP051,Booth Visit,2025-04-18
+EG05303,LD1092,Website Form,Website,CP077,Contact Us Form,2025-04-25
+EG05304,LD0514,Website Form,Website,CP075,Chatbot Interaction,2025-05-26
+EG05306,LD0545,Email Campaign,Email,CP036,Unsubscribe Event,2025-06-09
+EG05307,LD1022,Webinar,Webinar,CP009,Webinar Registration,2025-07-01
+EG05308,LD0144,Webinar,Webinar,CP028,On-Demand Webinar View,2024-12-30
+EG05311,LD0541,Social Media,Social Media,CP045,Story View,2025-06-21
+EG05313,LD0758,Email Campaign,Email,CP080,Newsletter Signup,2024-07-14
+EG05314,LD0414,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-03
+EG05316,LD0742,Webinar,Webinar,CP005,Webinar Registration,2024-11-23
+EG05319,LD1209,Social Media,Social Media,CP045,Social Post Click,2025-06-19
+EG05323,LD0263,Webinar,Webinar,CP082,On-Demand Webinar View,2024-04-15
+EG05324,LD1233,Email Campaign,Email,CP060,Email Open,2024-04-06
+EG05325,LD1104,Email Campaign,Email,CP020,Newsletter Signup,2025-04-15
+EG05326,LD0781,Website Form,Website,CP003,Contact Us Form,2025-01-27
+EG05331,LD0045,Trade Show,Trade Show,CP051,Lead Badge Scan,2025-04-26
+EG05333,LD1435,Partner Referral,Email,CP036,Co-branded Offer Email,2025-02-28
+EG05334,LD0335,Website Form,Website,CP013,Form Submission,2024-06-02
+EG05336,LD0049,Trade Show,Trade Show,CP048,Event Registration,2025-06-13
+EG05340,LD0941,Social Media,Social Media,CP045,Shared Post,2025-06-21
+EG05341,LD0235,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-30
+EG05344,LD1160,Trade Show,Trade Show,CP079,Booth Visit,2024-05-15
+EG05346,LD0502,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-17
+EG05347,LD1112,Trade Show,Trade Show,CP079,Lead Badge Scan,2024-11-27
+EG05348,LD1036,Partner Referral,Email,CP036,Co-branded Offer Email,2024-03-13
+EG05349,LD0224,Website Form,Website,CP037,Resource Download,2024-10-17
+EG05350,LD1366,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-14
+EG05354,LD0848,Trade Show,Trade Show,CP051,Booth Visit,2025-04-03
+EG05355,LD1308,Partner Referral,Email,CP020,Co-branded Offer Email,2025-01-04
+EG05356,LD1309,Email Campaign,Email,CP047,Email Open,2024-07-02
+EG05358,LD1295,Website Form,Website,CP044,Resource Download,2024-09-09
+EG05360,LD0637,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-02
+EG05361,LD0027,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-01
+EG05362,LD0579,Trade Show,Trade Show,CP051,Booth Visit,2025-04-20
+EG05365,LD0365,Webinar,Webinar,CP082,Webinar Registration,2024-04-19
+EG05369,LD1140,Partner Referral,Email,CP080,Partner Introduction Email,2024-07-05
+EG05371,LD1330,Webinar,Webinar,CP064,On-Demand Webinar View,2025-02-24
+EG05373,LD1258,Social Media,Social Media,CP045,Ad View,2025-07-02
+EG05374,LD0540,Webinar,Webinar,CP005,Webinar Registration,2025-06-21
+EG05375,LD0534,Partner Referral,Email,CP066,Partner Introduction Email,2024-12-27
+EG05376,LD0137,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-10
+EG05378,LD0305,Partner Referral,Email,CP066,Partner Introduction Email,2025-01-22
+EG05381,LD0301,Email Campaign,Email,CP080,Unsubscribe Event,2024-06-02
+EG05383,LD0050,Website Form,Website,CP078,Form Submission,2025-05-02
+EG05385,LD1297,Partner Referral,Email,CP020,Partner Introduction Email,2025-02-23
+EG05389,LD0805,Trade Show,Trade Show,CP006,Product Demo at Booth,2025-04-01
+EG05390,LD0546,Email Campaign,Email,CP066,Email Open,2025-01-11
+EG05392,LD0690,Partner Referral,Email,CP036,Partner Introduction Email,2025-06-22
+EG05393,LD1470,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-22
+EG05394,LD0436,Trade Show,Trade Show,CP001,Product Demo at Booth,2024-05-02
+EG05395,LD0951,Social Media,Social Media,CP045,Comment Engagement,2025-06-19
+EG05396,LD0319,Trade Show,Trade Show,CP048,Lead Badge Scan,2025-06-22
+EG05397,LD0381,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-02
+EG05399,LD0900,Trade Show,Trade Show,CP001,Booth Visit,2024-06-06
+EG05403,LD0457,Webinar,Webinar,CP038,On-Demand Webinar View,2025-05-16
+EG05404,LD0314,Webinar,Webinar,CP065,On-Demand Webinar View,2024-05-06
+EG05406,LD0134,Partner Referral,Email,CP060,Co-branded Offer Email,2024-04-19
+EG05410,LD1359,Trade Show,Trade Show,CP006,Event Registration,2024-10-02
+EG05411,LD0539,Email Campaign,Email,CP060,Email Open,2024-04-06
+EG05413,LD1331,Website Form,Website,CP019,Form Submission,2024-12-30
+EG05420,LD1267,Webinar,Webinar,CP065,On-Demand Webinar View,2024-03-16
+EG05421,LD0108,Webinar,Webinar,CP043,On-Demand Webinar View,2024-12-21
+EG05422,LD0992,Social Media,Social Media,CP045,Story View,2025-07-06
+EG05423,LD1163,Partner Referral,Email,CP066,Co-branded Offer Email,2025-01-12
+EG05425,LD0724,Trade Show,Trade Show,CP048,Event Registration,2025-06-28
+EG05426,LD1474,Trade Show,Trade Show,CP011,Booth Visit,2025-03-31
+EG05429,LD1095,Trade Show,Trade Show,CP081,Event Registration,2025-04-23
+EG05430,LD0373,Email Campaign,Email,CP020,Newsletter Signup,2025-04-17
+EG05432,LD0201,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-03
+EG05436,LD1056,Website Form,Website,CP058,Resource Download,2025-04-20
+EG05438,LD0608,Partner Referral,Email,CP080,Partner Introduction Email,2024-05-16
+EG05441,LD0223,Email Campaign,Email,CP080,Newsletter Signup,2024-05-23
+EG05442,LD1367,Webinar,Webinar,CP005,On-Demand Webinar View,2024-09-26
+EG05444,LD1266,Webinar,Webinar,CP043,Webinar Registration,2025-04-17
+EG05445,LD1222,Email Campaign,Email,CP036,Unsubscribe Event,2024-02-24
+EG05448,LD0252,Email Campaign,Email,CP047,Unsubscribe Event,2024-07-06
+EG05455,LD1400,Trade Show,Trade Show,CP046,Event Registration,2025-02-22
+EG05456,LD1029,Partner Referral,Email,CP060,Partner Introduction Email,2024-04-21
+EG05458,LD0001,Webinar,Webinar,CP064,Webinar Registration,2024-06-10
+EG05462,LD1384,Social Media,Social Media,CP070,Shared Post,2025-05-22
+EG05465,LD0919,Email Campaign,Email,CP036,Unsubscribe Event,2025-01-05
+EG05466,LD0094,Trade Show,Trade Show,CP001,Lead Badge Scan,2024-06-01
+EG05469,LD0211,Webinar,Webinar,CP069,Webinar Registration,2025-04-04
+EG05471,LD0574,Website Form,Website,CP019,Contact Us Form,2024-11-21
+EG05476,LD1287,Social Media,Social Media,CP045,Ad View,2025-07-04
+EG05477,LD0789,Trade Show,Trade Show,CP011,Event Registration,2025-04-22
+EG05480,LD1241,Partner Referral,Email,CP047,Partner Introduction Email,2024-07-03

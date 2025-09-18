@@ -1,0 +1,8 @@
+pandas
+python-dotenv
+neo4j
+sentence-transformers
+langchain
+langchain-openai
+gradio
+matplotlib

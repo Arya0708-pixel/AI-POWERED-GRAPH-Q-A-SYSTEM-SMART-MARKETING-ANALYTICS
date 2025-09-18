@@ -1,0 +1,41 @@
+Program_ID,Program_Name,Target_Account_Sales_Region,Target_Segment,Target_Market_Tier,End_Date,Start_Date
+PR001,Growth Accelerator,LATAM,SMB,Tier 2 (Singapore),2025-12-31,2024-04-12
+PR002,Lead Surge,EMEA,Enterprise,Tier 2 (Mexico),2025-12-31,2025-04-28
+PR003,Market Momentum,EMEA,Startup,Tier 2 (Brazil),2025-12-31,2025-08-15
+PR004,Demand Catalyst,APAC,Enterprise,Tier 2 (Brazil),2025-12-31,2024-11-16
+PR005,Revenue Ramp,LATAM,Startup,Tier 1 (Japan),2025-12-31,2025-08-01
+PR006,Pipeline Ignite,LATAM,Enterprise,Tier 2 (Mexico),2025-12-31,2025-08-01
+PR007,Funnel Fusion,LATAM,Enterprise,Tier 3 (Colombia),2025-12-31,2025-08-01
+PR008,Brand Momentum,EMEA,Enterprise,Tier 1 (Japan),2025-12-31,2025-06-02
+PR009,Prospect Pathway,APAC,Global Public Sector,Tier 1 (US),2025-12-31,2024-08-17
+PR010,Deal Booster,APAC,SMB,Tier 2 (Mexico),2025-12-31,2024-12-23
+PR011,Digital Velocity,LATAM,Enterprise,Tier 3 (Colombia),2025-12-31,2025-01-28
+PR012,SmartReach Engine,EMEA,Startup,Tier 2 (Brazil),2025-12-31,2025-08-14
+PR013,TargetIQ,Japan,Corporate,Tier 2 (Singapore),2025-12-31,2024-01-09
+PR014,OmniConnect,LATAM,Global Public Sector,Tier 1 (India),2025-12-31,2024-05-28
+PR015,Conversion Matrix,Japan,Global Public Sector,Tier 1 (Japan),2025-12-31,2024-07-28
+PR016,Insight Pulse,NORTHAM,Global Public Sector,Tier 2 (Brazil),2025-12-31,2025-04-01
+PR017,DataLead Initiative,Japan,Global Public Sector,Tier 3 (Colombia),2025-12-31,2024-05-05
+PR018,SignalSync,LATAM,Startup,Tier 1 (Japan),2025-12-31,2024-03-28
+PR019,ClickStream Advantage,EMEA,Enterprise,Tier 3 (South Africa),2025-12-31,2024-02-27
+PR020,Martech Edge,LATAM,Startup,Tier 2 (Mexico),2025-12-31,2024-03-28
+PR021,Customer First Blueprint,Japan,Corporate,Tier 2 (Singapore),2025-12-31,2024-02-27
+PR022,Buyer Journey Pro,NORTHAM,Corporate,Tier 3 (Colombia),2025-12-31,2024-01-01
+PR023,CX Amplify,NORTHAM,Startup,Tier 1 (Japan),2025-12-31,2024-06-01
+PR024,Loyalty Lane,APAC,Global Public Sector,Tier 2 (Singapore),2025-12-31,2025-04-21
+PR025,Customer Growth Loop,NORTHAM,Global Public Sector,Tier 2 (Singapore),2025-12-31,2024-02-01
+PR026,Feedback360,LATAM,Corporate,Tier 2 (Brazil),2025-12-31,2024-12-20
+PR027,Engagement Engine,EMEA,SMB,Tier 2 (Brazil),2025-12-31,2025-05-30
+PR028,RetainX,APAC,Enterprise,Tier 3 (Colombia),2025-12-31,2024-09-01
+PR029,Advocacy Accelerator,EMEA,Global Public Sector,Tier 2 (Brazil),2025-12-31,2025-01-01
+PR030,User Value Stream,EMEA,Startup,Tier 2 (Brazil),2025-12-31,2024-10-05
+PR031,GTM Navigator,APAC,SMB,Tier 2 (Singapore),2025-12-31,2024-04-12
+PR032,LaunchPad Pro,EMEA,Enterprise,Tier 3 (South Africa),2025-12-31,2024-08-30
+PR033,Innovation Hub,APAC,Global Public Sector,Tier 3 (South Africa),2025-12-31,2024-09-01
+PR034,FirstMover Drive,Japan,Global Public Sector,Tier 2 (Brazil),2025-12-31,2024-02-27
+PR035,Prime Pipeline,Japan,Global Public Sector,Tier 1 (Japan),2025-12-31,2024-04-21
+PR036,RevOps Sync,LATAM,Enterprise,Tier 2 (Mexico),2025-12-31,2024-03-11
+PR037,VisionLoop,APAC,SMB,Tier 2 (Mexico),2025-12-31,2024-04-12
+PR038,Market Expansion Sprint,Japan,Global Public Sector,Tier 2 (Germany),2025-12-31,2024-10-12
+PR039,NewFrontier Program,EMEA,Startup,Tier 1 (India),2025-12-31,2024-02-27
+PR040,PartnerLift Alliance,LATAM,Enterprise,Tier 2 (Singapore),2025-12-31,2024-05-12

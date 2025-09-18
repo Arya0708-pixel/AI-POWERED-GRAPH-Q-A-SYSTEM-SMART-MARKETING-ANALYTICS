@@ -1,0 +1,90 @@
+Campaign_ID,Campaign_Name,Start_Date,End_Date,Budget,ROI_multiplication_factor,Status,Target_Account_Sales_Region,Target_Segment,Target_Market_Tier,Program_ID,Channel_ID
+CP041,Velocity Launch,2025-08-01,2025-12-31,96,0.0,Planned,APAC,Enterprise,Tier 2 (Singapore),PR001,CH018
+CP049,Demand Drive,2025-05-09,2025-12-12,96,2.1,Active,LATAM,Corporate,Tier 3 (Colombia),PR002,CH023
+CP042,Brand Pulse,2025-08-15,2025-12-31,91,0.0,Planned,LATAM,Startup,Tier 2 (Mexico),PR003,CH001
+CP019,Pipeline Boost,2024-11-16,2025-01-12,87,2.5,Active,LATAM,Corporate,Tier 2 (Brazil),PR004,CH007
+CP018,Conversion Flow,2025-08-01,2025-12-31,85,0.0,Planned,LATAM,Enterprise,Tier 2 (Brazil),PR005,CH012
+CP029,Lead Magnet,2025-08-01,2025-12-31,85,0.0,Planned,Japan,Startup,Tier 1 (Japan),PR006,CH040
+CP032,Engage & Expand,2025-08-01,2025-12-31,77,0.0,Planned,LATAM,Startup,Tier 3 (Colombia),PR007,CH005
+CP050,Spark Ahead,2025-08-01,2025-12-31,76,0.0,Planned,LATAM,Corporate,Tier 3 (Colombia),PR008,CH027
+CP008,GTM Igniter,2024-08-17,2025-09-21,74,2.8,Active,APAC,Startup,Tier 2 (Singapore),PR009,CH015
+CP017,Demand Dynamics,2025-10-05,2025-12-31,74,0.0,Planned,LATAM,SMB,Tier 2 (Brazil),PR010,CH016
+CP004,CaptureIQ,2025-01-28,2025-12-23,71,2.1,Active,LATAM,Startup,Tier 2 (Mexico),PR011,CH030
+CP027,Conversion Engine,2025-08-14,2025-12-31,71,0.0,Planned,APAC,Startup,Tier 2 (Singapore),PR012,CH033
+CP036,OmniPush,2024-01-09,2025-11-13,69,2.2,Active,Japan,SMB,Tier 1 (Japan),PR013,CH006
+CP022,Buyer Breakthrough,2024-07-01,2025-12-18,68,2.3,Active,APAC,Global Public Sector,Tier 1 (India),PR014,CH037
+CP026,Market Genesis,2024-07-28,2025-01-11,66,1.6,Active,APAC,Corporate,Tier 1 (India),PR015,CH035
+CP040,HyperTarget,2025-08-30,2025-12-31,66,0.0,Planned,EMEA,SMB,Tier 3 (South Africa),PR016,CH028
+CP009,Brand Elevate,2024-11-08,2025-12-11,65,1.7,Active,LATAM,Corporate,Tier 3 (Colombia),PR017,CH003
+CP034,Apex Expansion,2025-09-01,2025-12-31,65,0.0,Planned,LATAM,SMB,Tier 3 (Colombia),PR018,CH008
+CP015,Outreach Orbit,2025-08-01,2025-12-31,63,0.0,Planned,APAC,Startup,Tier 2 (Singapore),PR019,CH011
+CP038,ROI Revival,2025-04-14,2025-10-23,63,3.0,Active,EMEA,Global Public Sector,Tier 2 (Germany),PR020,CH029
+CP028,Funnel Force,2024-08-20,2025-12-17,62,2.7,Active,LATAM,Global Public Sector,Tier 2 (Mexico),PR021,CH013
+CP043,LiftOff,2024-12-21,2025-07-21,62,1.6,Active,LATAM,Startup,Tier 3 (Colombia),PR022,CH024
+CP045,FlashForward,2025-06-18,2025-07-27,62,2.7,Active,EMEA,SMB,Tier 3 (South Africa),PR023,CH014
+CP021,PowerPath,2025-07-22,2025-12-31,61,0.0,Planned,LATAM,SMB,Tier 2 (Brazil),PR024,CH031
+CP037,PulseWave,2024-10-05,2025-12-20,61,2.4,Active,LATAM,Enterprise,Tier 3 (Colombia),PR025,CH039
+CP002,B2B Burst,2025-08-14,2025-12-31,57,0.0,Planned,LATAM,Enterprise,Tier 3 (Colombia),PR026,CH019
+CP025,ConvertMap,2025-05-30,2025-08-13,57,1.7,Active,APAC,Startup,Tier 2 (Singapore),PR027,CH020
+CP005,OptiLead,2024-09-01,2025-10-13,52,2.1,Active,APAC,SMB,Tier 2 (Singapore),PR028,CH025
+CP039,TriggerFlow,2025-08-01,2025-12-31,51,0.0,Planned,APAC,Global Public Sector,Tier 1 (India),PR029,CH032
+CP011,Topline Tactic,2024-10-05,2025-06-11,48,2.7,Active,LATAM,Global Public Sector,Tier 2 (Brazil),PR030,CH009
+CP003,Activate 360,2024-06-14,2025-09-13,47,2.1,Active,Japan,SMB,Tier 1 (Japan),PR031,CH038
+CP047,NextWave,2024-06-30,2024-07-08,44,1.8,Completed,LATAM,Corporate,Tier 2 (Mexico),PR032,CH021
+CP012,Horizon Quest,2024-09-01,2024-09-04,43,1.9,Completed,LATAM,Startup,Tier 2 (Brazil),PR033,CH022
+CP013,Surge Stream,2024-02-27,2025-03-29,43,2.8,Completed,LATAM,Enterprise,Tier 2 (Mexico),PR034,CH017
+CP001,TouchPoint Tactic,2024-04-21,2024-06-06,36,1.9,Completed,APAC,SMB,Tier 1 (India),PR035,CH034
+CP044,Brand Burst,2024-03-11,2025-11-15,36,2.4,Active,LATAM,Startup,Tier 2 (Brazil),PR036,CH002
+CP010,Sales Surge,2025-10-27,2025-12-31,33,0.0,Planned,EMEA,Enterprise,Tier 2 (Germany),PR037,CH004
+CP030,Market Beacon,2024-10-12,2025-12-12,33,1.7,Active,APAC,Corporate,Tier 1 (India),PR038,CH026
+CP048,Rapid Funnel,2025-05-15,2025-07-15,32,2.3,Active,Japan,Startup,Tier 1 (Japan),PR039,CH010
+CP014,Click Momentum,2025-04-13,2025-08-11,45,2.6,Active,APAC,SMB,Tier 1 (India),PR040,CH036
+CP006,The Insight Initiative,2024-04-12,2025-12-23,34,1.6,Active,Japan,Startup,Tier 1 (Japan),PR001,CH009
+CP023,RevBoost,2025-04-28,2025-11-28,50,2.1,Active,EMEA,SMB,Tier 3 (South Africa),PR002,CH038
+CP024,Trailblazer Track,2025-10-02,2025-12-31,63,0.0,Planned,NORTHAM,Global Public Sector,Tier 1 (US),PR003,CH021
+CP031,Revenue River,2025-08-01,2025-12-31,45,0.0,Planned,LATAM,SMB,Tier 3 (Colombia),PR004,CH022
+CP033,Touchpoint Trail,2025-08-14,2025-12-31,50,0.0,Planned,APAC,Startup,Tier 1 (India),PR005,CH017
+CP007,Journey Ignition,2025-08-01,2025-12-31,70,0.0,Planned,APAC,Enterprise,Tier 1 (India),PR006,CH034
+CP035,BrandBridge,2025-10-27,2025-12-31,54,0.0,Planned,EMEA,Enterprise,Tier 2 (Germany),PR007,CH002
+CP016,IntentHub,2025-06-02,2025-10-27,44,1.7,Active,LATAM,Enterprise,Tier 3 (Colombia),PR008,CH007
+CP046,Convert Catalyst,2024-11-12,2025-09-17,60,2.0,Active,EMEA,Corporate,Tier 3 (South Africa),PR009,CH012
+CP020,Pipeline Prism,2024-12-23,2025-12-26,40,1.8,Active,APAC,Corporate,Tier 2 (Singapore),PR010,CH040
+CP051,Retention Rush,2025-04-01,2025-05-04,51,1.5,Completed,LATAM,Corporate,Tier 2 (Mexico),PR011,CH005
+CP052,OmniRadar,2025-10-01,2025-12-31,43,0.0,Planned,LATAM,Enterprise,Tier 3 (Colombia),PR012,CH027
+CP053,BrandStep,2025-08-11,2025-12-31,55,0.0,Planned,EMEA,Startup,Tier 3 (South Africa),PR013,CH015
+CP054,Quantum Reach,2024-05-28,2025-09-12,67,2.4,Active,LATAM,Startup,Tier 2 (Brazil),PR014,CH016
+CP055,AccountRocket,2024-12-08,2025-09-25,50,1.7,Active,LATAM,SMB,Tier 3 (Colombia),PR015,CH030
+CP056,BrandScope,2025-11-01,2025-12-31,70,0.0,Planned,LATAM,Startup,Tier 3 (Colombia),PR016,CH015
+CP057,PersonaPilot,2025-09-21,2025-12-31,54,0.0,Planned,APAC,Startup,Tier 2 (Singapore),PR017,CH016
+CP058,Lead Journey,2024-12-12,2025-07-19,44,1.6,Active,APAC,SMB,Tier 2 (Singapore),PR018,CH030
+CP059,Expand Network,2025-06-18,2025-12-09,45,2.1,Active,LATAM,Global Public Sector,Tier 2 (Brazil),PR019,CH033
+CP060,Signal Strength,2024-03-28,2024-05-04,50,-0.6,Completed,LATAM,Corporate,Tier 2 (Brazil),PR020,CH006
+CP061,Apex Reach,2024-02-27,2025-03-29,70,-0.6,Completed,Japan,Startup,Tier 1 (Japan),PR021,CH037
+CP062,Ignite Funnel,2024-01-01,2024-03-29,52,3.3,Completed,LATAM,Startup,Tier 3 (Colombia),PR022,CH035
+CP063,SparkEdge,2024-06-01,2024-06-06,51,2.1,Completed,LATAM,SMB,Tier 2 (Brazil),PR023,CH028
+CP064,Growth Frame,2024-04-21,2025-04-21,48,2.2,Completed,LATAM,Startup,Tier 2 (Mexico),PR024,CH003
+CP065,TurboGrowth,2024-02-01,2024-06-30,47,2.3,Completed,APAC,Startup,Tier 2 (Singapore),PR025,CH008
+CP066,EngageCore,2024-12-20,2025-01-31,44,1.6,Completed,Japan,SMB,Tier 1 (Japan),PR026,CH011
+CP067,RevMax,2025-09-15,2025-12-31,43,0.0,Planned,APAC,Startup,Tier 1 (India),PR027,CH029
+CP068,Precision Pulse,2025-08-27,2025-12-31,60,0.0,Planned,APAC,Global Public Sector,Tier 1 (India),PR028,CH013
+CP069,SmartCampaign,2025-01-01,2025-09-30,67,-0.8,Active,Japan,Global Public Sector,Tier 1 (Japan),PR029,CH024
+CP070,MarketBuilder,2025-04-13,2025-11-21,34,0.4,Active,LATAM,Startup,Tier 3 (Colombia),PR030,CH014
+CP071,ConvertX,2024-04-12,2024-06-06,67,1.2,completed,LATAM,Startup,Tier 2 (Brazil),PR031,CH031
+CP072,Amplify Now,2025-12-01,2025-12-31,45,0.0,Planned,LATAM,Startup,Tier 2 (Mexico),PR032,CH039
+CP073,SmartMove,2025-08-01,2025-12-31,78,0.0,Planned,APAC,SMB,Tier 2 (Singapore),PR033,CH019
+CP074,LeadLoom,2025-06-01,2025-07-09,40,-0.8,active,LATAM,Startup,Tier 3 (Colombia),PR034,CH022
+CP075,The Expansion Plan,2025-05-15,2025-07-09,55,-0.8,active,APAC,SMB,Tier 2 (Singapore),PR035,CH017
+CP076,Velocity Vision,2025-12-01,2025-12-31,37,0.0,Planned,EMEA,Startup,Tier 2 (Germany),PR036,CH034
+CP077,CampaignIQ,2024-04-12,2025-07-09,45,-0.8,active,LATAM,SMB,Tier 2 (Mexico),PR037,CH002
+CP078,Inbound Fuse,2025-04-28,2025-07-09,78,1.7,active,LATAM,Global Public Sector,Tier 3 (Colombia),PR038,CH007
+CP079,OmniPresence,2024-02-27,2025-03-29,33,2.0,Completed,LATAM,SMB,Tier 2 (Mexico),PR039,CH012
+CP080,Upstream Push,2024-05-12,2024-07-16,33,1.8,Completed,APAC,Startup,Tier 2 (Singapore),PR040,CH040
+CP081,The Growth Engine,2025-04-01,2025-05-04,32,2.1,Completed,LATAM,Enterprise,Tier 3 (Colombia),PR016,CH005
+CP082,LeadCraft,2024-04-05,2024-05-05,56,2.4,Completed,Japan,Startup,Tier 1 (Japan),PR017,CH027
+CP083,Demand Pulse,2024-03-28,2024-05-04,95,-0.6,active,APAC,Enterprise,Tier 1 (India),PR018,CH015
+CP084,GTM Sync,2024-02-27,2025-03-29,38,-0.6,active,Japan,Enterprise,Tier 1 (Japan),PR019,CH016
+CP085,Touchline Boost,2025-12-01,2025-12-31,53,0.0,Planned,EMEA,Enterprise,Tier 3 (South Africa),PR020,CH030
+CP086,CaptureSprint,2024-11-28,2025-05-04,54,-0.6,Completed,NORTHAM,Corporate,Tier 1 (US),PR021,CH015
+CP087,RetainBuilder,2024-05-08,2024-07-16,66,-0.6,Completed,LATAM,Corporate,Tier 3 (Colombia),PR022,CH016
+CP088,DriveTime,2025-03-01,2025-05-01,43,2.0,Completed,APAC,Corporate,Tier 1 (India),PR023,CH030
+CP089,NextGen Leads,2025-08-01,2025-12-31,32,0.0,Planned,APAC,Enterprise,Tier 1 (India),PR024,CH030
